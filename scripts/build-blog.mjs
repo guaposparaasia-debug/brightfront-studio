@@ -265,6 +265,9 @@ writeFileSync(join(OUT, "index.html"), indexHtml
 
 // ---------- about / editorial policy ----------
 const aboutUrl = SITE + "/blog/about/";
+// Starter guides for the About page's "Good places to start" list (missing slugs are skipped).
+const STARTERS = ["how-to-start-a-business-after-40", "how-to-write-a-simple-business-plan", "how-much-does-it-cost-to-start-a-small-business", "how-to-get-your-first-customers"]
+  .map((slug) => bySlug[slug]).filter(Boolean);
 const aboutHtml = head({
   title: `About ${BLOG} and our editorial policy | Brightfront Studio`,
   description: `Who writes the ${BLOG} blog, who it is for, how we research and check every article, and how the site is funded.`,
@@ -299,7 +302,7 @@ const aboutHtml = head({
 <p>The blog is free to read. It is supported in two ways: by Brightfront Studio's website service, which we mention where it is genuinely relevant, and by advertising served by Google AdSense. Ads are clearly separate from our writing, and advertisers have no say in what we write. You can read how ads and cookies work on this site in our <a href="/privacy/">privacy policy</a>.</p>
 <h2>Contact</h2>
 <p>Questions, corrections or ideas for an article: <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>.</p>
-<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Good places to start</h2><ul>${posts.slice(0, 4).map((r) => `<li><a href="/blog/${r.slug}/">${esc(r.h1)}</a></li>`).join("")}</ul></section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Good places to start</h2><ul>${STARTERS.map((r) => `<li><a href="/blog/${r.slug}/">${esc(r.h1)}</a></li>`).join("")}</ul><p><a href="/blog/">See all ${posts.length} articles</a></p></section>
     </div>` + FOOT;
 mkdirSync(join(OUT, "about"), { recursive: true });
 writeFileSync(join(OUT, "about", "index.html"), aboutHtml);
