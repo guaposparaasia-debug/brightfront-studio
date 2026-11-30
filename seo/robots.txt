@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /start/
+Disallow: /app/
+
+Sitemap: https://seo.brightfrontdesign.com/sitemap.xml

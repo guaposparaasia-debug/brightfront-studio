@@ -17,3 +17,8 @@
 # Blog post sources and build scripts are not pages. Keep them out of search.
 /scripts/*
   X-Robots-Tag: noindex
+
+# BrightFront SEO (seo/) is meant to be served at seo.brightfrontdesign.com.
+# On this domain it is only an interim copy, so keep /seo/ out of search here.
+/seo/*
+  X-Robots-Tag: noindex, nofollow
