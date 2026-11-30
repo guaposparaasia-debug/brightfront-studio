@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard (demo) — BrightFront SEO</title>
+  <meta name="description" content="BrightFront SEO demo dashboard.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://seo.brightfrontdesign.com/app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BrightFront SEO">
+  <meta property="og:url" content="https://seo.brightfrontdesign.com/app/">
+  <meta property="og:title" content="Dashboard (demo) — BrightFront SEO">
+  <meta property="og:description" content="BrightFront SEO demo dashboard.">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#1C3D34">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C3D34'/%3E%3Crect x='7' y='17' width='4' height='8' rx='1.5' fill='%23C7F26B'/%3E%3Crect x='14' y='12' width='4' height='13' rx='1.5' fill='%23C7F26B'/%3E%3Crect x='21' y='7' width='4' height='18' rx='1.5' fill='%23F7F8F4'/%3E%3C/svg%3E">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/seo.css?v=1">
+</head>
+<body data-root="../" data-step="app">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <main id="main">
+    <p class="demo-strip">Demo dashboard with sample data. Nothing you type leaves this browser and no credits are real.</p>
+    <div class="app">
+      <aside class="side" aria-label="Workspace">
+        <a class="brand" href="../" style="color:#fff"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1C3D34"/><rect x="7" y="17" width="4" height="8" rx="1.5" fill="#C7F26B"/><rect x="14" y="12" width="4" height="13" rx="1.5" fill="#C7F26B"/><rect x="21" y="7" width="4" height="18" rx="1.5" fill="#F7F8F4"/></svg><span>BrightFront SEO</span></a>
+        <div><h2>Workspace</h2><ul><li><button class="active" type="button">💬 Chat</button></li><li><button type="button" data-gated="analytics">📊 Analytics <span class="lock">Pro</span></button></li><li><button type="button" data-gated="api">🔌 API &amp; MCP <span class="lock">Pro</span></button></li></ul></div>
+        <div><h2>Agents</h2><ul><li><button type="button" data-agent="Make me a 90-day SEO plan."><span>🧭 Compass</span><span class="fine" style="color:#8fb3a2">SEO strategy</span></button></li><li><button type="button" data-agent="Which keywords should I target first?"><span>🌱 Seedlist</span><span class="fine" style="color:#8fb3a2">Keyword research</span></button></li><li><button type="button" data-agent="How did my site do on Google last month?"><span>📈 Pulse</span><span class="fine" style="color:#8fb3a2">Performance</span></button></li><li><button type="button" data-agent="What is my competitor doing better?"><span>🔭 Lookout</span><span class="fine" style="color:#8fb3a2">Competitor watch</span></button></li><li><button type="button" data-agent="Check my homepage title and description."><span>✨ Polish</span><span class="fine" style="color:#8fb3a2">On-page SEO</span></button></li><li><button type="button" data-agent="Which of my pages should link to each other?"><span>🧵 Weave</span><span class="fine" style="color:#8fb3a2">Internal linking</span></button></li></ul></div>
+        <div><h2>Sites</h2><ul id="sites"></ul></div>
+        <div class="credit-box" aria-live="polite"><span class="fine" style="color:#b8cbbf" id="plan-name">Trial</span><div><b id="credit-n">30</b> <span style="color:#b8cbbf">credits left</span></div><div class="meter"><i id="meter" style="width:100%"></i></div>
+          <a href="../pricing/" style="color:var(--lime);font-size:.9rem">Upgrade plan</a> · <button type="button" id="reset" style="all:unset;cursor:pointer;color:#b8cbbf;font-size:.85rem;text-decoration:underline">reset demo</button></div>
+      </aside>
+      <div class="main">
+        <div class="main-head"><b>Chat</b><span class="fine">1 message = 1 credit · article = 2 credits</span></div>
+        <div class="thread" id="thread" aria-live="polite">
+          <div class="msg ai"><span class="who">BrightFront SEO</span>Hi! I've set up <b data-domain>your site</b> for this demo. Ask me anything about getting found on Google, or pick an agent on the left.</div>
+        </div>
+        <form class="composer" id="composer" novalidate>
+          <label class="sr-only" for="ask">Ask BrightFront SEO</label>
+          <input id="ask" type="text" placeholder="Ask anything, e.g. “What should I fix first?”" autocomplete="off" maxlength="300">
+          <button class="btn" type="submit">Send · 1 credit</button>
+          <button class="btn ghost" type="button" id="write">Write article · 2 credits</button>
+        </form>
+      </div>
+    </div>
+    <dialog id="gate" aria-labelledby="gate-title">
+      <div class="dlg">
+        <p class="eyebrow">Upgrade</p>
+        <h2 id="gate-title">Upgrade to continue</h2>
+        <p class="muted" id="gate-text"></p>
+        <div class="ob-actions"><a class="btn" href="../pricing/">See plans</a><a class="btn ghost" href="../start/request/">Request access</a><button class="btn ghost" type="button" data-close>Not now</button></div>
+      </div>
+    </dialog>
+  </main>
+
+  <script src="../assets/seo.js?v=1" defer></script>
+</body>
+</html>

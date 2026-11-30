@@ -1,0 +1,7 @@
+# Used when seo/ is the root of its own Cloudflare Pages project (seo.brightfrontdesign.com).
+/start/*
+  X-Robots-Tag: noindex, nofollow
+/app/*
+  X-Robots-Tag: noindex, nofollow
+/assets/*
+  Cache-Control: public, max-age=2592000
