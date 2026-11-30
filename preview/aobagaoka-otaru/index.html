@@ -52,7 +52,7 @@
     .card-photos { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:6px; margin:-4px -4px 6px; }
     .card-photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:12px; }
     .gallery { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:22px 0 0; max-width:44rem; } .gallery figure { margin:0; }
-    .gallery img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:16px; }
+    .gallery img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:16px; } .gallery img.natural { aspect-ratio:auto; object-fit:contain; }
     .access-photo img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:14px; margin-bottom:10px; } .access-photo img.natural { aspect-ratio:auto; object-fit:contain; margin-inline:auto; } .card-photos img.natural { aspect-ratio:auto; object-fit:contain; }
     section { padding:52px 18px; }
     .wrap { max-width:1080px; margin:0 auto; }
@@ -128,14 +128,14 @@
           </div>
           <div class="hero-actions"><a class="btn btn-main" href="tel:+81134649077">電話する</a><a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%8A%B1%E5%9C%925-6-4" rel="noopener">道順を見る</a></div>
         </div>
-        <div class="art photo"><img src="photo-hero.jpg" alt="茶寮 青葉ヶ丘" fetchpriority="high" decoding="async"></div>
+        <div class="art photo"><img src="photo-hero.jpg" alt="重箱に盛り付けた料理と、店内に飾られた手まり" width="350" height="525" fetchpriority="high" decoding="async" style="max-width:350px"></div>
       </div>
     </section>
     <section class="story" id="story">
       <div class="wrap">
         <p class="eyebrow">お店について</p>
         <h2>一軒家で、その日だけのコースを。</h2>
-        <p>茶寮 青葉ヶ丘は、小樽市花園の閑静な住宅街にある一軒家の日本料理店です。料理長は、ホテルの料理長として23年の経験を積んできました。</p><p>北海道の旬の食材を中心に、全国の食材も使った、その日だけのコースをご用意しています。料理長が自ら、一品ずつご説明しながらお出しします。</p><p>和室14席・洋室8席は、すべてテーブル席です。慶事、法事、ビジネスのお席、同窓会などにご利用いただけます。</p><div class="gallery"><figure><img src="photo-3.jpg" alt="茶寮 青葉ヶ丘の店内" loading="lazy" decoding="async"></figure></div>
+        <p>茶寮 青葉ヶ丘は、小樽市花園の閑静な住宅街にある一軒家の日本料理店です。料理長は、ホテルの料理長として23年の経験を積んできました。</p><p>北海道の旬の食材を中心に、全国の食材も使った、その日だけのコースをご用意しています。料理長が自ら、一品ずつご説明しながらお出しします。</p><p>和室14席・洋室8席は、すべてテーブル席です。慶事、法事、ビジネスのお席、同窓会などにご利用いただけます。</p><div class="gallery"><figure><img class="natural" src="photo-3.jpg" alt="テーブル席の和室と、料理を盛り付ける料理長" width="350" height="525" loading="lazy" decoding="async" style="max-width:350px"></figure></div>
         <ul class="facts"><li>完全予約制（2日前まで）</li><li>和室14席・洋室8席</li><li>全席テーブル席</li><li>駐車場4台</li></ul>
       </div>
     </section>
@@ -143,7 +143,7 @@
       <div class="wrap">
         <p class="eyebrow">メニュー・おすすめ</p>
         <h2>コースと、お料理</h2>
-        <div class="grid"><article class="card"><div class="emoji" aria-hidden="true">🍱</div><h3>ランチ</h3><p>お一人様 ¥2,800〜</p></article><article class="card"><div class="card-photos"><img src="photo-1.jpg" alt="季節のコース料理" loading="lazy" decoding="async"></div><h3>夜のコース</h3><p>¥6,600／¥8,800／¥11,000</p></article><article class="card"><div class="emoji" aria-hidden="true">🐡</div><h3>ふぐコース</h3><p>¥10,000／¥13,000</p></article><article class="card"><div class="card-photos"><img src="photo-2.jpg" alt="土鍋で炊いたごはん" loading="lazy" decoding="async"></div><h3>締めの土鍋ごはん</h3><p>蘭越産のゆめぴりかを、土鍋で炊き上げます。季節によっては炊き込みご飯をお出しします。</p></article><article class="card"><div class="emoji" aria-hidden="true">🍜</div><h3>稲庭うどん</h3><p>事前にご相談いただければご用意します。</p></article><article class="card"><div class="emoji" aria-hidden="true">🍷</div><h3>お飲み物</h3><p>日本酒・ワイン・焼酎。余市のワイナリーのワイン、サッポロクラシック、ニッカウヰスキーもございます。</p></article><article class="card"><div class="emoji" aria-hidden="true">🎁</div><h3>仕出し弁当</h3><p>仕出し弁当のご注文も承ります。</p></article><article class="card"><div class="emoji" aria-hidden="true">🎉</div><h3>慶弔のご利用</h3><p>定休日でも、慶事・弔事のご利用はご相談ください。</p></article></div>
+        <div class="grid"><article class="card"><div class="emoji" aria-hidden="true">🍱</div><h3>ランチ</h3><p>お一人様 ¥2,800〜</p></article><article class="card"><div class="emoji" aria-hidden="true">🍶</div><h3>夜のコース</h3><p>¥6,600／¥8,800／¥11,000</p></article><article class="card"><div class="card-photos"><img class="natural" src="photo-1.jpg" alt="ふぐの鍋と、ふぐ刺しなどのコース料理" width="350" height="525" loading="lazy" decoding="async" style="max-width:350px"></div><h3>ふぐコース</h3><p>¥10,000／¥13,000</p></article><article class="card"><div class="card-photos"><img class="natural" src="photo-2.jpg" alt="日本酒の瓶と、土鍋ごはんやコースの料理" width="350" height="525" loading="lazy" decoding="async" style="max-width:350px"></div><h3>締めの土鍋ごはん</h3><p>蘭越産のゆめぴりかを、土鍋で炊き上げます。季節によっては炊き込みご飯をお出しします。</p></article><article class="card"><div class="emoji" aria-hidden="true">🍜</div><h3>稲庭うどん</h3><p>事前にご相談いただければご用意します。</p></article><article class="card"><div class="emoji" aria-hidden="true">🍷</div><h3>お飲み物</h3><p>日本酒・ワイン・焼酎。余市のワイナリーのワイン、サッポロクラシック、ニッカウヰスキーもございます。</p></article><article class="card"><div class="emoji" aria-hidden="true">🎁</div><h3>仕出し弁当</h3><p>仕出し弁当のご注文も承ります。</p></article><article class="card"><div class="emoji" aria-hidden="true">🎉</div><h3>慶弔のご利用</h3><p>定休日でも、慶事・弔事のご利用はご相談ください。</p></article></div>
         <p class="note">コースは¥6,600から。完全予約制のため、2日前までにご予約ください。</p>
       </div>
     </section>
@@ -152,7 +152,7 @@
         <p class="eyebrow">営業時間</p>
         <h2>営業時間</h2>
         <div class="card">
-          <table id="hours"><caption class="sr-only">営業時間（本日を強調表示）</caption><tbody><tr data-day="1"><th scope="row">月曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="2"><th scope="row">火曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="3"><th scope="row">水曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="4"><th scope="row">木曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="5"><th scope="row">金曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="6"><th scope="row">土曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="0"><th scope="row">日曜日</th><td>12:00–14:00 / 17:00–22:00<br><small>コースのみ</small></td></tr><tr data-day="hol"><th scope="row">祝日</th><td>12:00–14:00 / 17:00–22:00</td></tr></tbody></table>
+          <table id="hours"><caption class="sr-only">営業時間（本日を強調表示）</caption><tbody><tr data-day="1"><th scope="row">月曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="2"><th scope="row">火曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="3"><th scope="row">水曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="4"><th scope="row">木曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="5"><th scope="row">金曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="6"><th scope="row">土曜日</th><td>12:00–14:00 / 17:00–22:00</td></tr><tr data-day="0"><th scope="row">日曜日</th><td>12:00–14:00 / 17:00–22:00<br><small>コースのみ</small></td></tr><tr data-day="hol"><th scope="row">祝日</th><td>12:00–14:00 / 17:00–22:00<br><small>コースのみ</small></td></tr></tbody></table>
           <p class="note">12:00–14:00 / 17:00–22:00。日曜・祝日はコースのみです。完全予約制（2日前までにご予約ください）。 （日本時間）</p>
         </div>
       </div>
