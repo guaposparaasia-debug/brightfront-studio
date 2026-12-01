@@ -52,7 +52,7 @@
     .card-photos { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:6px; margin:-4px -4px 6px; }
     .card-photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:12px; }
     .gallery { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:22px 0 0; max-width:44rem; } .gallery figure { margin:0; }
-    .gallery img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:16px; } .gallery img.natural { aspect-ratio:auto; object-fit:contain; }
+    .gallery img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:16px; } .gallery img.natural { aspect-ratio:auto; object-fit:contain; } .art.photo img.natural { object-fit:contain; width:auto; max-width:100%; }
     .access-photo img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:14px; margin-bottom:10px; } .access-photo img.natural { aspect-ratio:auto; object-fit:contain; margin-inline:auto; } .card-photos img.natural { aspect-ratio:auto; object-fit:contain; }
     section { padding:52px 18px; }
     .wrap { max-width:1080px; margin:0 auto; }
@@ -128,14 +128,14 @@
           </div>
           <div class="hero-actions"><a class="btn btn-main" href="tel:+81134641752">電話する</a><a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%8A%B1%E5%9C%923-25-7" rel="noopener">道順を見る</a></div>
         </div>
-        <div class="art photo"><img src="photo-hero.jpg" alt="Rabbit Pie の手作りぬいぐるみ" fetchpriority="high" decoding="async"></div>
+        <div class="art photo"><img class="natural" src="photo-hero.jpg" alt="手作りの猫のぬいぐるみと、Rabbit Pie の店舗の外観" width="700" height="1050" fetchpriority="high" decoding="async" style="max-width:700px"></div>
       </div>
     </section>
     <section class="story" id="story">
       <div class="wrap">
         <p class="eyebrow">お店について</p>
         <h2>静かな通りの、小さな雑貨店。</h2>
-        <p>小樽の雑貨店 Rabbit Pie は、小樽市花園の静かな通りにある、民家で営む手作り雑貨のお店です。長年の夢だった雑貨店をひらきました。</p><p>看板は、一点ものの手作りぬいぐるみ。猫やクマが並びます。店主が選んだ絵本や、世界各国の輸入食品もそろえています。</p><p>店内には、お茶やお菓子を楽しめるくつろぎスペースもあります。</p><div class="gallery"><figure><img src="photo-3.jpg" alt="Rabbit Pie の店内" loading="lazy" decoding="async"></figure></div>
+        <p>小樽の雑貨店 Rabbit Pie は、小樽市花園の静かな通りにある、民家で営む手作り雑貨のお店です。長年の夢だった雑貨店をひらきました。</p><p>看板は、一点ものの手作りぬいぐるみ。猫やクマが並びます。店主が選んだ絵本や、世界各国の輸入食品もそろえています。</p><p>店内には、お茶やお菓子を楽しめるくつろぎスペースもあります。</p><div class="gallery"><figure><img class="natural" src="photo-3.jpg" alt="雑貨が並ぶ店内と、ソファのあるくつろぎスペース" width="700" height="1050" loading="lazy" decoding="async" style="max-width:700px"></figure></div>
         <ul class="facts"><li>一点ものの手作りぬいぐるみ</li><li>オーダーメイド可</li><li>店主選書の絵本</li><li>くつろぎスペースあり</li></ul>
       </div>
     </section>
@@ -143,7 +143,7 @@
       <div class="wrap">
         <p class="eyebrow">メニュー・おすすめ</p>
         <h2>お店に並ぶもの</h2>
-        <div class="grid"><article class="card"><div class="card-photos"><img src="photo-1.jpg" alt="手作りのぬいぐるみ" loading="lazy" decoding="async"></div><h3>手作りぬいぐるみ</h3><p>猫やクマの、一点ものの手作りぬいぐるみ。</p></article><article class="card"><div class="emoji" aria-hidden="true">🎀</div><h3>オーダーメイド</h3><p>生地の色・柄、刺繍、リボン、スカートなどを選べます。パッチワークのクマは部位ごとに生地を指定できます。制作は1週間〜10日。記念日のギフトや、ウェディングのウェルカムベアにも。</p></article><article class="card"><div class="emoji" aria-hidden="true">📚</div><h3>店主選書の絵本</h3><p>店主が選んだ絵本を並べています。</p></article><article class="card"><div class="emoji" aria-hidden="true">🍄</div><h3>北海道産 乾燥スライスシイタケ</h3><p>お店でいちばん人気の品です。</p></article><article class="card"><div class="card-photos"><img src="photo-2.jpg" alt="輸入食品" loading="lazy" decoding="async"></div><h3>世界の輸入食品</h3><p>イタリアのクッキー、欧米のチョコレート、イギリスのキャンディ、有機紅茶、パスタソースなど。</p></article><article class="card"><div class="emoji" aria-hidden="true">🫖</div><h3>くつろぎスペース</h3><p>店内で、お茶やお菓子を楽しめます。</p></article></div>
+        <div class="grid"><article class="card"><div class="card-photos"><img class="natural" src="photo-1.jpg" alt="棚に並ぶ猫とクマの手作りぬいぐるみ" width="700" height="1050" loading="lazy" decoding="async" style="max-width:700px"></div><h3>手作りぬいぐるみ</h3><p>猫やクマの、一点ものの手作りぬいぐるみ。</p></article><article class="card"><div class="emoji" aria-hidden="true">🎀</div><h3>オーダーメイド</h3><p>生地の色・柄、刺繍、リボン、スカートなどを選べます。パッチワークのクマは部位ごとに生地を指定できます。制作は1週間〜10日。記念日のギフトや、ウェディングのウェルカムベアにも。</p></article><article class="card"><div class="emoji" aria-hidden="true">📚</div><h3>店主選書の絵本</h3><p>店主が選んだ絵本を並べています。</p></article><article class="card"><div class="emoji" aria-hidden="true">🍄</div><h3>北海道産 乾燥スライスシイタケ</h3><p>お店でいちばん人気の品です。</p></article><article class="card"><div class="card-photos"><img class="natural" src="photo-2.jpg" alt="輸入食品の瓶と、紅茶やドリンクの棚" width="700" height="1050" loading="lazy" decoding="async" style="max-width:700px"></div><h3>世界の輸入食品</h3><p>イタリアのクッキー、欧米のチョコレート、イギリスのキャンディ、有機紅茶、パスタソースなど。</p></article><article class="card"><div class="emoji" aria-hidden="true">🫖</div><h3>くつろぎスペース</h3><p>店内で、お茶やお菓子を楽しめます。</p></article></div>
         <p class="note">商品の内容や価格は、店頭でご確認ください。</p>
       </div>
     </section>
