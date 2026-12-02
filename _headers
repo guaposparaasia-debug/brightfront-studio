@@ -22,3 +22,14 @@
 # On this domain it is only an interim copy, so keep /seo/ out of search here.
 /seo/*
   X-Robots-Tag: noindex, nofollow
+
+# Exception (owner decision 2026-12-02): the three public /seo/ pages may be indexed.
+# "! X-Robots-Tag" detaches the header set by /seo/* above for these exact paths only.
+/seo/
+  ! X-Robots-Tag
+
+/seo/pricing/
+  ! X-Robots-Tag
+
+/seo/features/ai-seo-tool/
+  ! X-Robots-Tag
