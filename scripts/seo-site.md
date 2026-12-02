@@ -12,6 +12,13 @@ Standalone marketing + demo site for BrightFront SEO, meant to be served at
 
 ## Connecting seo.brightfrontdesign.com (Cloudflare dashboard)
 
+- 2026-12-02: because the subdomain is not connected yet, the canonical (plus og:url and JSON-LD url) of the
+  indexable pages `/seo/`, `/seo/pricing/` and `/seo/features/ai-seo-tool/` was switched to
+  `https://brightfrontdesign.com/seo/...`, and those three URLs were added to the root `sitemap.xml`.
+  Switch them back to `https://seo.brightfrontdesign.com/...` (and remove them from the root sitemap)
+  if/when the subdomain is connected. Note: `scripts/build-seo-site.py` still writes the subdomain URLs,
+  so a rebuild would revert this change until the generator's `BASE` is updated.
+
 1. Workers & Pages → Create → Pages → Connect to Git → `guaposparaasia-debug/brightfront-studio`.
 2. Production branch `main`; Framework preset: None; Build command: (empty);
    Build output directory: `seo`.
