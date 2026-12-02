@@ -231,7 +231,7 @@ const indexSchema = [
     { "@type": "ListItem", position: 2, name: "Blog", item: SITE + "/blog/" }] },
 ];
 const indexHtml = head({
-  title: `${BLOG}: Starting a Small Business After 40 | Brightfront Studio`,
+  title: `Starting a Small Business After 40? Start Here | ${BLOG} by Brightfront Studio`,
   description: "Plain-English guides for people 40 and over starting a side business, consulting practice or small shop: ideas, first steps, costs, pricing, customers and tech.",
   url: SITE + "/blog/", image: "/img/blog/how-to-start-a-business-after-40", imageAlt: "A woman in her fifties working on a laptop at a wooden desk in her office.", schema: indexSchema,
 }) + `
@@ -269,7 +269,7 @@ const aboutUrl = SITE + "/blog/about/";
 const STARTERS = ["how-to-start-a-business-after-40", "how-to-write-a-simple-business-plan", "how-much-does-it-cost-to-start-a-small-business", "how-to-get-your-first-customers"]
   .map((slug) => bySlug[slug]).filter(Boolean);
 const aboutHtml = head({
-  title: `About ${BLOG} and our editorial policy | Brightfront Studio`,
+  title: `About ${BLOG}: Who Writes It and How We Check Every Article | Brightfront Studio`,
   description: `Who writes the ${BLOG} blog, who it is for, how we research and check every article, and how the site is funded.`,
   url: aboutUrl, schema: [{ "@context": "https://schema.org", "@type": "AboutPage", name: `About ${BLOG}`, url: aboutUrl, publisher: ORG }],
 }) + `
