@@ -25,8 +25,8 @@
   <link rel="stylesheet" href="/assets/css/pages.css?v=3">
   <link rel="stylesheet" href="/assets/css/travel.css?v=1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://brightfrontdesign.com/"}, {"@type": "ListItem", "position": 2, "name": "Travel", "item": "https://brightfrontdesign.com/travel/"}, {"@type": "ListItem", "position": 3, "name": "Everything Bundle", "item": "https://brightfrontdesign.com/travel/everything-bundle/"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Everything Bundle — Japan & Korea Travel PDFs", "description": "The Everything Bundle: all 5 BrightFront Japan & Korea travel PDFs — 3 planners and 2 phrase cheat sheets, 105 pages, one download for $24.99.", "image": "https://brightfrontdesign.com/travel/img/japan-korea-combined-planner-cover.webp", "url": "https://brightfrontdesign.com/travel/everything-bundle/", "brand": {"@type": "Organization", "name": "Brightfront Studio", "url": "https://brightfrontdesign.com/"}, "offers": {"@type": "Offer", "url": "https://hanaexplorers.etsy.com", "priceCurrency": "USD", "price": "24.99", "availability": "https://schema.org/InStock"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I receive the bundle?", "acceptedAnswer": {"@type": "Answer", "text": "Checkout runs through our Etsy shop, HanaExplorers. The moment payment clears, Etsy gives you the download — all five PDFs, no email signup and nothing posted to you."}}, {"@type": "Question", "name": "What exactly is included?", "acceptedAnswer": {"@type": "Answer", "text": "The Japan Travel Planner (25 pages), the Korea Travel Planner (25 pages), the Japan + Korea in One Trip Planner (31 pages), and the Japanese and Korean phrase cheat sheets (12 pages each) — 105 pages in total."}}, {"@type": "Question", "name": "Can I get these free instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — every PDF in the bundle is free on this site with an email signup, one at a time. The bundle exists for people who would rather pay once and download everything in a single file drop."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Everything Bundle — Japan & Korea Travel PDFs", "description": "The Everything Bundle: all 5 BrightFront Japan & Korea travel PDFs — 3 planners and 2 phrase cheat sheets, 105 pages, one download for $24.99.", "image": "https://brightfrontdesign.com/travel/img/japan-korea-combined-planner-cover.webp", "url": "https://brightfrontdesign.com/travel/everything-bundle/", "brand": {"@type": "Organization", "name": "Brightfront Studio", "url": "https://brightfrontdesign.com/"}, "offers": {"@type": "Offer", "url": "https://brightfrontdesign.com/travel/everything-bundle/", "priceCurrency": "USD", "price": "24.99", "availability": "https://schema.org/InStock"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I receive the bundle?", "acceptedAnswer": {"@type": "Answer", "text": "Payment is by PayPal. As soon as your payment completes, you land on a confirmation page where the download starts — all five PDFs in one ZIP, no email signup and nothing posted to you."}}, {"@type": "Question", "name": "What exactly is included?", "acceptedAnswer": {"@type": "Answer", "text": "The Japan Travel Planner (25 pages), the Korea Travel Planner (25 pages), the Japan + Korea in One Trip Planner (31 pages), and the Japanese and Korean phrase cheat sheets (12 pages each) — 105 pages in total."}}, {"@type": "Question", "name": "Can I get these free instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — every PDF in the bundle is free on this site with an email signup, one at a time. The bundle exists for people who would rather pay once and download everything in a single file drop."}}]}</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1521418120439711" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -69,19 +69,29 @@
         <div class="price-box">
           <h2>Everything Bundle</h2>
           <p><span class="price-was">$39.99</span><span class="price-now">$24.99</span><span class="save-tag">Save $15</span></p>
-          <p>One payment, one download of all five PDFs. Checkout and instant delivery run through our Etsy shop — no account with us, and nothing is posted to you.</p>
+          <p>One payment, one download of all five PDFs. Pay with PayPal — as soon as payment completes, the download starts right on the confirmation page. Nothing is posted to you.</p>
           <div class="actions">
-            <!-- TODO: replace with direct listing URL -->
-            <a class="btn" href="https://hanaexplorers.etsy.com">Buy the Everything Bundle on Etsy — $24.99</a>
+            <form class="pay" action="https://www.paypal.com/cgi-bin/webscr" method="post">
+              <input type="hidden" name="cmd" value="_xclick">
+              <input type="hidden" name="business" value="chedamso@naver.com">
+              <input type="hidden" name="item_name" value="Japan &amp; Korea Travel Collection — Everything Bundle (5 PDFs)">
+              <input type="hidden" name="amount" value="24.99">
+              <input type="hidden" name="currency_code" value="USD">
+              <input type="hidden" name="no_shipping" value="1">
+              <input type="hidden" name="notify_url" value="https://brightfrontdesign.com/api/paypal-ipn">
+              <input type="hidden" name="return" value="https://brightfrontdesign.com/travel/bundle-thanks/">
+              <button type="submit" class="btn">Buy with PayPal — $24.99</button>
+            </form>
             <a class="btn-ghost" href="../">Get the PDFs free instead, one by one</a>
           </div>
-          <p class="fine">Also on Etsy: search “HanaExplorers” — the bundle lives in the same shop as our other printables.</p>
+          <p class="fine">You'll pay on PayPal's secure page. Cards are accepted at PayPal checkout.</p>
+          <p class="fine pp-merchant">On the PayPal checkout screen you'll see our operating company name, 체드랍 (CHEDLAB). That's Brightfront Studio's operator — you're in the right place.</p>
         </div>
         <h2>Questions</h2>
         <div class="faq">
           <details>
             <summary>How do I receive the bundle?</summary>
-            <p>Checkout runs through our Etsy shop, HanaExplorers. The moment payment clears, Etsy gives you the download — all five PDFs, no email signup and nothing posted to you.</p>
+            <p>Payment is by PayPal. As soon as your payment completes, you land on a confirmation page where the download starts — all five PDFs in one ZIP, no email signup and nothing posted to you.</p>
           </details>
           <details>
             <summary>What exactly is included?</summary>
