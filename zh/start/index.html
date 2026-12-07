@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>開始製作網站 — $250 | Brightfront Studio</title>
+  <meta name="description" content="輸入電子郵件並透過 PayPal 支付 $250，即可開始製作您的網站。">
+  <meta name="theme-color" content="#F6F3EC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C3D34'/%3E%3Cpath fill='%23F6F3EC' d='M6 22.6V12.2L16 5.6l10 6.6v10.4H6z'/%3E%3Crect x='13.2' y='15.2' width='5.6' height='7.4' fill='%231C3D34'/%3E%3C/svg%3E">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/pages.css?v=2">
+  <style>
+    main{padding-top:2.4rem}
+    .start{display:grid;gap:1.4rem}
+    .start .price-list b small{font-family:var(--sans);font-size:.55em;color:var(--muted);margin-left:.15rem}
+    .pay{background:#fff;border:1px solid var(--line);border-top:3px solid var(--pine);padding:1.4rem}
+    .pay label{display:block;font-weight:600;margin:0 0 .4rem}
+    .pay input[type=email]{width:100%;min-height:52px;padding:.75rem .85rem;border:1px solid var(--line);background:#fff;font:inherit;font-size:1.05rem;color:var(--ink)}
+    .pay input[type=email]:focus{outline:2px solid var(--pine);outline-offset:1px}
+    .pay .hint{margin:.45rem 0 1rem;color:var(--muted);font-size:.9rem}
+    .pay .btn{width:100%;font-size:1.05rem;min-height:54px;cursor:pointer}
+    .pay .fine{margin-top:.7rem}
+    ol.next{margin:1rem 0 0;padding-left:1.25rem} ol.next li{margin:.4rem 0}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳至本文</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/zh/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#1C3D34"/><path fill="#F6F3EC" d="M6 22.6V12.2L16 5.6l10 6.6v10.4H6z"/><rect x="13.2" y="15.2" width="5.6" height="7.4" fill="#1C3D34"/></svg><span>Brightfront Studio</span></a>
+      <nav class="top-nav" aria-label="Language"><a href="/start/" hreflang="en" lang="en">English</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap read start">
+      <div>
+        <p class="eyebrow">網站製作申請</p>
+        <h1>開始製作您的網站</h1>
+        <ol class="next"><li>輸入電子郵件並透過 PayPal 支付 $250，我們即開始製作。</li><li>我們會在 1 個工作天內從 info@brightfrontdesign.com 與您聯繫，向您確認照片與店家資訊。</li><li>完成後的網站會以電子郵件寄給您。第二筆 $250 在您確認並核准後才需支付。</li></ol>
+      </div>
+      <section class="price-box" aria-labelledby="price-h">
+        <h2 id="price-h">費用</h2>
+        <ul class="price-list"><li><span>現在：開始製作</span><b>$250</b></li><li><span>完成網站經您核准後</span><b>$250</b></li><li><span>之後：每月（照護方案）</span><b>$49<small>/月</small></b></li></ul>
+        <p class="meta">每月 $49 的照護方案包含主機託管、更新與修改，以及每月一次的 Google 評論檢查與每月一篇公告貼文。按月計費，可隨時取消。</p>
+      </section>
+      <form class="pay" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+        <label for="start-email">電子郵件</label>
+        <input id="start-email" type="email" name="custom" required maxlength="120" autocomplete="email" inputmode="email" placeholder="you@yourshop.com">
+        <p class="hint">現在只需要提供這個。我們會透過這個信箱與您聯繫。</p>
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="chedamso@naver.com">
+        <input type="hidden" name="item_name" value="Brightfront website — first payment (start build)">
+        <input type="hidden" name="amount" value="250.00">
+        <input type="hidden" name="currency_code" value="USD">
+        <input type="hidden" name="no_shipping" value="1">
+        <input type="hidden" name="no_note" value="1">
+        <input type="hidden" name="charset" value="UTF-8">
+        <input type="hidden" name="lc" value="TW">
+        <input type="hidden" name="notify_url" value="https://brightfrontdesign.com/api/paypal-ipn">
+        <input type="hidden" name="return" value="https://brightfrontdesign.com/thanks/">
+        <input type="hidden" name="cancel_return" value="https://brightfrontdesign.com/zh/start/">
+        <button type="submit" class="btn">以 PayPal 支付 $250</button>
+        <p class="fine">付款將在 PayPal 的安全頁面進行。在 PayPal 付款畫面也可以使用信用卡付款。</p>
+        <p class="fine pp-merchant">PayPal 付款畫面會顯示營運事業者名稱「체드랍（CHEDLAB）」。這是 Brightfront Studio 營運公司的名稱，請放心繼續。</p>
+      </form>
+      <p class="fine"><a href="/zh/">回到首頁</a> · <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a></p>
+    </div>
+  </main>
+</body>
+</html>
