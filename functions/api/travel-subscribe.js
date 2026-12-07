@@ -27,6 +27,8 @@ const PRODUCTS = {
   "korean-travel-phrases":       { name: "Korean Travel Phrase Cheat Sheet",        file: "korean-travel-phrases.pdf" },
   "france-travel-planner":       { name: "France Travel Planner",                   file: "france-travel-planner.pdf" },
   "french-travel-phrases":       { name: "French Travel Phrase Cheat Sheet",        file: "french-travel-phrases.pdf" },
+  "italy-travel-planner":        { name: "Italy Travel Planner",                    file: "italy-travel-planner.pdf" },
+  "italian-travel-phrases":      { name: "Italian Travel Phrase Cheat Sheet",       file: "italian-travel-phrases.pdf" },
   "travel-phrase-duo":           { name: "Travel Phrase Duo (Japanese + Korean)",   file: "japanese-travel-phrases.pdf" },
 };
 
