@@ -111,18 +111,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://brightfrontdesign.com/blog/one-person-business-with-ai/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://brightfrontdesign.com/blog/starting-a-business-at-50-what-to-do-first/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://brightfrontdesign.com/blog/about/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
@@ -432,6 +420,18 @@
   <url>
     <loc>https://brightfrontdesign.com/travel/italian-travel-phrases/</loc>
     <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightfrontdesign.com/travel/spain-travel-planner/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightfrontdesign.com/travel/spanish-travel-phrases/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
