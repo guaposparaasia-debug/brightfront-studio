@@ -73,3 +73,21 @@
 .dl-spot{margin:0 0 1.6rem;padding:1.2rem 1.4rem;background:#fff;border:1px solid var(--line);border-left:3px solid var(--pine)}
 .dl-spot h2{margin:0 0 .5rem;font-size:1.4rem}
 .dl-spot .actions{margin-top:.9rem}
+
+/* ---- Design language 2026-12-09 (see ~/workspace/design-language/brightfront-travel/DESIGN.md) ----
+   Genre: Atmosphere. Country accent = top edge + tag only, never a background wash.
+   Radius 0 everywhere; borders not shadows; forms look like paper forms. */
+:root{--gold:#B5893B;--ok:#2E6B3E;--warn:#8A5A00;--err:#8D3116;--surface:#fff;
+  --c-japan:#9E2B25;--c-korea:#2F5597;--c-france:#0055A4;--c-italy:#006B34;--c-italy-deco:#008C45;--c-spain:#A63A22;--c-mexico:#1F6B3A}
+.country-grid li{border-top:3px solid var(--pine)}
+.country-grid li[data-country="japan"]{border-top-color:var(--c-japan)}
+.country-grid li[data-country="korea"]{border-top-color:var(--c-korea)}
+.country-grid li[data-country="france"]{border-top-color:var(--c-france)}
+.country-grid li[data-country="italy"]{border-top-color:var(--c-italy-deco)}
+.country-grid li[data-country="spain"]{border-top-color:var(--c-spain)}
+.country-grid li[data-country="mexico"]{border-top-color:var(--c-mexico)}
+/* Paper-form inputs: square corners, pine focus, error as plain text under the field. */
+.get-row input[type="email"]{border-radius:0}
+.get-row input[type="email"]:focus{outline:2px solid var(--pine);outline-offset:1px;border-color:var(--pine)}
+.get-status.ok{color:var(--ok)}
+@media (prefers-reduced-motion:reduce){.product-grid li,.country-grid li{transition:none}}
