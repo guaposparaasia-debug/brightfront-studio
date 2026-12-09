@@ -1,4 +1,6 @@
 /* Blog-only styles, loaded after pages.css on /blog/* pages.
+   Design language 2026-12-09 (see ~/workspace/design-language/brightfront-blog/DESIGN.md):
+   Character genre — takeaways / steps / gold tip; .warn-note is the calm scam-warning box. */
    Larger body text and generous spacing: the blog is written for readers 40+.
    Linked as blog.css?v=N: bump N when this file changes (/assets/* is cached 30 days). */
 .blog body,body.blog{font-size:1.1875rem;line-height:1.72}
@@ -16,6 +18,17 @@ body.blog .article a:not(.btn):not(.btn-ghost):hover{text-decoration-thickness:2
 
 .tip{margin:1.8rem 0 0;padding:1.1rem 1.3rem;background:#fff;border:1px solid var(--line);border-left:3px solid #B5893B}
 .tip strong:first-child{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;margin-bottom:.2rem}
+
+/* Calm warning box (scam / safety notes): same shape as .tip, error-red left-rule. Never a coloured banner. */
+.warn-note{margin:1.8rem 0 0;padding:1.1rem 1.3rem;background:#fff;border:1px solid var(--line);border-left:3px solid var(--err)}
+.warn-note strong:first-child{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;margin-bottom:.2rem}
+.warn-note p{margin:.4rem 0 0}
+
+/* Pull-quote: quiet serif, dashed rule — never out-shouts the body. */
+body.blog .article blockquote{margin:1.8rem 0 0;padding:1.1rem 1.3rem;background:#fff;border:1px dashed var(--line);font-family:var(--serif);font-size:1.15rem;line-height:1.5}
+body.blog .article blockquote p{margin:0}
+
+@media (prefers-reduced-motion:reduce){.post-list li,.cards li,.btn,.btn-ghost{transition:none}}
 .tip p{margin:.4rem 0 0}
 
 .byline{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.95rem;color:var(--muted);margin-top:1.2rem}
