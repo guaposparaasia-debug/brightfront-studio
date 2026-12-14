@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>오늘의 선택 · 今日の選択 | Brightfront</title>
+  <meta name="description" content="매일 A vs B 하나. 한국과 일본 사람들은 어느 쪽을 골랐을까? / 毎日 A vs B をひとつ。韓国と日本の人たちはどちらを選んだ？">
+  <meta name="theme-color" content="#F6F3EC">
+  <link rel="canonical" href="https://brightfrontdesign.com/choice/">
+  <meta property="og:title" content="오늘의 선택 · 今日の選択">
+  <meta property="og:description" content="매일 A vs B 하나. 한국과 일본 사람들은 어느 쪽을 골랐을까?">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brightfrontdesign.com/choice/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C3D34'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23F6F3EC'%3EA%7CB%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <a class="brand" href="/" aria-label="Brightfront Studio">Brightfront</a>
+      <div class="lang" role="group" aria-label="Language / 言語">
+        <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      </div>
+    </header>
+
+    <main id="main" aria-live="polite">
+      <p class="date" id="date"></p>
+      <h1 id="question">…</h1>
+
+      <div class="choices" id="choices">
+        <button type="button" class="opt" data-pick="a"><span class="tag">A</span><span class="txt" id="optA"></span></button>
+        <button type="button" class="opt" data-pick="b"><span class="tag">B</span><span class="txt" id="optB"></span></button>
+      </div>
+      <p class="hint" id="hint"></p>
+
+      <section class="result" id="result" hidden>
+        <h2 id="resultTitle"></h2>
+        <div class="row" id="rowKr"></div>
+        <div class="row" id="rowJp"></div>
+        <p class="note" id="note"></p>
+        <div class="actions">
+          <button type="button" class="btn primary" id="saveBtn"></button>
+          <button type="button" class="btn" id="shareBtn" hidden></button>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </section>
+
+      <nav class="archive" aria-labelledby="archiveTitle">
+        <h2 id="archiveTitle"></h2>
+        <ul id="archiveList"></ul>
+      </nav>
+    </main>
+
+    <footer class="foot">
+      <p id="privacy"></p>
+      <p><a href="/">Brightfront Studio</a></p>
+    </footer>
+  </div>
+  <script src="app.js?v=1" defer></script>
+</body>
+</html>
