@@ -43,6 +43,7 @@ const PRODUCTS = {
   "thai-travel-phrases":          { name: "Thai Travel Phrase Cheat Sheet",          file: "thai-travel-phrases.pdf" },
   "turkey-travel-planner":       { name: "Türkiye Travel Planner",                  file: "turkey-travel-planner.pdf" },
   "turkish-travel-phrases":       { name: "Turkish Travel Phrase Cheat Sheet",       file: "turkish-travel-phrases.pdf" },
+  "united-kingdom-travel-planner": { name: "United Kingdom Travel Planner",            file: "united-kingdom-travel-planner.pdf" },
   "travel-phrase-duo":           { name: "Travel Phrase Duo (Japanese + Korean)",   file: "japanese-travel-phrases.pdf" },
 };
 
