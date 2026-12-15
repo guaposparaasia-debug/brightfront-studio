@@ -30,6 +30,11 @@ const TIERS = {
 // Customers who subscribed or were quoted before that keep $39/month, so $39 is still a valid plan amount.
 const SUB_MONTHLY = 49;
 const SUB_MONTHLY_LEGACY = 39;
+// Inbound Front Desk (/ja/front-desk/): ¥25,000/month in JPY via PayPal Standard _xclick-subscriptions
+// (a3=25000, p3=1, t3=M, currency JPY, no trial, no setup fee). Item name must contain "Brightfront" and "Front Desk".
+const FD_MONTHLY_JPY = 25000;
+const FD_MANAGER_EMAIL = "info@brightfrontdesign.com"; // address customers invite as Google Business Profile manager
+function isFrontDeskItem(name) { return /brightfront/i.test(name || "") && /front\s*desk/i.test(name || ""); }
 function isPlanAmount(a) { return sameAmount(a, SUB_MONTHLY) || sameAmount(a, SUB_MONTHLY_LEGACY); }
 function planLabelKo(a) { return sameAmount(a, SUB_MONTHLY_LEGACY) ? "$39/월 유지보수 (기존 요금)" : "$49/월 케어플랜"; }
 function planLabelEn(a) { return sameAmount(a, SUB_MONTHLY_LEGACY) ? "$39/month maintenance for your website" : "$49/month Care Plan for your website"; }
@@ -59,7 +64,9 @@ function jsonResponse(obj, status = 200) {
 }
 function num(v) { const n = Number(v); return Number.isFinite(n) ? n : NaN; }
 function usd(v) { const n = num(v); return Number.isFinite(n) ? "$" + n.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 }) : String(v || ""); }
-function amountText(v, cur) { const n = num(v); const s = Number.isFinite(n) ? n.toFixed(2) : String(v || "?"); return (cur === "USD" || !cur ? "$" : "") + s + " " + (cur || "USD"); }
+function amountText(v, cur) { const n = num(v);
+  if (cur === "JPY") return (Number.isFinite(n) ? "¥" + Math.round(n).toLocaleString("en-US") : String(v || "?")) + " JPY";
+  const s = Number.isFinite(n) ? n.toFixed(2) : String(v || "?"); return (cur === "USD" || !cur ? "$" : "") + s + " " + (cur || "USD"); }
 function sameAmount(a, b) { return Number.isFinite(num(a)) && Number.isFinite(num(b)) && Math.abs(num(a) - num(b)) < 0.005; }
 function packFromText(s) { s = String(s || "").toLowerCase(); return Object.keys(PACKAGES).find((k) => s.includes(k)) || null; }
 function packFromAmount(v) { return Object.keys(PACKAGES).find((k) => sameAmount(v, PACKAGES[k].price) || (saleAccepted() && sameAmount(v, PACKAGES[k].salePrice))) || null; }
@@ -95,7 +102,63 @@ async function paypalGet(token, path) {
 
 // ---- Thank-you email (Resend) ----------------------------------------------
 // p.emailItemHtml / p.emailItemText describe what was bought.
+function buildFrontDeskEmail(p) {
+  const first = (p.firstName || "").trim();
+  const mgr = p.managerEmail || FD_MANAGER_EMAIL;
+  const subject = "【BrightFront】お申し込みありがとうございます｜次のステップのご案内";
+  const greet = (first ? first + " 様" : "お客様");
+  const text = [
+    greet,
+    "",
+    "インバウンド・フロントデスク（月額 ¥25,000・PayPal 毎月自動お支払い）にお申し込みいただき、ありがとうございます。",
+    "お支払いを確認しました。PayPal からも領収のメールが届いています。",
+    "",
+    "■ このあとの流れ",
+    "1. 無料チェック：お店の現在の Google 上の見え方を1枚にまとめ、3営業日を目安にこのメールへの返信でお送りします。",
+    "2. 権限の共有（約10分）：Google ビジネスプロフィールの「管理者」として、下記のメールアドレスを追加してください。パスワードは不要です。",
+    "   追加するメールアドレス： " + mgr,
+    "   手順：Google マップまたは Google ビジネスプロフィールでお店を開く → プロフィールの設定 → ユーザーとアクセス権 → 追加 → 上記アドレスを「管理者」で招待",
+    "   （画面の表記は変わることがあります。迷われたら、このメールに返信してください。画面を見ながらご案内します）",
+    "3. 運用開始：権限の追加を確認でき次第、口コミ返信と週次投稿を始めます。",
+    "4. 月次レポート：月に1回、対応した口コミ・投稿の件数と反応をメールでお送りします。",
+    "",
+    "■ 投稿用の素材",
+    "週1回の投稿のために、新メニュー・季節の商品・お知らせなどの写真と一言メモを、このメールへの返信で送っていただければ十分です。",
+    "",
+    "■ 解約について",
+    "いつでも解約できます。PayPal のアカウントの「自動支払い」の設定から解約すると、次回以降の自動お支払いは止まります。",
+    "",
+    "ご不明な点は、このメールにそのままご返信ください。",
+    "",
+    "BrightFront",
+    "https://brightfrontdesign.com/ja/front-desk/",
+    "",
+    "PayPal 参照番号: " + p.refId,
+  ].join("\n");
+  const li = (s) => `<li style="margin:6px 0">${s}</li>`;
+  const html = `<!doctype html><html lang="ja"><body style="margin:0;padding:0;background:#f6f3ec">
+<div style="max-width:560px;margin:0 auto;padding:24px 16px;font-family:'Hiragino Sans','Yu Gothic',Meiryo,sans-serif;font-size:16px;line-height:1.75;color:#1a1714">
+<div style="background:#fffdf8;border:1px solid rgba(26,23,20,.12);border-radius:14px;padding:26px 22px">
+<p style="margin:0 0 12px">${esc(greet)}</p>
+<p style="margin:0 0 12px">インバウンド・フロントデスク（月額 ¥25,000・PayPal 毎月自動お支払い）にお申し込みいただき、ありがとうございます。お支払いを確認しました。PayPal からも領収のメールが届いています。</p>
+<p style="margin:0 0 4px"><strong>このあとの流れ</strong></p>
+<ol style="margin:0 0 14px;padding-left:20px">
+${li("<strong>無料チェック</strong>：お店の現在の Google 上の見え方を1枚にまとめ、3営業日を目安にこのメールへの返信でお送りします。")}
+${li("<strong>権限の共有（約10分）</strong>：Google ビジネスプロフィールの「管理者」として、次のメールアドレスを追加してください。パスワードは不要です。<br><strong>" + esc(mgr) + "</strong><br><span style=\"color:#6d665c;font-size:14px\">手順：Google マップまたは Google ビジネスプロフィールでお店を開く → プロフィールの設定 → ユーザーとアクセス権 → 追加 → 上記アドレスを「管理者」で招待。画面の表記は変わることがあります。迷われたらこのメールに返信してください。画面を見ながらご案内します。</span>")}
+${li("<strong>運用開始</strong>：権限の追加を確認でき次第、口コミ返信と週次投稿を始めます。")}
+${li("<strong>月次レポート</strong>：月に1回、対応した口コミ・投稿の件数と反応をメールでお送りします。")}
+</ol>
+<p style="margin:0 0 12px"><strong>投稿用の素材</strong>：週1回の投稿のために、新メニュー・季節の商品・お知らせなどの写真と一言メモを、このメールへの返信で送っていただければ十分です。</p>
+<p style="margin:0 0 12px"><strong>解約について</strong>：いつでも解約できます。PayPal のアカウントの「自動支払い」の設定から解約すると、次回以降の自動お支払いは止まります。</p>
+<p style="margin:0 0 16px">ご不明な点は、このメールにそのままご返信ください。</p>
+<p style="margin:0">BrightFront<br><a href="https://brightfrontdesign.com/ja/front-desk/" style="color:#1c3d34">brightfrontdesign.com/ja/front-desk/</a></p>
+</div>
+<p style="margin:12px 4px 0;font-size:12px;color:#6d665c">PayPal 参照番号: ${esc(p.refId)}</p>
+</div></body></html>`;
+  return { subject, text, html };
+}
 function buildThankYouEmail(p) {
+  if (p.emailKind === "frontdesk") return buildFrontDeskEmail(p);
   const first = (p.firstName || "").trim() || "there";
   const subject = "Thank you for your order — let’s build your website!";
   const text = [
@@ -297,7 +360,8 @@ export async function onRequestPost({ request, env }) {
   if (txnType === "subscr_cancel" || txnType === "subscr_eot") {
     const recv = (g("receiver_email") || g("business")).toLowerCase();
     if (recv !== RECEIVER_EMAIL) { console.warn("ipn: wrong receiver (subscr end)", g("subscr_id")); return new Response("ignored", { status: 200 }); }
-    const label = txnType === "subscr_cancel" ? "PayPal 구독 해지: " : "PayPal 구독 종료: ";
+    const fdItem = isFrontDeskItem(g("item_name") || g("item_name1"));
+    const label = (fdItem ? "[프론트데스크 ¥25,000/월] " : "") + (txnType === "subscr_cancel" ? "PayPal 구독 해지: " : "PayPal 구독 종료: ");
     try {
       await sendTelegram(env, label + (g("subscr_id") || "-") + " / " + (g("payer_email") || "-"));
       return new Response("", { status: 200 });
@@ -322,6 +386,8 @@ export async function onRequestPost({ request, env }) {
     const period3 = (g("period3") || "").trim();
     const isMonthly = isPlanAmount(amt3) && period3 === "1 M";
     const planOk = noTrial && isMonthly;
+    const isFD = isFrontDeskItem(itemName);
+    const fdPlanOk = isFD && cur === "JPY" && noTrial && period3 === "1 M" && sameAmount(amt3, FD_MONTHLY_JPY);
     if (txnType === "subscr_signup") {
       const termsOk = isOurs && cur === "USD" && planOk;
       if (!subId) return new Response("ignored", { status: 200 });
@@ -329,8 +395,10 @@ export async function onRequestPost({ request, env }) {
         const result = await processPayment(env, Object.assign({
           id: "subsignup:" + subId, kind: "subscription", sendEmail: false,
           amount: amt3, currency: cur,
-          titleKo: termsOk ? ("🎉 새 구독 신청 — " + planLabelKo(amt3) + " (Brightfront)") : "💳 PayPal 구독 신청 (조건 다름 — 확인 필요)",
-          amountKo: amountText(amt3, cur) + "/월 유지보수",
+          titleKo: isFD
+            ? (fdPlanOk ? "🎉 새 구독 신청 — 인바운드 프론트데스크 ¥25,000/월 (Brightfront)" : "💳 PayPal 구독 신청 — 프론트데스크 (조건 다름 — 확인 필요)")
+            : (termsOk ? ("🎉 새 구독 신청 — " + planLabelKo(amt3) + " (Brightfront)") : "💳 PayPal 구독 신청 (조건 다름 — 확인 필요)"),
+          amountKo: amountText(amt3, cur) + (isFD ? "/월 프론트데스크" : "/월 유지보수"),
           itemKo: itemName || "-", refLabel: "PayPal 구독 ID", refId: subId, memo: [g("custom"), g("option_selection1")].filter(Boolean).join(" / "), source: "PayPal IPN subscr_signup",
         }, payer));
         if (result.errors.length) return new Response("retry", { status: 500 });
@@ -341,7 +409,8 @@ export async function onRequestPost({ request, env }) {
     if (g("payment_status") !== "Completed" || !txnId) { console.log("ipn: subscr_payment status", g("payment_status"), txnId); return new Response("ignored", { status: 200 }); }
     const gross = g("mc_gross") || g("payment_gross");
     const isMonthlyPay = isPlanAmount(gross);
-    const amountOk = isOurs && cur === "USD" && isMonthlyPay;
+    const fdOk = isFD && cur === "JPY" && sameAmount(gross, FD_MONTHLY_JPY);
+    const amountOk = fdOk || (!isFD && isOurs && cur === "USD" && isMonthlyPay);
     // First payment for this subscr_id: marker in KV (not inferred from the payment amount).
     let isFirst = false;
     if (amountOk && subId) {
@@ -358,13 +427,14 @@ export async function onRequestPost({ request, env }) {
       }
     }
     const planText = planLabelEn(gross) + ", after the $250 + $250 build payments";
-    const planKo = planLabelKo(gross);
+    const planKo = isFD ? "프론트데스크 ¥25,000/월" : planLabelKo(gross);
     try {
       const result = await processPayment(env, Object.assign({
         id: txnId, kind: "subscription", sendEmail: amountOk && isFirst,
         amount: gross, currency: cur,
-        emailItemHtml: "the <strong>Brightfront Studio website maintenance</strong> plan (" + planText + ")",
-        emailItemText: "the Brightfront Studio website maintenance plan (" + planText + ")",
+        emailKind: isFD ? "frontdesk" : undefined, managerEmail: env.FD_MANAGER_EMAIL || FD_MANAGER_EMAIL,
+        emailItemHtml: isFD ? "Inbound Front Desk (¥25,000/month)" : "the <strong>Brightfront Studio website maintenance</strong> plan (" + planText + ")",
+        emailItemText: isFD ? "Inbound Front Desk (¥25,000/month)" : "the Brightfront Studio website maintenance plan (" + planText + ")",
         titleKo: amountOk ? (isFirst ? ("🎉 새 결제 — 구독 첫 결제 " + planKo) : ("💳 구독 결제 " + planKo)) : "💳 PayPal 구독 결제 (금액/상품 확인 필요)",
         amountKo: amountText(gross, cur), itemKo: itemName || "-",
         refLabel: "PayPal 거래 ID", refId: txnId, extraKo: [["구독 ID", subId]], memo: [g("custom"), g("option_selection1")].filter(Boolean).join(" / "),
