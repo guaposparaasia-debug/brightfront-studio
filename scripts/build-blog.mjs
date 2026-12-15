@@ -179,14 +179,14 @@ for (const p of posts) {
     mainEntity: p.faq.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: strip(q.a) } })),
   });
 
-  let html = head({ title: p.title, description: p.description, url: p.url, type: "article", image: p.image, imageAlt: p.imageAlt, schema, noImage: !p.image }) + `
+  const html = head({ title: p.title, description: p.description, url: p.url, type: "article", image: p.image, imageAlt: p.imageAlt, schema, noImage: !p.image }) + `
     <div class="page-head">
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>${esc(p.category)}</span></nav>
         <p class="eyebrow">${esc(p.category)}</p>
         <h1>${esc(p.h1)}</h1>
         <p class="lede">${p.lede}</p>
-        <p class="byline"><span>By the Brightfront Studio team</span><span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time></span>${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time></span>` : ""}<span>@@MIN@@ min read</span></p>
+        <p class="byline"><span>By the Brightfront Studio team ·</span><span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time> ·</span>${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time> ·</span>` : ""}<span>${p.minutes} min read</span></p>
       </div>
     </div>
     <div class="wrap layout">
@@ -217,11 +217,6 @@ ${p.faq.map((q) => `<details><summary>${esc(q.q)}</summary><p>${q.a}</p></detail
 </section>
       </article>
     </div>` + FOOT;
-  // Reading time = visible words in the rendered article (page head, TOC, hero caption, takeaways,
-  // body, FAQ, author box, CTA), i.e. everything before the "Keep reading" section, at 230 wpm.
-  const visible = html.slice(html.indexOf('<div class="page-head">'), html.indexOf('<section class="related"'));
-  p.minutes = Math.max(1, Math.round(visible.replace(/@@MIN@@/, "9").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length / 230));
-  html = html.replace("@@MIN@@", p.minutes);
   mkdirSync(join(OUT, p.slug), { recursive: true });
   writeFileSync(join(OUT, p.slug, "index.html"), html);
 }
