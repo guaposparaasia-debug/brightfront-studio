@@ -44,6 +44,8 @@ const PRODUCTS = {
   "turkey-travel-planner":       { name: "Türkiye Travel Planner",                  file: "turkey-travel-planner.pdf" },
   "turkish-travel-phrases":       { name: "Turkish Travel Phrase Cheat Sheet",       file: "turkish-travel-phrases.pdf" },
   "united-kingdom-travel-planner": { name: "United Kingdom Travel Planner",            file: "united-kingdom-travel-planner.pdf" },
+  "costa-rica-travel-planner":      { name: "Costa Rica Travel Planner",                file: "costa-rica-travel-planner.pdf" },
+  "costa-rican-travel-phrases":     { name: "Costa Rican Spanish Travel Phrase Cheat Sheet", file: "costa-rican-travel-phrases.pdf" },
   "travel-phrase-duo":           { name: "Travel Phrase Duo (Japanese + Korean)",   file: "japanese-travel-phrases.pdf" },
 };
 
