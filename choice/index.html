@@ -48,6 +48,21 @@
         <p class="status" id="status" role="status"></p>
       </section>
 
+      <section class="comments" aria-labelledby="cTitle">
+        <h2 id="cTitle"></h2>
+        <form id="cForm" autocomplete="off">
+          <label class="sr-only" for="cName" id="cNameL"></label>
+          <input id="cName" type="text" maxlength="16">
+          <label class="sr-only" for="cText" id="cTextL"></label>
+          <textarea id="cText" rows="3" maxlength="200"></textarea>
+          <input id="cHp" type="text" tabindex="-1" aria-hidden="true" class="hp" autocomplete="off">
+          <div class="cbar"><span id="cCount">0/200</span><button type="submit" class="btn primary" id="cSend"></button></div>
+          <p class="status" id="cStatus" role="status"></p>
+        </form>
+        <ul id="cList"></ul>
+        <p class="note" id="cEmpty" hidden></p>
+      </section>
+
       <nav class="archive" aria-labelledby="archiveTitle">
         <h2 id="archiveTitle"></h2>
         <ul id="archiveList"></ul>

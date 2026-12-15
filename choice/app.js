@@ -11,7 +11,12 @@
       save: "공유 카드 저장", share: "공유하기",
       saved: "카드를 저장했어요.", shared: "공유했어요.", failed: "저장하지 못했어요. 다시 시도해 주세요.",
       archive: "지난 질문", err: "연결이 불안정해요. 잠시 후 다시 눌러 주세요.",
-      privacy: "투표는 익명이에요. 이름·IP 주소는 저장하지 않고, 브라우저마다 무작위 ID로 중복 투표만 막아요.",
+      privacy: "투표는 익명이에요. 이름·IP 주소는 저장하지 않고, 브라우저마다 무작위 ID로 중복 투표만 막아요. 댓글 도배 방지를 위해 IP의 해시값만 1분 동안 보관해요.",
+      cTitle: "댓글", cNameL: "닉네임", cName: "닉네임 (비워 두면 익명)", cTextL: "댓글", cText: "한국·일본 친구들에게 한마디 (200자까지, 링크 금지)",
+      cSend: "남기기", cEmpty: "아직 댓글이 없어요. 첫 댓글을 남겨 보세요.", anon: "익명",
+      tr: "번역", trBack: "원문 보기", trWait: "번역 중…", trFail: "번역할 수 없어요. 잠시 후 다시 시도해 주세요.", trOff: "번역 기능을 준비 중이에요.",
+      report: "신고", reported: "신고했어요", sent: "댓글을 남겼어요.",
+      eLink: "링크는 넣을 수 없어요.", eBad: "부적절한 표현이 들어 있어요.", eRate: "1분에 한 개만 남길 수 있어요. 잠시 후 다시 시도해 주세요.", eEmpty: "내용을 입력해 주세요.",
       today: "오늘", mine: "내 선택", pre: "공개 예정 질문",
       cardTitle: "오늘의 선택", cardPick: "내 선택", cardAsk: "너는 어느 쪽?"
     },
@@ -25,7 +30,12 @@
       save: "シェアカードを保存", share: "シェアする",
       saved: "カードを保存しました。", shared: "シェアしました。", failed: "保存できませんでした。もう一度お試しください。",
       archive: "過去の質問", err: "接続が不安定です。しばらくしてからもう一度お試しください。",
-      privacy: "投票は匿名です。名前やIPアドレスは保存せず、ブラウザごとのランダムIDで重複投票だけを防ぎます。",
+      privacy: "投票は匿名です。名前やIPアドレスは保存せず、ブラウザごとのランダムIDで重複投票だけを防ぎます。コメントの連投防止のため、IPのハッシュ値のみ1分間保管します。",
+      cTitle: "コメント", cNameL: "ニックネーム", cName: "ニックネーム（空欄なら匿名）", cTextL: "コメント", cText: "韓国・日本の友だちにひとこと（200文字まで、リンク不可）",
+      cSend: "投稿する", cEmpty: "まだコメントがありません。最初のコメントをどうぞ。", anon: "匿名",
+      tr: "翻訳", trBack: "原文を見る", trWait: "翻訳中…", trFail: "翻訳できませんでした。しばらくしてからもう一度お試しください。", trOff: "翻訳機能は準備中です。",
+      report: "報告", reported: "報告しました", sent: "コメントを投稿しました。",
+      eLink: "リンクは入れられません。", eBad: "不適切な表現が含まれています。", eRate: "投稿は1分に1件までです。しばらくしてからお試しください。", eEmpty: "内容を入力してください。",
       today: "今日", mine: "あなたの選択", pre: "公開予定の質問",
       cardTitle: "今日の選択", cardPick: "わたしの選択", cardAsk: "あなたはどっち？"
     }
@@ -88,6 +98,7 @@
     });
     renderResult();
     renderArchive();
+    renderCommentsUi();
   }
 
   function rowHtml(key) {
@@ -147,6 +158,7 @@
     cur = Q.filter(function (q) { return q.id === id && q.id <= open; })[0] || Q.filter(function (q) { return q.id === todayId(); })[0];
     mine = store("choice:pick:" + cur.id); counts = null; $("status").textContent = "";
     render();
+    loadComments();
     if (mine) api("GET").then(function (j) { counts = j.counts; you = j.you; renderResult(); }).catch(function () { $("status").textContent = T[lang].err; });
   }
 
@@ -162,6 +174,86 @@
       $("result").hidden = false; $("rowKr").textContent = ""; $("rowJp").textContent = "";
     });
   }
+
+  // ---- Comments ----
+  var comments = [], trCache = {}, reportedIds = {};
+  function renderCommentsUi() {
+    var t = T[lang];
+    $("cTitle").textContent = t.cTitle;
+    $("cNameL").textContent = t.cNameL; $("cName").placeholder = t.cName;
+    $("cTextL").textContent = t.cTextL; $("cText").placeholder = t.cText;
+    $("cSend").textContent = t.cSend;
+    $("cEmpty").textContent = t.cEmpty; $("cEmpty").hidden = comments.length > 0;
+    var ul = $("cList"); ul.textContent = "";
+    comments.forEach(function (c) { ul.appendChild(commentEl(c)); });
+  }
+  function fmtAt(iso) {
+    var d = new Date(new Date(iso).getTime() + 9 * 3600e3), p = function (n) { return String(n).padStart(2, "0"); };
+    return (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + " " + p(d.getUTCHours()) + ":" + p(d.getUTCMinutes());
+  }
+  function commentEl(c) {
+    var t = T[lang], li = document.createElement("li");
+    var head = document.createElement("div"); head.className = "c-head";
+    var nm = document.createElement("b"); nm.textContent = c.n || t.anon;
+    var tm = document.createElement("time"); tm.textContent = fmtAt(c.at);
+    head.appendChild(nm); head.appendChild(tm); li.appendChild(head);
+    var body = document.createElement("p"); body.className = "c-body"; body.textContent = c.t; li.appendChild(body);
+    var tr = document.createElement("p"); tr.className = "c-tr"; tr.hidden = true; li.appendChild(tr);
+    var act = document.createElement("div"); act.className = "c-act";
+    if (c.lang !== lang) {
+      var tb = document.createElement("button"); tb.type = "button"; tb.textContent = t.tr;
+      var shown = false;
+      tb.addEventListener("click", function () {
+        if (shown) { tr.hidden = true; shown = false; tb.textContent = T[lang].tr; return; }
+        var key = cur.id + "|" + c.id + "|" + lang;
+        var show = function (txt) { tr.textContent = txt; tr.hidden = false; shown = true; tb.textContent = T[lang].trBack; tb.disabled = false; };
+        if (trCache[key]) return show(trCache[key]);
+        tb.disabled = true; tb.textContent = T[lang].trWait;
+        post({ action: "translate", q: cur.id, id: c.id, to: lang }).then(function (j) { trCache[key] = j.text; show(j.text); })
+          .catch(function (e) { tb.disabled = false; tb.textContent = T[lang].tr; $("cStatus").textContent = e.message === "translate unavailable" ? T[lang].trOff : T[lang].trFail; });
+      });
+      act.appendChild(tb);
+    }
+    var rb = document.createElement("button"); rb.type = "button";
+    var done = !!reportedIds[c.id] || store("choice:rep:" + cur.id + ":" + c.id) === "1";
+    rb.textContent = done ? t.reported : t.report; rb.disabled = done;
+    rb.addEventListener("click", function () {
+      rb.disabled = true;
+      post({ action: "report", q: cur.id, id: c.id, vid: vid() }).then(function (j) {
+        reportedIds[c.id] = true; store("choice:rep:" + cur.id + ":" + c.id, "1"); rb.textContent = T[lang].reported;
+        if (j.hidden) { comments = comments.filter(function (x) { return x.id !== c.id; }); renderCommentsUi(); }
+      }).catch(function () { rb.disabled = false; });
+    });
+    act.appendChild(rb); li.appendChild(act);
+    return li;
+  }
+  function post(body) {
+    return fetch("/api/choice-comments", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || r.status); return j; }); });
+  }
+  function loadComments() {
+    var id = cur.id; comments = []; renderCommentsUi();
+    fetch("/api/choice-comments?q=" + encodeURIComponent(id), { cache: "no-store" }).then(function (r) { return r.json(); })
+      .then(function (j) { if (j.ok && cur.id === id) { comments = j.comments; renderCommentsUi(); } }).catch(function () {});
+  }
+  function submitComment(e) {
+    e.preventDefault();
+    var t = T[lang], text = $("cText").value.trim(), name = $("cName").value.trim();
+    if (!text) { $("cStatus").textContent = t.eEmpty; return; }
+    $("cSend").disabled = true; $("cStatus").textContent = "";
+    post({ action: "add", q: cur.id, name: name, text: text, vid: vid(), hp: $("cHp").value }).then(function (j) {
+      store("choice:name", name);
+      $("cText").value = ""; $("cCount").textContent = "0/200";
+      if (j.comment) { comments.unshift(j.comment); renderCommentsUi(); }
+      $("cStatus").textContent = t.sent;
+    }).catch(function (err) {
+      var m = { link: t.eLink, profanity: t.eBad, rate: t.eRate, empty: t.eEmpty }[err.message];
+      $("cStatus").textContent = m || t.err;
+    }).then(function () { $("cSend").disabled = false; });
+  }
+  $("cForm").addEventListener("submit", submitComment);
+  $("cText").addEventListener("input", function () { $("cCount").textContent = Array.from($("cText").value).length + "/200"; });
+  $("cName").value = store("choice:name") || "";
 
   // ---- Share card (1080x1350 PNG drawn on a canvas) ----
   function wrap(ctx, text, maxW) {
