@@ -33,7 +33,7 @@ const SUB_MONTHLY_LEGACY = 39;
 // Inbound Front Desk (/ja/front-desk/): ¥25,000/month in JPY via PayPal Standard _xclick-subscriptions
 // (a3=25000, p3=1, t3=M, currency JPY, no trial, no setup fee). Item name must contain "Brightfront" and "Front Desk".
 const FD_MONTHLY_JPY = 25000;
-const FD_MANAGER_EMAIL = "info@brightfrontdesign.com"; // address customers invite as Google Business Profile manager
+const FD_MANAGER_EMAIL = "guaposparaasia@gmail.com"; // address customers invite as Google Business Profile manager
 function isFrontDeskItem(name) { return /brightfront/i.test(name || "") && /front\s*desk/i.test(name || ""); }
 function isPlanAmount(a) { return sameAmount(a, SUB_MONTHLY) || sameAmount(a, SUB_MONTHLY_LEGACY); }
 function planLabelKo(a) { return sameAmount(a, SUB_MONTHLY_LEGACY) ? "$39/월 유지보수 (기존 요금)" : "$49/월 케어플랜"; }
