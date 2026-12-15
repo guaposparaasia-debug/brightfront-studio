@@ -38,7 +38,9 @@
     .pp-biz-label{font-weight:600;font-size:.95rem}
     .pp-biz{width:100%;min-height:48px;padding:.6rem .75rem;border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink)}
     .pp-biz:focus{outline:2px solid var(--pine);outline-offset:1px}
-    .pp-sub .btn{min-height:56px;height:auto;padding:.75rem 1rem;font-size:1rem;line-height:1.45;text-align:center;cursor:pointer}
+    .pp-sub .btn{flex-direction:column;gap:.15rem;min-height:60px;height:auto;padding:.7rem 1rem;font-size:1.05rem;line-height:1.4;text-align:center;cursor:pointer}
+    .pp-sub .btn small{display:block;font-size:.8rem;opacity:.9}
+    #pp-cancel-note{color:var(--ink);font-weight:600}
     .steps-list li strong{display:block}
     .steps-list li span{color:var(--muted)}
     .todo-box{margin:1.6rem 0 0;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:1.1rem 1.3rem}
@@ -121,7 +123,7 @@
         <input type="hidden" name="notify_url" value="https://brightfrontdesign.com/api/paypal-ipn">
         <input type="hidden" name="return" value="https://brightfrontdesign.com/ja/front-desk/thanks/">
         <input type="hidden" name="cancel_return" value="https://brightfrontdesign.com/ja/front-desk/?paypal=cancel">
-        <button type="submit" class="btn">PayPal で月額 ¥25,000 を申し込む<br><small>毎月自動課金・いつでも解約できます</small></button>
+        <button type="submit" class="btn"><span>PayPal で月額 ¥25,000 を申し込む</span><small>毎月自動課金・いつでも解約できます</small></button>
         <p class="fine">お申し込み時に初回 ¥25,000 が課金され、以降は毎月自動で課金されます。初期費用はなく、PayPal からいつでも解約できます。</p>
       </form>
       <figure class="fd-fig"><img src="/img/ja-front-desk/shop-bakery.webp" srcset="/img/ja-front-desk/shop-bakery-640w.webp 640w, /img/ja-front-desk/shop-bakery.webp 1200w" sizes="(min-width: 800px) 720px, calc(100vw - 40px)" width="1200" height="800" loading="lazy" decoding="async" alt="木の看板と大きな窓のある、街角の小さなベーカリーカフェの外観。"><figcaption>まずは無料チェックから、お気軽にご連絡ください。</figcaption></figure>
