@@ -186,7 +186,7 @@ for (const p of posts) {
         <p class="eyebrow">${esc(p.category)}</p>
         <h1>${esc(p.h1)}</h1>
         <p class="lede">${p.lede}</p>
-        <p class="byline"><span>By the Brightfront Studio team ·</span><span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time> ·</span>${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time> ·</span>` : ""}<span>${p.minutes} min read</span></p>
+        <p class="byline"><span>By the Brightfront Studio team&nbsp;·</span> <span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time>&nbsp;·</span> ${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>&nbsp;·</span>` : ""} <span>${p.minutes} min read</span></p>
       </div>
     </div>
     <div class="wrap layout">
