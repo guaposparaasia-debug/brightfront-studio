@@ -386,6 +386,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://brightfrontdesign.com/blog/ai-small-business-hiring-more/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- blog:end -->
   <url>
     <loc>https://brightfrontdesign.com/tools/</loc>
