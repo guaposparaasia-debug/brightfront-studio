@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects (brightfront-studio project only; the ai/ folder is its own project).
+# AI After 50 lives at ai.brightfrontdesign.com. The ai/ folder in this repo is also served here
+# at brightfrontdesign.com/ai/ as a broken duplicate (its /img and / links point at this site),
+# so send those URLs to the real blog.
+/ai https://ai.brightfrontdesign.com/ 301
+/ai/* https://ai.brightfrontdesign.com/:splat 301
