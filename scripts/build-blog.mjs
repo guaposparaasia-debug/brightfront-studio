@@ -15,7 +15,7 @@ const SITE = "https://brightfrontdesign.com";
 const BLOG = "Second Act";
 const BLOG_TAG = "Starting and running a small business after 40";
 const ADSENSE = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1521418120439711" crossorigin="anonymous"></script>`;
-const CSS_V = { pages: 4, blog: 4 }; // design-language-2026-12-09
+const CSS_V = { pages: 4, blog: 8 }; // blog.css bumped to 8 by the byline fixes (#107-#111)
 
 const IMAGES = {
   "/img/07-team.webp": { w: 1200, h: 675, set: "/img/07-team-800w.webp 800w, /img/07-team-1200w.webp 1200w", src: "/img/07-team-1200w.webp" },
@@ -28,6 +28,7 @@ const IMAGES = {
   "/img/store-food.webp": { w: 800, h: 533, set: "/img/store-food-480w.webp 480w, /img/store-food-800w.webp 800w", src: "/img/store-food-800w.webp" },
   "/img/08-phone.webp": { w: 752, h: 941, set: "/img/08-phone-480w.webp 480w, /img/08-phone.webp 752w", src: "/img/08-phone.webp" },
   "/img/store-beauty.webp": { w: 800, h: 533, set: "/img/store-beauty-480w.webp 480w, /img/store-beauty-800w.webp 800w", src: "/img/store-beauty-800w.webp" },
+  "/travel/img/japan-korea-combined-planner-cover.webp": { w: 827, h: 1170, set: "/travel/img/japan-korea-combined-planner-cover.webp 827w", src: "/travel/img/japan-korea-combined-planner-cover.webp" },
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -40,8 +41,9 @@ const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C3D34'/%3E%3Cpath fill='%23F6F3EC' d='M6 22.6V12.2L16 5.6l10 6.6v10.4H6z'/%3E%3Crect x='13.2' y='15.2' width='5.6' height='7.4' fill='%231C3D34'/%3E%3C/svg%3E">`;
 const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#1C3D34"/><path fill="#F6F3EC" d="M6 22.6V12.2L16 5.6l10 6.6v10.4H6z"/><rect x="13.2" y="15.2" width="5.6" height="7.4" fill="#1C3D34"/></svg>`;
 
-function head({ title, description, url, type = "website", image, imageAlt, schema = [], noImage = false }) {
-  const img = SITE + (image ? imgInfo(image).src : "/img/blog/how-to-start-a-business-after-40-1200w.webp");
+function head({ title, description, url, type = "website", image, imageAlt, schema = [], noImage = false, article }) {
+  const ii = imgInfo(image || "/img/blog/how-to-start-a-business-after-40");
+  const img = SITE + ii.src;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -59,8 +61,13 @@ function head({ title, description, url, type = "website", image, imageAlt, sche
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
 ${noImage ? "" : `  <meta property="og:image" content="${img}">
+  <meta property="og:image:width" content="${ii.w}">
+  <meta property="og:image:height" content="${ii.h}">
   <meta property="og:image:alt" content="${esc(imageAlt || "Brightfront Studio")}">
-`}  <meta name="twitter:card" content="summary_large_image">
+`}${article ? `  <meta property="article:published_time" content="${article.date}">
+  <meta property="article:modified_time" content="${article.updated}">
+  <meta property="article:section" content="${esc(article.category)}">
+` : ""}  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#F6F3EC">
   ${ICON}
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -76,7 +83,7 @@ ${schema.map((s) => `  <script type="application/ld+json">${json(s)}</script>`).
     <div class="wrap bar">
       <a class="brand" href="/">${LOGO}<span>Brightfront Studio</span></a>
       <nav class="top-nav" aria-label="Primary">
-        <a href="/blog/">Blog</a><a href="/blog/about/">About the blog</a><a href="/resources/">Website guides</a><a href="/#pricing">Pricing</a><a class="btn" href="/#contact">Get my website</a>
+        <a href="/blog/">Blog</a><a href="/blog/about/">About the blog</a><a href="/resources/">Website guides</a><a href="/travel/">Travel</a><a href="/#pricing">Pricing</a><a class="btn" href="/#contact">Get my website</a>
       </nav>
     </div>
   </header>
@@ -91,7 +98,7 @@ const FOOT = `
         <strong>${BLOG} · by Brightfront Studio</strong>
         <p class="fine">${BLOG_TAG}. Plain-English guides, no jargon, no hype.</p>
         <nav aria-label="Footer">
-          <a href="/blog/">Blog</a><a href="/blog/about/">About &amp; editorial policy</a><a href="/blog/feed.xml">RSS</a><a href="/">Brightfront Studio</a><a href="/resources/">Website guides</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>
+          <a href="/blog/">Blog</a><a href="/blog/about/">About &amp; editorial policy</a><a href="/blog/feed.xml">RSS</a><a href="/">Brightfront Studio</a><a href="/resources/">Website guides</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>
         </nav>
       </div>
       <div>
@@ -118,7 +125,8 @@ const posts = readdirSync(SRC).filter((f) => f.endsWith(".html")).map((f) => {
   meta.updated ||= meta.date;
   const used = new Set();
   const toc = [];
-  meta.body = m[2].replace(/<h2>([\s\S]*?)<\/h2>/g, (_, t) => {
+  meta.body = m[2].replace(/<h2(?: id="([^"]+)")?>([\s\S]*?)<\/h2>/g, (_, given, t) => {
+    if (given) { used.add(given); toc.push({ id: given, t: strip(t) }); return `<h2 id="${given}">${t}</h2>`; }
     let id = slugify(t), n = 2;
     while (used.has(id)) id = `${slugify(t)}-${n++}`;
     used.add(id);
@@ -136,7 +144,7 @@ const posts = readdirSync(SRC).filter((f) => f.endsWith(".html")).map((f) => {
 const bySlug = Object.fromEntries(posts.map((p) => [p.slug, p]));
 // Topic clusters for the /blog/ index. Each post names its cluster in front matter ("cluster");
 // a post without one is listed under the fallback so it is never dropped from the index.
-const CLUSTERS = ["Starting out", "Money, costs and pricing", "Getting customers and going online", "Skills, tools and staying safe"];
+const CLUSTERS = ["Starting out", "Money, costs and pricing", "Getting customers and going online", "Skills, tools and staying safe", "Travel"];
 const FALLBACK_CLUSTER = "More guides";
 for (const p of posts) {
   if (p.cluster && !CLUSTERS.includes(p.cluster)) throw new Error(`${p.slug}: unknown cluster "${p.cluster}"`);
@@ -163,7 +171,7 @@ for (const p of posts) {
     {
       "@context": "https://schema.org", "@type": "BlogPosting", headline: p.h1, description: p.description,
       datePublished: p.date, dateModified: p.updated, inLanguage: "en", wordCount: p.words,
-      mainEntityOfPage: p.url, ...(p.image ? { image: SITE + imgInfo(p.image).src } : {}), articleSection: p.category,
+      mainEntityOfPage: p.url, ...(p.image ? { image: { "@type": "ImageObject", url: SITE + imgInfo(p.image).src, width: imgInfo(p.image).w, height: imgInfo(p.image).h } } : {}), articleSection: p.category,
       author: ORG, publisher: ORG, isPartOf: { "@type": "Blog", name: BLOG, url: SITE + "/blog/" },
     },
     {
@@ -179,14 +187,14 @@ for (const p of posts) {
     mainEntity: p.faq.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: strip(q.a) } })),
   });
 
-  const html = head({ title: p.title, description: p.description, url: p.url, type: "article", image: p.image, imageAlt: p.imageAlt, schema, noImage: !p.image }) + `
+  const html = head({ title: p.title, description: p.description, url: p.url, type: "article", image: p.image, imageAlt: p.imageAlt, schema, noImage: !p.image, article: p }) + `
     <div class="page-head">
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>${esc(p.category)}</span></nav>
         <p class="eyebrow">${esc(p.category)}</p>
         <h1>${esc(p.h1)}</h1>
         <p class="lede">${p.lede}</p>
-        <p class="byline"><span>By the Brightfront Studio team&nbsp;·</span> <span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time>&nbsp;·</span> ${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>&nbsp;·</span>` : ""} <span>${p.minutes}&nbsp;min&nbsp;read</span></p>
+        <p class="byline"><span>By the Brightfront Studio team&nbsp;·</span> <span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time>&nbsp;·</span> ${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>&nbsp;·</span> ` : ""}<span>${p.minutes}&nbsp;min&nbsp;read</span></p>
       </div>
     </div>
     <div class="wrap layout">
@@ -261,8 +269,8 @@ ${clusters.map((c) => {
     </div>` + FOOT;
 // The blog index (only) also links to the free tools in its header and footer (added in #31).
 writeFileSync(join(OUT, "index.html"), indexHtml
-  .replace('<a href="/resources/">Website guides</a><a href="/#pricing">Pricing</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/#pricing">Pricing</a>')
-  .replace('<a href="/resources/">Website guides</a><a href="/contact/">Contact</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/contact/">Contact</a>'));
+  .replace('<a href="/resources/">Website guides</a><a href="/travel/">Travel</a><a href="/#pricing">Pricing</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/travel/">Travel</a><a href="/#pricing">Pricing</a>')
+  .replace('<a href="/resources/">Website guides</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a>'));
 
 // ---------- about / editorial policy ----------
 const aboutUrl = SITE + "/blog/about/";
@@ -357,7 +365,10 @@ ${clusters.map((c) => posts.filter((p) => p.cluster === c).map((p) => `- [${p.h1
 - [About ${BLOG} and our editorial policy](${aboutUrl}): Who writes the blog, how articles are checked, and how it is funded
 - [Brightfront Studio](${SITE}/): Websites for small businesses
 `;
-writeFileSync(join(root, "llms.txt"), llms);
+// Keep hand-maintained sections that this script does not generate (e.g. "## Travel planners and phrase sheets").
+let llmsExtra = "";
+try { const old = readFileSync(join(root, "llms.txt"), "utf8"); const i = old.indexOf("\n## Travel planners"); if (i >= 0) llmsExtra = old.slice(i); } catch {}
+writeFileSync(join(root, "llms.txt"), llms + llmsExtra);
 
 // ---------- sitemap ----------
 const smPath = join(root, "sitemap.xml");
