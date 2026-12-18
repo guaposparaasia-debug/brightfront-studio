@@ -38,7 +38,7 @@ const slugify = (s) => strip(s).toLowerCase().replace(/&[a-z]+;/g, "").replace(/
 const fmtDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 
-const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C3D34'/%3E%3Cpath fill='%23F6F3EC' d='M6 22.6V12.2L16 5.6l10 6.6v10.4H6z'/%3E%3Crect x='13.2' y='15.2' width='5.6' height='7.4' fill='%231C3D34'/%3E%3C/svg%3E">`;
+const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%231C3D34'/%3E%3Cpath%20fill='%23F6F3EC'%20d='M6%2022.6V12.2L16%205.6l10%206.6v10.4H6z'/%3E%3Crect%20x='13.2'%20y='15.2'%20width='5.6'%20height='7.4'%20fill='%231C3D34'/%3E%3C/svg%3E">`;
 const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#1C3D34"/><path fill="#F6F3EC" d="M6 22.6V12.2L16 5.6l10 6.6v10.4H6z"/><rect x="13.2" y="15.2" width="5.6" height="7.4" fill="#1C3D34"/></svg>`;
 
 function head({ title, description, url, type = "website", image, imageAlt, schema = [], noImage = false, article }) {
