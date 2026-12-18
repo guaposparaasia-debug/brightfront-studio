@@ -98,7 +98,7 @@ const FOOT = `
         <strong>${BLOG} · by Brightfront Studio</strong>
         <p class="fine">${BLOG_TAG}. Plain-English guides, no jargon, no hype.</p>
         <nav aria-label="Footer">
-          <a href="/blog/">Blog</a><a href="/blog/about/">About &amp; editorial policy</a><a href="/blog/feed.xml">RSS</a><a href="/">Brightfront Studio</a><a href="/resources/">Website guides</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>
+          <a href="/blog/">Blog</a><a href="/blog/about/">About &amp; editorial policy</a><a href="/blog/feed.xml">RSS</a><a href="/">Brightfront Studio</a><a href="/resources/">Website guides</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>
         </nav>
       </div>
       <div>
@@ -194,7 +194,7 @@ for (const p of posts) {
         <p class="eyebrow">${esc(p.category)}</p>
         <h1>${esc(p.h1)}</h1>
         <p class="lede">${p.lede}</p>
-        <p class="byline"><span>By the Brightfront Studio team&nbsp;·</span> <span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time>&nbsp;·</span> ${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>&nbsp;·</span> ` : ""}<span>${p.minutes}&nbsp;min&nbsp;read</span></p>
+        <p class="byline"><span>By the <a href="/about/">Brightfront Studio team</a>&nbsp;·</span> <span>Published <time datetime="${p.date}">${fmtDate(p.date)}</time>&nbsp;·</span> ${p.updated !== p.date ? `<span>Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>&nbsp;·</span> ` : ""}<span>${p.minutes}&nbsp;min&nbsp;read</span></p>
       </div>
     </div>
     <div class="wrap layout">
@@ -212,7 +212,7 @@ ${p.faq.map((q) => `<details><summary>${esc(q.q)}</summary><p>${q.a}</p></detail
 <aside class="author-box" aria-labelledby="author-h">
   <h2 id="author-h">Written and edited by the Brightfront Studio team</h2>
   <p>Brightfront Studio builds and looks after websites for small independent businesses: cafes, salons, food trucks, makers and consultants. We write ${BLOG} from the questions owners ask us when they start a business after 40, and every article is edited by a person before it is published.</p>
-  <p><a href="/blog/about/">Read our editorial policy</a></p>
+  <p><a href="/about/">About Brightfront Studio</a> · <a href="/blog/about/">Read our editorial policy</a></p>
 </aside>
 <section class="cta" aria-labelledby="cta-h">
   <h2 id="cta-h">${esc(p.ctaTitle || "Need a simple website for your new business?")}</h2>
