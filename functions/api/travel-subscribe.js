@@ -50,6 +50,7 @@ const PRODUCTS = {
   "colombian-travel-phrases":       { name: "Colombian Spanish Travel Phrase Cheat Sheet", file: "colombian-travel-phrases.pdf" },
   "netherlands-travel-planner":      { name: "Netherlands Travel Planner",               file: "netherlands-travel-planner.pdf" },
   "ireland-travel-planner":         { name: "Ireland Travel Planner",                  file: "ireland-travel-planner.pdf" },
+  "switzerland-travel-planner":     { name: "Switzerland Travel Planner",              file: "switzerland-travel-planner.pdf" },
   "travel-phrase-duo":           { name: "Travel Phrase Duo (Japanese + Korean)",   file: "japanese-travel-phrases.pdf" },
 };
 
