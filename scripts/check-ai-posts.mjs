@@ -17,7 +17,7 @@ for (const slug of slugs) {
   const links = new Set([...body.matchAll(/<a href="\/([a-z0-9-]+)\/"/g)].map((m) => m[1]).filter((s) => s !== slug && s !== "about" && existsSync(`${root}${s}/index.html`)));
   const published = (html.match(/"datePublished": ?"([\d-]+)"/) || [])[1] || "";
   if (published >= "2026-12-18" && links.size < 2) errs.push(`needs at least 2 in-body (prose) links to other AI After 50 posts, not counting CTA/Keep reading/FAQ (found ${links.size})`);
-  if (!/<\/time>&nbsp;·<\/span> <span>\d+ min read<\/span>/.test(html)) errs.push('byline must read "Published <date> &nbsp;· N min read" (non-breaking space before the middot, a space after)');
+  if (!/<\/time> · \d+ min read<\/span>/.test(html)) errs.push('byline must read "Published <date> · N min read" (one span, plain spaces on both sides of the middot)');
   const icon = html.match(/<link rel="icon" href="(data:[^"]*)"/);
   if (icon && icon[1].includes(" ")) errs.push("favicon data URI has an unencoded space (use %20)");
   if (errs.length) { bad++; console.error(`${slug}:\n  - ${errs.join("\n  - ")}`); }
