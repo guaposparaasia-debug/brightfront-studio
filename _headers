@@ -33,3 +33,7 @@
 
 /seo/features/ai-seo-tool/
   ! X-Robots-Tag
+
+# Japan Seller Desk is not public-facing yet. Keep it and its docs out of search.
+/seller-desk/*
+  X-Robots-Tag: noindex, nofollow
