@@ -165,6 +165,11 @@ function picture(image, alt, eager) {
 
 // ---------- post pages ----------
 for (const p of posts) {
+  // Photo rule: every post published from 2026-12-20 on needs 4-5 real photos (hero + 3-4 body figures).
+  if (p.date >= "2026-12-20") {
+    const photos = (p.image ? 1 : 0) + (p.body.match(/<figure\b/g) || []).length;
+    if (photos < 4 || photos > 5) throw new Error(`${p.slug}: needs 4-5 photos (hero + body figures), found ${photos}`);
+  }
   for (const r of p.related || []) if (!bySlug[r]) throw new Error(`${p.slug}: unknown related ${r}`);
   const related = (p.related?.length ? p.related.map((r) => bySlug[r]) : posts.filter((x) => x !== p).slice(0, 3));
   const schema = [
