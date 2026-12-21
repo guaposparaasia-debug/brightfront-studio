@@ -52,6 +52,8 @@ const PRODUCTS = {
   "ireland-travel-planner":         { name: "Ireland Travel Planner",                  file: "ireland-travel-planner.pdf" },
   "switzerland-travel-planner":     { name: "Switzerland Travel Planner",              file: "switzerland-travel-planner.pdf" },
   "austria-travel-planner":         { name: "Austria Travel Planner",                  file: "austria-travel-planner.pdf" },
+  "vietnam-travel-planner":         { name: "Vietnam Travel Planner",                  file: "vietnam-travel-planner.pdf" },
+  "vietnamese-travel-phrases":      { name: "Vietnamese Travel Phrase Cheat Sheet",    file: "vietnamese-travel-phrases.pdf" },
   "travel-phrase-duo":           { name: "Travel Phrase Duo (Japanese + Korean)",   file: "japanese-travel-phrases.pdf" },
 };
 
