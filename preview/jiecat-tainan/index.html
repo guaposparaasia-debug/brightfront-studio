@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>街貓咖啡｜台南中西區咖啡・茶・甜點（範例頁面）</title>
+<meta name="description" content="台南市中西區正德街「街貓咖啡」的網站範例。像貓窩一樣能放鬆休息的咖啡館，每週三公休。">
+<style>
+:root{--bg:#faf3ea;--ink:#2e1f1a;--muted:#8a6f63;--accent:#8c3b2e;--accent2:#c07a52;--card:#ffffff;--line:#ecdccb}
+*{box-sizing:border-box}
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#3a2a1c,#8c3b2e);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Songti TC","PMingLiU",serif;font-size:42px;margin:20px 0 6px;letter-spacing:.08em;font-weight:600}
+.hero .en{letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:#eac9a0}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#f7ead2}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Songti TC","PMingLiU",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#8c3b2e,#3a2a1c);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#f2e0c4;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.about-preview{margin:34px 0 0;background:#f7ead2;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#6e3226}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Songti TC","PMingLiU",serif;font-size:19px;color:var(--ink);letter-spacing:.06em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#f7ead2;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:31px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">🐱 台南中西區・慢慢休息的貓窩</span>
+  <h1>街貓咖啡</h1>
+  <div class="en">Street Cat Café, Tainan</div>
+  <p>每個人出門在外都像一隻街貓，需要與許多人打交道，有時需要一個暫時放鬆的貓窩休息。台南正德街巷子裡，燈光柔柔的，時間慢慢的。</p>
+  <div class="chips"><span>咖啡・茶・甜點</span><span>手作陶器</span><span>每週三公休</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="街貓咖啡店內，地球儀與魚形小燈"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>關於我們</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>「街貓咖啡」在台南市中西區正德街29巷1號。我們相信，每個人出門在外都像一隻街貓——要與許多人打交道，也需要一個能暫時放鬆、躲進去休息的貓窩。這裡就是那樣的地方：紅牆、舊木椅、地球儀和一盞盞暖黃的燈。</p><p>店裡有榻榻米式的座位區，可以坐著、靠著，慢慢喝一杯咖啡或茶，配一份甜點。菜單上的飲品靈感來自日常生活的片段——新菜單已經上線，有空再來街貓坐坐吧。</p><p>角落的木架上擺著手作陶杯、陶碗與陶盤，每一件的紋路都不一樣，像街貓身上的花紋，獨一無二。</p></div><img src="photo-1.jpg" alt="街貓咖啡榻榻米座位區"></div>
+  </section>
+  <section>
+    <h2>店裡的日常</h2>
+    <p class="lead">In the Café</p>
+    <div class="cards"><article class="card"><img src="photo-hero.jpg" alt="街貓咖啡店內一角"><div class="body"><h3>慢慢坐</h3><p>咖啡、茶與甜點，配上柔和的燈光——不用趕時間，坐下來休息一下。</p></div></article><article class="card"><img src="photo-2.jpg" alt="木架上的手作陶器"><div class="body"><h3>手作陶器</h3><p>陶杯、陶碗與陶盤靜靜排在木架上，每一件都有自己的紋路與表情。</p></div></article><article class="card"><img src="photo-3.jpg" alt="手作陶碗與陶杯特寫"><div class="body"><h3>新菜單上線</h3><p>從日常片段發想的咖啡、茶與甜點，新菜單已經準備好等你來嚐。</p></div></article></div>
+  </section>
+  <section>
+    <h2>來店資訊</h2>
+    <p class="lead">Visit</p>
+    <div class="info"><div class="box"><h3>來店資訊</h3><table><tr><th>地址</th><td>台南市中西區正德街29巷1號</td></tr><tr><th>公休</th><td>每週三公休</td></tr><tr><th>最新消息</th><td>Facebook「街貓咖啡店」</td></tr></table></div><div class="box"><h3>關於街貓咖啡</h3><table><tr><th>特色</th><td>像貓窩一樣能放鬆休息的咖啡館</td></tr><tr><th>提供</th><td>咖啡、茶、甜點與手作陶器</td></tr><tr><th>氛圍</th><td>柔光、慢時間（Soft light, slow time）</td></tr></table></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>有空再來街貓坐坐吧</h2>
+    <p>在正德街的巷子裡，留一個位置給想休息的你。</p>
+    <a class="btn" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/jiecat-tainan/">向店家諮詢</a>
+  </div>
+  <div class="about-preview">
+    <b>關於本頁面：</b>本頁面是由 Brightfront Studio 製作的網站範例（樣本）。內容依據店家公開資訊製作。實際訂購與洽詢，請直接與店家聯繫。
+  </div>
+</div>
+<footer>
+  <div class="fname">街貓咖啡</div>
+  <p>台南市中西區正德街29巷1號<br>Preview sample by Brightfront Studio</p>
+</footer>
+<div class="actionbar">
+  <a class="call" href="https://www.facebook.com/p/%E8%A1%97%E8%B2%93%E5%92%96%E5%95%A1%E5%BA%97-61574159129087/">💬 Facebook</a>
+  <a class="go" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/jiecat-tainan/">諮詢這個範例</a>
+</div>
+</body>
+</html>
