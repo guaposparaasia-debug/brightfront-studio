@@ -2,6 +2,7 @@
 // Fails if a post published from 2026-12-18 on has fewer than 2 prose internal links to other AI After 50 posts,
 // if the byline is missing the middot before the reading time, or if the
 // favicon data URI contains a raw space.
+// Also fails if any blog or AI After 50 page, or blog post source, has a visible photo caption.
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 const root = new URL("../ai/", import.meta.url).pathname;
 const args = process.argv.slice(2);
@@ -22,5 +23,14 @@ for (const slug of slugs) {
   if (icon && icon[1].includes(" ")) errs.push("favicon data URI has an unencoded space (use %20)");
   if (errs.length) { bad++; console.error(`${slug}:\n  - ${errs.join("\n  - ")}`); }
 }
-if (bad) { console.error(`${bad} post(s) failed`); process.exit(1); }
+// Owner rule: no visible photo captions on either blog (alt text stays). Always checks every page.
+const repo = new URL("../", import.meta.url).pathname;
+for (const dir of ["ai", "blog", "scripts/blog-posts"]) {
+  for (const f of readdirSync(repo + dir, { recursive: true })) {
+    if (!f.endsWith(".html") || !/<figcaption\b/i.test(readFileSync(`${repo}${dir}/${f}`, "utf8"))) continue;
+    bad++;
+    console.error(`${dir}/${f}:\n  - remove the photo caption (<figcaption>); keep the alt text`);
+  }
+}
+if (bad) { console.error(`${bad} check(s) failed`); process.exit(1); }
 console.log("AI After 50 posts OK");
