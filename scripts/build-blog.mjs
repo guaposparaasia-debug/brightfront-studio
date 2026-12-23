@@ -33,7 +33,6 @@ const IMAGES = {
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const strip = (s) => s.replace(/<[^>]+>/g, "");
-const firstSentence = (s) => { const m = String(s).match(/^.*?[.!?](?=\s|$)/); return m ? m[0] : String(s); }; // plain one-sentence photo caption, derived from the image alt text
 const slugify = (s) => strip(s).toLowerCase().replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60).replace(/-$/, "");
 const fmtDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -165,6 +164,8 @@ function picture(image, alt, eager) {
 
 // ---------- post pages ----------
 for (const p of posts) {
+  // Owner rule: no visible photo captions (the alt text stays).
+  if (/<figcaption\b/i.test(p.body)) throw new Error(`${p.slug}: photos must not have captions (<figcaption>)`);
   // Photo rule: every post published from 2026-12-20 on needs 4-5 real photos (hero + 3-4 body figures).
   if (p.date >= "2026-12-20") {
     const photos = (p.image ? 1 : 0) + (p.body.match(/<figure\b/g) || []).length;
@@ -205,7 +206,7 @@ for (const p of posts) {
     <div class="wrap layout">
       <nav class="toc" aria-label="On this page"><p>On this page</p><ol>${p.toc.map((t) => `<li><a href="#${t.id}">${esc(t.t)}</a></li>`).join("")}</ol></nav>
       <article class="article">
-${p.image ? `<figure class="post-hero">${picture(p.image, p.imageAlt, true)}<figcaption>${esc(firstSentence(p.imageAlt))}</figcaption></figure>` : ""}
+${p.image ? `<figure class="post-hero">${picture(p.image, p.imageAlt, true)}</figure>` : ""}
 <div class="takeaways"><h2 class="tk">In short</h2><ul>
 ${p.takeaways.map((t) => `  <li>${t}</li>`).join("\n")}
 </ul></div>
