@@ -132,6 +132,8 @@ const posts = readdirSync(SRC).filter((f) => f.endsWith(".html")).map((f) => {
     toc.push({ id, t: strip(t) });
     return `<h2 id="${id}">${t}</h2>`;
   });
+  // Phones: a bare <table> (min-width 34rem in pages.css) makes the whole page scroll sideways.
+  meta.body = meta.body.replace(/(<div class="table-wrap">\s*)?(<table\b[\s\S]*?<\/table>)/g, (m, wrapped, table) => wrapped ? m : `<div class="table-wrap">${table}</div>`);
   if (meta.faq?.length) toc.push({ id: "faq", t: "Common questions" });
   meta.toc = toc;
   const words = strip(meta.body + (meta.faq || []).map((q) => q.q + " " + q.a).join(" ")).split(/\s+/).filter(Boolean).length;
