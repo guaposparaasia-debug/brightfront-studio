@@ -1,8 +1,9 @@
 # Blog photo log
 
-Pexels photo IDs used on the Second Act blog. Check here (and compare the images, since older
+Pexels photo IDs used on the Second Act blog and, where recorded, AI After 50. Check here (and compare the images, since older
 AI After 50 posts do not record IDs) before choosing new photos.
 
 | Date | Post | Pexels IDs |
 | --- | --- | --- |
 | 2026-12-24 | social-security-earnings-limit-2027-working-after-50 | 6765056, 8327540, 4476375, 7329664, 3846118 |
+| 2026-12-25 | car-insurance-renewal-went-up-ai-checks (AI After 50) | 6975208, 6540123, 6964119, 29217852, 7870684 |
