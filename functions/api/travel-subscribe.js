@@ -59,6 +59,8 @@ const PRODUCTS = {
   "peru-travel-planner":            { name: "Peru Travel Planner",                     file: "peru-travel-planner.pdf" },
   "peruvian-travel-phrases":        { name: "Peruvian Spanish Travel Phrase Cheat Sheet", file: "peruvian-travel-phrases.pdf" },
   "new-zealand-travel-planner":     { name: "New Zealand Travel Planner",              file: "new-zealand-travel-planner.pdf" },
+  "chile-travel-planner":           { name: "Chile Travel Planner",                    file: "chile-travel-planner.pdf" },
+  "chilean-travel-phrases":         { name: "Chilean Spanish Travel Phrase Cheat Sheet", file: "chilean-travel-phrases.pdf" },
   "travel-phrase-duo":           { name: "Travel Phrase Duo (Japanese + Korean)",   file: "japanese-travel-phrases.pdf" },
 };
 
