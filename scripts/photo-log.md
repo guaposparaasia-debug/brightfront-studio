@@ -8,3 +8,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-24 | social-security-earnings-limit-2027-working-after-50 | 6765056, 8327540, 4476375, 7329664, 3846118 |
 | 2026-12-25 | car-insurance-renewal-went-up-ai-checks (AI After 50) | 6975208, 6540123, 6964119, 29217852, 7870684 |
 | 2026-12-25 | medicare-part-b-premium-2027-irmaa-one-good-year | 7477702, 12636455, 6963030, 8439679 |
+| 2026-12-25 | spam-calls-3-phone-settings-silence-after-50 (AI After 50) | 5257221, 5637529, 3779770, 1350462 |
