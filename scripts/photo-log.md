@@ -11,3 +11,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-25 | spam-calls-3-phone-settings-silence-after-50 (AI After 50) | 5257221, 5637529, 3779770, 1350462 |
 | 2026-12-25 | travel/chile-travel-planner and travel/chilean-travel-phrases pages | 25067987, 30807414, 33432911 |
 | 2026-12-25 | hospital-bill-too-high-ai-checks-before-you-pay (AI After 50) | 7688187, 8413336, 8296970, 8123861, 7108329 |
+| 2026-12-25 | internet-bill-went-up-ai-checks (AI After 50) | 8972561, 32698507, 5231330, 10223594 |
