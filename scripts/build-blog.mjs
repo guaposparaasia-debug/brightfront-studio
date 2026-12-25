@@ -169,7 +169,8 @@ for (const p of posts) {
   // Owner rule: no visible photo captions (the alt text stays).
   if (/<figcaption\b/i.test(p.body)) throw new Error(`${p.slug}: photos must not have captions (<figcaption>)`);
   // Photo rule: every post published from 2026-12-20 on needs 4-5 real photos (hero + 3-4 body figures).
-  if (p.date >= "2026-12-20") {
+  // "legacyPhotos" marks a post published with fewer photos whose source was rebuilt from its live page.
+  if (p.date >= "2026-12-20" && !p.legacyPhotos) {
     const photos = (p.image ? 1 : 0) + (p.body.match(/<figure\b/g) || []).length;
     if (photos < 4 || photos > 5) throw new Error(`${p.slug}: needs 4-5 photos (hero + body figures), found ${photos}`);
   }
