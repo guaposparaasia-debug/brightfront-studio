@@ -18,3 +18,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-26 | electric-bill-doubled-winter-ai-checks-before-you-pay (AI After 50) | 6975185, 12274476, 7616651, 36788832, 5196820 |
 | 2026-12-26 | water-bill-suddenly-high-ai-checks-before-you-call-plumber (AI After 50) | 4494653, 3963073, 2583028, 33266833, 6419128 |
 | 2026-12-26 | property-tax-bill-jumped-ai-checks-before-the-deadline (AI After 50) | 5178055, 9810172, 4792479, 667221 |
+| 2026-12-26 | mobile-notary-business-after-50 | 8815837, 6358841, 8052206, 8730374, 16401903 |
