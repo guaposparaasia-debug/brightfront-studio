@@ -16,3 +16,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-26 | check-gift-card-balance-fake-site-signs (AI After 50) | 5031038, 8185916, 7680151, 7755457 |
 | 2026-12-26 | senior-move-manager-after-50 | 6942741, 8848781, 7217846, 7218513, 8441861 |
 | 2026-12-26 | electric-bill-doubled-winter-ai-checks-before-you-pay (AI After 50) | 6975185, 12274476, 7616651, 36788832, 5196820 |
+| 2026-12-26 | water-bill-suddenly-high-ai-checks-before-you-call-plumber (AI After 50) | 4494653, 3963073, 2583028, 33266833, 6419128 |
