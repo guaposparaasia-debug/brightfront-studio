@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>阿玉蔴粩專賣店 ayufoods｜新北金山老街手工蔴粩（範例頁面）</title>
+<meta name="description" content="新北市金山老街「阿玉蔴粩專賣店」的網站範例。手工蔴粩、酥片、麻花與伴手禮盒。">
+<style>
+:root{--bg:#fbf5ea;--ink:#33211a;--muted:#7d6350;--accent:#a8262c;--accent2:#d09a5c;--card:#ffffff;--line:#eedfc6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#5a1a1c,#a8262c);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Songti TC","PMingLiU",serif;font-size:42px;margin:20px 0 6px;letter-spacing:.08em;font-weight:600}
+.hero .en{letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:#f1cf9a}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#fbead2}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover;object-position:center}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Songti TC","PMingLiU",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#a8262c,#5a1a1c);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#fbead2;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.about-preview{margin:34px 0 0;background:#f8ead3;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#7d6350}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Songti TC","PMingLiU",serif;font-size:19px;color:var(--ink);letter-spacing:.06em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#f8ead3;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:31px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two .card img{height:260px}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px}
+.plist th{width:auto;color:var(--ink);white-space:normal}
+.plist td{text-align:right;color:var(--accent);font-weight:700;white-space:nowrap}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;overflow-x:auto}
+.cmp th,.cmp td{width:auto}
+.cmp thead th{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-size:16px}
+.steps li b::before{content:counter(s) ". ";color:var(--accent)}
+.note{color:var(--muted);margin:14px 0 0;font-size:13px}
+@media(max-width:720px){.cards.two,.steps{grid-template-columns:1fr}.cards.two .card img{height:220px}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">🍘 金山老街手工蔴粩</span>
+  <h1>阿玉蔴粩</h1>
+  <div class="en">Ayufoods, Jinshan</div>
+  <p>金山第一家蔴粩專賣店。用新鮮的材料與手工方式，重現吃得到原味的古早味。</p>
+  <div class="chips"><span>手工蔴粩</span><span>酥片・麻花</span><span>伴手禮盒</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="各種口味的蔴粩"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>關於我們</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>阿玉蔴粩專賣店位在新北市金山老街，採用金山當地特產的地瓜與芋頭。</p><p>堅持以最新鮮的材料與健康的手工方式製作，把舊時美好的滋味，做成一顆顆香Q的蔴粩。</p></div><img src="photo-1.jpg" alt="綜合口味蔴粩"></div>
+  </section>
+  <section>
+    <h2>招牌點心</h2>
+    <p class="lead">Menu</p>
+    <div class="cards"><article class="card"><img src="photo-2.jpg" alt="花生粩"><div class="body"><h3>花生粩</h3><div class="price">NT$120</div><p>選用台灣新鮮花生，每日現炒、碾碎製成，是店內的熱銷口味。</p></div></article><article class="card"><img src="photo-3.jpg" alt="地瓜粩"><div class="body"><h3>地瓜粩</h3><div class="price">NT$120</div><p>使用金山在地特產地瓜的人氣口味。</p></div></article><article class="card"><img src="photo-4.jpg" alt="芋頭粩"><div class="body"><h3>芋頭粩</h3><div class="price">NT$120</div><p>芋頭削成薄片烤脆、手工捏碎，撒在外層。</p></div></article><article class="card"><img src="photo-5.jpg" alt="地瓜與芋頭酥片"><div class="body"><h3>酥片類</h3><p>地瓜片、芋頭片，纖薄酥脆。</p></div></article><article class="card"><img src="photo-6.jpg" alt="麻花"><div class="body"><h3>麻花類</h3><p>大麻花、小麻花、麻花丁與巧果。</p></div></article><article class="card"><img src="photo-7.jpg" alt="海洋風味蔴粩"><div class="body"><h3>海洋風味蔴粩</h3><p>肉鬆粩與魚鬆粩，鹹香的葷食口味。</p></div></article></div><p class="note">※另有黑芝麻、白芝麻、海苔芝麻、椰奶等口味，以及「遊金山禮盒」與「呷蔴粩禮盒」。照片引自店家官方網站。</p>
+  </section>
+  <section>
+    <h2>一顆蔴粩的製作過程</h2>
+    <p class="lead">How It Is Made</p>
+    <ol class="steps"><li><b>加麥芽</b>將特調麥芽倒入鍋中，甜度適中、不黏牙。</li><li><b>沾麥芽</b>把米果押入熱麥芽糖，讓每一顆均勻沾附。</li><li><b>甩乾麥芽</b>仔細甩到剛好的厚度，薄薄一層才好吃。</li><li><b>加入原料</b>要做什麼口味，就放入那種口味的原料。</li><li><b>拌勻沾黏</b>師傅以熟練的技巧，將米果與原料均勻甩拌。</li><li><b>完成起鍋</b>稍微放涼，即可包裝。</li></ol>
+  </section>
+  <section>
+    <h2>門市資訊</h2>
+    <p class="lead">Visit</p>
+    <div class="info"><div class="box"><h3>總店（金山老街）</h3><table><tr><th>地址</th><td>新北市金山區金包里街65號</td></tr><tr><th>平日</th><td>09:00–18:00</td></tr><tr><th>假日</th><td>09:00–20:00</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E9%87%91%E5%B1%B1%E5%8D%80%E9%87%91%E5%8C%85%E9%87%8C%E8%A1%9765%E8%99%9F%20%E9%98%BF%E7%8E%89%E8%94%B4%E7%B2%A9" rel="noopener" target="_blank">📍 在 Google 地圖查看</a></p></div><div class="box"><h3>中山店</h3><table><tr><th>地址</th><td>新北市金山區中山路110號</td></tr><tr><th>營業時間</th><td>09:00–21:00</td></tr><tr><th>訂購專線</th><td>02-2408-1889<br>02-2498-1189</td></tr><tr><th>信箱</th><td>ayufoods@gmail.com</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E9%87%91%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF110%E8%99%9F%20%E9%98%BF%E7%8E%89%E8%94%B4%E7%B2%A9" rel="noopener" target="_blank">📍 在 Google 地圖查看</a></p></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>帶一份金山的古早味回家</h2>
+    <p>自己吃或當伴手禮，歡迎來電詢問口味與禮盒。</p>
+    <a class="btn" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/ayufoods/">向店家諮詢</a>
+  </div>
+  <div class="about-preview"><b>關於本頁面：</b>本頁面是由 Brightfront Studio 製作的網站範例（樣本）。內容依據店家公開資訊製作。實際訂購與洽詢，請直接與店家聯繫。<br>如果您喜歡，可以把這個設計作為店家的官方網站上線。費用為開始製作時 $250、完成並經您核准後 $250，之後每月 $49 的照護方案（含主機託管、更新與修改、每月一次的 Google 評論檢查與每月一篇公告貼文）。</div>
+</div>
+<footer><div class="fname">阿玉蔴粩專賣店 ayufoods</div><p>新北市金山區金包里街65號<br>Preview sample by Brightfront Studio</p></footer>
+<div class="actionbar"><a class="call" href="tel:0224081889">📞 撥打電話</a><a class="go" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/ayufoods/">諮詢這個範例</a></div>
+</body>
+</html>
