@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Itami Bakery（イタミベーカリー）｜伊丹のルヴァンのパン屋（見本ページ）</title>
+<meta name="description" content="兵庫県伊丹市千僧のパン屋「Itami Bakery（イタミベーカリー）」のホームページ見本です。">
+<style>
+:root{--bg:#f9f5ee;--ink:#2a211a;--muted:#76685a;--accent:#9a5220;--accent2:#d3a878;--card:#ffffff;--line:#e9dcc9}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#2b1d14,#6b4124);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:44px;margin:20px 0 6px;letter-spacing:.14em;font-weight:600}
+.hero .en{letter-spacing:.34em;font-size:12px;text-transform:uppercase;color:#ecc99c}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#f6eadb}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover;object-position:center 55%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#6b4124,#2b1d14);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#f6eadb;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.btn.ghost{background:transparent;color:#fdf9f4;border:2px solid #fdf9f4;margin-left:10px}
+.about-preview{margin:34px 0 0;background:#f4e7d5;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#76685a}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:19px;color:var(--ink);letter-spacing:.1em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#f4e7d5;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:33px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+ .btn.ghost{margin-left:0;margin-top:10px}
+}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two .card img{height:260px}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px}
+.plist th{width:auto;color:var(--ink);white-space:normal}
+.plist td{text-align:right;color:var(--accent);font-weight:700;white-space:nowrap}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;overflow-x:auto}
+.cmp th,.cmp td{width:auto}
+.cmp thead th{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-size:16px}
+.steps li b::before{content:counter(s) ". ";color:var(--accent)}
+.note{color:var(--muted);margin:14px 0 0;font-size:13px}
+@media(max-width:720px){.cards.two,.steps{grid-template-columns:1fr}.cards.two .card img{height:220px}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">🌾 伊丹・千僧のパン屋</span>
+  <h1>Itami Bakery</h1>
+  <div class="en">Pain au Levain, Itami</div>
+  <p>国産有機小麦を自家製粉し、自家培養酵母「ルヴァン」で焼き上げる、毎日の食事パン。</p>
+  <div class="chips"><span>自家製粉の全粒粉</span><span>自家培養ルヴァン</span><span>国産有機小麦</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="オリーブ柄の布に並ぶ、香ばしく焼けたルヴァンのパン"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>お店について</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>Itami Bakery（イタミベーカリー）は、2020年2月11日に夫婦で開いたパン屋です。</p><p>店主はフランス人シェフのもとで伝統製法「ルヴァン」を学び、北海道で小麦の栽培から製粉、製パンまでを経験しました。</p><p>余計なものを加えず、小麦と自家培養酵母と塩だけで、じっくりと旨みを育てています。</p></div><img src="photo-1.jpg" alt="木の桶に植えたオリーブが並ぶ Itami Bakery の店先"></div>
+  </section>
+  <section>
+    <h2>おすすめのパン</h2>
+    <p class="lead">Lineup</p>
+    <div class="cards"><article class="card"><img src="photo-2.jpg" alt="伊丹（パン・オ・ルヴァン・ビオ）"><div class="body"><h3>伊丹（パン・オ・ルヴァン・ビオ）</h3><div class="price">1,500円</div><p>有機栽培の全粒粉と淡路島の自凝雫塩、水、ルヴァンだけで焼く、お店を象徴する食事パンです。</p></div></article><article class="card"><img src="photo-3.jpg" alt="カンパーニュ・ビオ"><div class="body"><h3>カンパーニュ・ビオ</h3><div class="price">1,500円</div><p>有機全粒粉80％に、北海道産の有機ライ麦を20％。シチューやチーズによく合います。</p></div></article><article class="card"><img src="photo-4.jpg" alt="ブリオッシュ"><div class="body"><h3>ブリオッシュ</h3><div class="price">1,500円</div><p>ほんのりとした甘みとリッチな口当たり。どっしりとした重厚感のある一品です。</p></div></article><article class="card"><img src="photo-5.jpg" alt="いちじくクルミパン"><div class="body"><h3>いちじくクルミパン</h3><div class="price">2,600円</div><p>有機栽培のドライイチジクと有機クルミを、ふんだんに練り込みました。</p></div></article><article class="card"><img src="photo-6.jpg" alt="パン・オ・フリュイ"><div class="body"><h3>パン・オ・フリュイ</h3><div class="price">2,600円</div><p>有機レーズンやクランベリー、柑橘のピールが香る、ワインにも合うパンです。</p></div></article><article class="card"><img src="photo-7.jpg" alt="ブラックエンマーとスペルトの古代小麦のパン"><div class="body"><h3>古代小麦のパン</h3><div class="price">1,200円</div><p>北海道・中川農場のブラックエンマーとスペルト。ナッツを思わせる香ばしさです。</p></div></article></div><p class="note">※価格は税込です。写真はお店の公式サイトの掲載写真です。</p>
+  </section>
+  <section>
+    <h2>ご予約・お取り寄せ</h2>
+    <p class="lead">Order</p>
+    <ol class="steps"><li><b>お取り置き</b>お電話またはInstagramのDMで、前日までのご予約がおすすめです。</li><li><b>サイズ</b>ホールのほか1/2サイズも。1/4サイズが選べるパンもあります。</li><li><b>全国へ</b>オンラインショップとパンの定期便もご用意しています。</li></ol>
+  </section>
+  <section>
+    <h2>営業時間・アクセス</h2>
+    <p class="lead">Hours &amp; Access</p>
+    <div class="info"><div class="box"><h3>営業時間</h3><table><tr><th>営業時間</th><td>12:00〜18:00<br>（売り切れ次第終了）</td></tr><tr><th>定休日</th><td>不定期<br>イベント出店が多いため、ご来店前に公式サイトの営業日カレンダーをご確認ください</td></tr><tr><th>お支払い</th><td>現金・クレジットカード・電子マネー</td></tr></table></div><div class="box"><h3>アクセス</h3><table><tr><th>住所</th><td>〒664-0898<br>兵庫県伊丹市千僧6丁目9 タカラビル103</td></tr><tr><th>最寄り</th><td>阪急「伊丹駅」から徒歩17分<br>JR「伊丹駅」から徒歩27分</td></tr><tr><th>駐車場</th><td>近隣のコインパーキングをご利用ください</td></tr><tr><th>電話</th><td>090-5466-3539</td></tr><tr><th>メール</th><td>itamibakery2020@gmail.com</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%85%B5%E5%BA%AB%E7%9C%8C%E4%BC%8A%E4%B8%B9%E5%B8%82%E5%8D%83%E5%83%A76%E4%B8%81%E7%9B%AE9%20%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%93%E3%83%AB103%20Itami%20Bakery" rel="noopener" target="_blank">📍 Google マップで見る</a></p></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>いつもの食卓に、ルヴァンのパンを</h2>
+    <p>お取り置きのご予約は、お電話で承ります。</p>
+    <a class="btn" href="https://brightfrontdesign.com/ja/start/?ref=https://brightfrontdesign.com/preview/itami-bakery/">お店に相談する</a>
+  </div>
+  <div class="about-preview"><b>このページについて：</b>こちらは Brightfront Studio が制作したホームページの見本（サンプル）です。掲載内容はお店の公開情報をもとに作成しています。実際のご注文・お問い合わせは、お店へ直接ご連絡ください。<br>気に入っていただけたら、このデザインをお店の公式サイトとして公開できます。料金は、制作開始時に $250、完成してご承認いただいた後に $250、その後は月額 $49 のケアプラン（ホスティング・更新・修正、Google クチコミの月次チェック、お知らせ投稿 月1回込み）です。</div>
+</div>
+<footer><div class="fname">Itami Bakery（イタミベーカリー）</div><p>兵庫県伊丹市千僧6丁目9 タカラビル103<br>Preview sample by Brightfront Studio</p></footer>
+<div class="actionbar"><a class="call" href="tel:09054663539">📞 電話する</a><a class="go" href="https://brightfrontdesign.com/ja/start/?ref=https://brightfrontdesign.com/preview/itami-bakery/">この見本について相談する</a></div>
+</body>
+</html>

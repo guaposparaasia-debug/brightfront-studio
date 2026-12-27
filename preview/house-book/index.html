@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>書屋花甲Ｘ而立書店｜台北大安獨立書店與續食餐廳（範例頁面）</title>
+<meta name="description" content="台北市大安區羅斯福路「書屋花甲Ｘ而立書店」的網站範例。書店、續食定食、咖啡與包場活動。">
+<style>
+:root{--bg:#f5f5f1;--ink:#23282f;--muted:#666e78;--accent:#1f4f86;--accent2:#9db6d1;--card:#ffffff;--line:#dde2e6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#16283f,#2f5d8f);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Songti TC","PMingLiU",serif;font-size:42px;margin:20px 0 6px;letter-spacing:.08em;font-weight:600}
+.hero .en{letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:#cfe0f0}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#eaf1f8}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover;object-position:center 55%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Songti TC","PMingLiU",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#2f5d8f,#16283f);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#eaf1f8;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.about-preview{margin:34px 0 0;background:#e6edf4;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#666e78}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Songti TC","PMingLiU",serif;font-size:19px;color:var(--ink);letter-spacing:.06em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#e6edf4;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:31px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two .card img{height:260px}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px}
+.plist th{width:auto;color:var(--ink);white-space:normal}
+.plist td{text-align:right;color:var(--accent);font-weight:700;white-space:nowrap}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;overflow-x:auto}
+.cmp th,.cmp td{width:auto}
+.cmp thead th{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-size:16px}
+.steps li b::before{content:counter(s) ". ";color:var(--accent)}
+.note{color:var(--muted);margin:14px 0 0;font-size:13px}
+@media(max-width:720px){.cards.two,.steps{grid-template-columns:1fr}.cards.two .card img{height:220px}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">📖 台北大安・書店與餐廳</span>
+  <h1>書屋花甲Ｘ而立書店</h1>
+  <div class="en">Housebook60 &amp; Restaurant, Taipei</div>
+  <p>人們吃飽後，也讓腦袋吃飽。</p>
+  <div class="chips"><span>獨立書店</span><span>續食定食・咖啡</span><span>包場・活動</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="店員手持咖啡，桌上擺著各式冷熱飲品"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>關於我們</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>書屋花甲 2016 年從南機場開始，教導青少年學習咖啡，讓他們在進入社會前，找到肯定自己的方式。</p><p>2017 年推出「續食定食」，把外表不起眼的醜蔬果，用心整理成一道道營養的料理。</p><p>2021 年於溫州商圈擴大經營「書屋花甲Ｘ而立書店」，門口的「食享冰箱」，有需要的人都能取用。</p></div><img src="photo-1.jpg" alt="穿紅色上衣的長者在書屋花甲吧台前開懷大笑"></div>
+  </section>
+  <section>
+    <h2>續食定食與早午餐</h2>
+    <p class="lead">Meals</p>
+    <div class="cards"><article class="card"><img src="photo-2.jpg" alt="木托盤上的炸豬排嫩蛋丼定食"><div class="body"><h3>炸豬排嫩蛋丼</h3><div class="price">$380</div><p>續食定食之一，搭配多樣小菜與湯品。</p></div></article><article class="card"><img src="photo-3.jpg" alt="木托盤上的蔥鹽照燒雞腿丼定食"><div class="body"><h3>蔥鹽照燒雞腿丼</h3><div class="price">$380</div><p>續食定食之一，另有五辛素與奶蛋素選擇。</p></div></article><article class="card"><img src="photo-4.jpg" alt="法式吐司、德式香腸、培根與炒蛋的早午餐盤"><div class="body"><h3>里長伯的大肚子豐盛早餐</h3><div class="price">$330</div><p>法式吐司、德式香腸、培根、炒蛋與生菜沙拉。</p></div></article></div>
+  </section>
+  <section>
+    <h2>甜點與咖啡</h2>
+    <p class="lead">Sweets &amp; Coffee</p>
+    <div class="cards"><article class="card"><img src="photo-5.jpg" alt="切片巧克力櫻桃蛋糕"><div class="body"><h3>靜·月</h3><div class="price">$160</div><p>巧克力櫻桃蛋糕，另有整模販售。</p></div></article><article class="card"><img src="photo-6.jpg" alt="生乳捲切片"><div class="body"><h3>生乳捲</h3><div class="price">$130</div><p>經典甜點，另有整模販售。</p></div></article><article class="card"><img src="photo-7.jpg" alt="印有書屋花甲標誌的咖啡豆包裝"><div class="body"><h3>自烘咖啡豆</h3><div class="price">$300</div><p>堅果與果乾風味，平衡感佳，尾韻較為輕盈。</p></div></article></div><p class="note">※價格依官方網站菜單，單位為新台幣。照片引自店家官方網站。</p>
+  </section>
+  <section>
+    <h2>書店與空間</h2>
+    <p class="lead">Books &amp; Events</p>
+    <ol class="steps"><li><b>而立書店</b>希望讓疲憊的心，在這裡的空間與選書之間放鬆，重新出發。</li><li><b>主題書箱</b>由店姐親自調配專屬於您的主題書箱，定期寄送。</li><li><b>包場・外燴</b>餐飲、包場與活動，都歡迎來電洽詢。店內也常舉辦新書分享會與講座。</li></ol>
+  </section>
+  <section>
+    <h2>來店資訊</h2>
+    <p class="lead">Visit</p>
+    <div class="info"><div class="box"><h3>營業時間</h3><table><tr><th>平日</th><td>11:30–21:00</td></tr><tr><th>假日</th><td>10:30–21:00</td></tr><tr><th>公休</th><td>每週二<br>（特定公休日請見店內公告）</td></tr></table></div><div class="box"><h3>地點與聯絡</h3><table><tr><th>地址</th><td>台北市大安區羅斯福路三段283巷20號</td></tr><tr><th>電話</th><td>02-2368-0824</td></tr><tr><th>Instagram</th><td>@housebook28320</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%B8%89%E6%AE%B5283%E5%B7%B720%E8%99%9F%20%E6%9B%B8%E5%B1%8B%E8%8A%B1%E7%94%B2" rel="noopener" target="_blank">📍 在 Google 地圖查看</a></p></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>吃一份定食，帶一本書回家</h2>
+    <p>餐飲、包場與外燴，歡迎來電與店家聯繫。</p>
+    <a class="btn" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/house-book/">向店家諮詢</a>
+  </div>
+  <div class="about-preview"><b>關於本頁面：</b>本頁面是由 Brightfront Studio 製作的網站範例（樣本）。內容依據店家公開資訊製作。實際訂購與洽詢，請直接與店家聯繫。<br>如果您喜歡，可以把這個設計作為店家的官方網站上線。費用為開始製作時 $250、完成並經您核准後 $250，之後每月 $49 的照護方案（含主機託管、更新與修改、每月一次的 Google 評論檢查與每月一篇公告貼文）。</div>
+</div>
+<footer><div class="fname">書屋花甲Ｘ而立書店</div><p>台北市大安區羅斯福路三段283巷20號<br>Preview sample by Brightfront Studio</p></footer>
+<div class="actionbar"><a class="call" href="tel:0223680824">📞 撥打電話</a><a class="go" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/house-book/">諮詢這個範例</a></div>
+</body>
+</html>
