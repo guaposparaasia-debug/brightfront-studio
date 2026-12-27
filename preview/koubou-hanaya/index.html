@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>工房花屋｜世田谷・用賀の花屋とカフェ（見本ページ）</title>
+<meta name="description" content="東京都世田谷区上用賀、いらか道沿いの「工房花屋」のホームページ見本です。">
+<style>
+:root{--bg:#f4f6f2;--ink:#232a25;--muted:#65716a;--accent:#3f6b4d;--accent2:#9dbba4;--card:#ffffff;--line:#dbe4db}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#1c2a24,#3e5a48);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:44px;margin:20px 0 6px;letter-spacing:.14em;font-weight:600}
+.hero .en{letter-spacing:.34em;font-size:12px;text-transform:uppercase;color:#cfe0c8}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#e8f0e6}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover;object-position:center 45%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#3e5a48,#1c2a24);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#e8f0e6;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.btn.ghost{background:transparent;color:#fdf9f4;border:2px solid #fdf9f4;margin-left:10px}
+.about-preview{margin:34px 0 0;background:#e6eee5;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#65716a}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:19px;color:var(--ink);letter-spacing:.1em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#e6eee5;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:33px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+ .btn.ghost{margin-left:0;margin-top:10px}
+}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two .card img{height:260px}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px}
+.plist th{width:auto;color:var(--ink);white-space:normal}
+.plist td{text-align:right;color:var(--accent);font-weight:700;white-space:nowrap}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;overflow-x:auto}
+.cmp th,.cmp td{width:auto}
+.cmp thead th{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-size:16px}
+.steps li b::before{content:counter(s) ". ";color:var(--accent)}
+.note{color:var(--muted);margin:14px 0 0;font-size:13px}
+@media(max-width:720px){.cards.two,.steps{grid-template-columns:1fr}.cards.two .card img{height:220px}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">🌿 世田谷・用賀の花屋とカフェ</span>
+  <h1>工房花屋</h1>
+  <div class="en">Koubou Hanaya, Yoga</div>
+  <p>石畳の遊歩道「いらか道」沿い。花とカフェ、結婚式や撮影の空間づくりまで手がける工房です。</p>
+  <div class="chips"><span>季節の花のギフト</span><span>ネルドリップの珈琲</span><span>結婚式・フォト</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="白いカラーとグリーンの生け込み"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>お店について</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>工房花屋は、東急田園都市線「用賀駅」から歩いて5分ほど。世田谷美術館、砧公園へ続く石畳の遊歩道「いらか道」沿いにあります。</p><p>平成9年の設立以来、生花の販売に加え、ウェディング製作、空間制作、撮影・総合美術を手がけています。</p><p>お越しの際は、事前にご連絡をいただければ幸いです。</p></div><img src="photo-1.jpg" alt="緑の木々に囲まれた石畳の遊歩道"></div>
+  </section>
+  <section>
+    <h2>花とカフェ、特別な日に</h2>
+    <p class="lead">Flowers, Cafe &amp; Wedding</p>
+    <div class="cards"><article class="card"><img src="photo-2.jpg" alt="テーブルに飾られた花とキャンドルスタンド"><div class="body"><h3>花のギフト</h3><p>新鮮な季節のお花のギフトを、全国へお送りします。</p></div></article><article class="card"><img src="photo-3.jpg" alt="ネルドリップで珈琲を淹れる様子"><div class="body"><h3>カフェ</h3><p>オールドビーンズをネルドリップで淹れた珈琲をお楽しみいただけます。</p></div></article><article class="card"><img src="photo-4.jpg" alt="夜の庭とテラス席"><div class="body"><h3>結婚式・フォト</h3><p>1階から2階へ吹き抜ける広い空間で、結婚式やプレウェディングフォトを制作します。</p></div></article></div><p class="note">※写真はお店の公式サイトの掲載写真です。</p>
+  </section>
+  <section>
+    <h2>撮影・会場のご利用</h2>
+    <p class="lead">Location &amp; Studio</p>
+    <div class="plist"><table><tr><th>ムービー撮影（4時間〜）</th><td>1時間 33,000円〜</td></tr><tr><th>スチール撮影（4時間〜）</th><td>1時間 22,000円</td></tr><tr><th>ピアノ ヤマハCFⅢS</th><td>55,000円</td></tr><tr><th>ピアノ調律</th><td>33,000円</td></tr></table></div><p class="note">※価格は税込です。花・植物、一棟利用は別料金です。人数など詳しくはご相談ください。会場見学も承ります。</p>
+  </section>
+  <section>
+    <h2>営業時間・アクセス</h2>
+    <p class="lead">Hours &amp; Access</p>
+    <div class="info"><div class="box"><h3>営業時間</h3><table><tr><th>営業時間</th><td>9:00〜19:00</td></tr><tr><th>カフェ</th><td>10:00〜19:00</td></tr><tr><th>ご来店</th><td>事前のご連絡がおすすめです</td></tr></table></div><div class="box"><h3>アクセス</h3><table><tr><th>住所</th><td>〒158-0098<br>東京都世田谷区上用賀5-8-11</td></tr><tr><th>最寄り</th><td>東急田園都市線「用賀駅」北口から徒歩約5分</td></tr><tr><th>電話</th><td>03-3700-0872</td></tr><tr><th>メール</th><td>hanaya5811@gmail.com</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E4%B8%8A%E7%94%A8%E8%B3%805-8-11%20%E5%B7%A5%E6%88%BF%E8%8A%B1%E5%B1%8B" rel="noopener" target="_blank">📍 Google マップで見る</a></p></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>花のある空間で、特別な一日を</h2>
+    <p>お花のギフト、結婚式、撮影のご相談は、お電話またはメールで承ります。</p>
+    <a class="btn" href="https://brightfrontdesign.com/ja/start/?ref=https://brightfrontdesign.com/preview/koubou-hanaya/">お店に相談する</a>
+  </div>
+  <div class="about-preview"><b>このページについて：</b>こちらは Brightfront Studio が制作したホームページの見本（サンプル）です。掲載内容はお店の公開情報をもとに作成しています。実際のご注文・お問い合わせは、お店へ直接ご連絡ください。<br>気に入っていただけたら、このデザインをお店の公式サイトとして公開できます。料金は、制作開始時に $250、完成してご承認いただいた後に $250、その後は月額 $49 のケアプラン（ホスティング・更新・修正、Google クチコミの月次チェック、お知らせ投稿 月1回込み）です。</div>
+</div>
+<footer><div class="fname">工房花屋</div><p>東京都世田谷区上用賀5-8-11<br>Preview sample by Brightfront Studio</p></footer>
+<div class="actionbar"><a class="call" href="tel:0337000872">📞 電話する</a><a class="go" href="https://brightfrontdesign.com/ja/start/?ref=https://brightfrontdesign.com/preview/koubou-hanaya/">この見本について相談する</a></div>
+</body>
+</html>
