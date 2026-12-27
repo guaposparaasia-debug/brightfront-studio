@@ -239,8 +239,10 @@ ${p.faq.map((q) => `<details><summary>${esc(q.q)}</summary><p>${q.a}</p></detail
 }
 
 // ---------- index ----------
-const card = (p, tag = "h3") => `<li>${p.image ? `<a href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true">${picture(p.image, "", false)}</a>` : ""}<div class="pl-body"><p class="cat">${esc(p.category)}</p><${tag}><a href="/blog/${p.slug}/">${esc(p.h1)}</a></${tag}><p>${esc(p.description)}</p><p class="pl-meta">${p.minutes} min read</p></div></li>`;
-const feat = posts.find((p) => p.featured) || posts[0];
+// "latest" cards (top of the index) also show the publish date; the first one loads its photo eagerly.
+const card = (p, tag = "h3", { latest = false, eager = false } = {}) => `<li>${p.image ? `<a href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true">${picture(p.image, "", eager)}</a>` : ""}<div class="pl-body"><p class="cat">${esc(p.category)}</p><${tag}><a href="/blog/${p.slug}/">${esc(p.h1)}</a></${tag}><p>${esc(p.description)}</p><p class="pl-meta">${latest ? `<time datetime="${p.date}">${fmtDate(p.date)}</time> · ` : ""}${p.minutes} min read</p></div></li>`;
+// posts is already sorted newest first (date, then "order" for same-day posts).
+const latestPosts = posts.slice(0, 4);
 const indexSchema = [
   { "@context": "https://schema.org", "@type": "Blog", name: BLOG, description: BLOG_TAG, url: SITE + "/blog/", inLanguage: "en", publisher: ORG,
     blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: p.url, datePublished: p.date })) },
@@ -263,10 +265,9 @@ const indexHtml = head({
       </div>
     </div>
     <div class="wrap">
-      <h2 class="sr-only">Latest article</h2>
-      <article class="featured"><a href="/blog/${feat.slug}/" tabindex="-1" aria-hidden="true">${picture(feat.image, "", true)}</a><div class="pl-body"><p class="cat">Start here · ${esc(feat.cluster)}</p><h2><a href="/blog/${feat.slug}/">${esc(feat.h1)}</a></h2><p>${esc(feat.description)}</p><p class="pl-meta">${feat.minutes} min read</p></div></article>
+      <section aria-labelledby="latest-articles"><h2 id="latest-articles">Latest articles</h2><ul class="post-list">${latestPosts.map((p, i) => card(p, "h3", { latest: true, eager: i === 0 })).join("")}</ul></section>
 ${clusters.map((c) => {
-  const list = posts.filter((p) => p.cluster === c && p !== feat);
+  const list = posts.filter((p) => p.cluster === c);
   if (!list.length) return "";
   return `      <section aria-labelledby="${slugify(c)}"><h2 id="${slugify(c)}">${esc(c)}</h2><ul class="post-list">${list.map((p) => card(p)).join("")}</ul></section>`;
 }).join("\n")}
