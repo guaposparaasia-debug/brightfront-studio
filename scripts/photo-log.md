@@ -20,3 +20,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-26 | property-tax-bill-jumped-ai-checks-before-the-deadline (AI After 50) | 5178055, 9810172, 4792479, 667221 |
 | 2026-12-26 | mobile-notary-business-after-50 | 8815837, 6358841, 8052206, 8730374, 16401903 |
 | 2026-12-27 | unknown-charge-on-credit-card-ai-checks-before-you-call (AI After 50) | 39191627, 11344562, 3823488, 4174746, 3931599 |
+| 2026-12-27 | home-watch-business-after-50 | 7937217, 4061594, 7162333, 7414949, 8292791 |
