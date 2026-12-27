@@ -22,3 +22,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-27 | unknown-charge-on-credit-card-ai-checks-before-you-call (AI After 50) | 39191627, 11344562, 3823488, 4174746, 3931599 |
 | 2026-12-27 | home-watch-business-after-50 | 7937217, 4061594, 7162333, 7414949, 8292791 |
 | 2026-12-27 | rent-increase-letter-ai-checks-before-you-sign (AI After 50) | 6918494, 6172482, 29007345, 31663643, 8124179 |
+| 2026-12-27 | travel/argentina-travel-planner and travel/argentinian-travel-phrases pages | 27180675, 623174, 32910336 |
