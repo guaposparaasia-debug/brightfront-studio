@@ -24,3 +24,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-27 | rent-increase-letter-ai-checks-before-you-sign (AI After 50) | 6918494, 6172482, 29007345, 31663643, 8124179 |
 | 2026-12-27 | travel/argentina-travel-planner and travel/argentinian-travel-phrases pages | 27180675, 623174, 32910336 |
 | 2026-12-27 | virus-warning-pop-up-checks-before-you-call (AI After 50) | 15377739, 7971544, 16366100, 7551644, 8972802 |
+| 2026-12-27 | traffic-ticket-text-threat-checks-before-you-pay (AI After 50) | 7545044, 16310595, 3751006, 23496952, 8631553 |
