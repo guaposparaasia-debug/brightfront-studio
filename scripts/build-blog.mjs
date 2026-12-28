@@ -97,7 +97,7 @@ const FOOT = `
         <strong>${BLOG} · by Brightfront Studio</strong>
         <p class="fine">${BLOG_TAG}. Plain-English guides, no jargon, no hype.</p>
         <nav aria-label="Footer">
-          <a href="/blog/">Blog</a><a href="/blog/about/">About &amp; editorial policy</a><a href="/blog/feed.xml">RSS</a><a href="/">Brightfront Studio</a><a href="/resources/">Website guides</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>
+          <a href="/blog/">Blog</a><a href="/blog/about/">About &amp; editorial policy</a><a href="/blog/feed.xml">RSS</a><a href="/">Brightfront Studio</a><a href="/resources/">Website guides</a><a href="/travel/">Travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>
         </nav>
       </div>
       <div>
@@ -280,7 +280,7 @@ ${clusters.map((c) => {
 // The blog index (only) also links to the free tools in its header and footer (added in #31).
 writeFileSync(join(OUT, "index.html"), indexHtml
   .replace('<a href="/resources/">Website guides</a><a href="/travel/">Travel</a><a href="/#pricing">Pricing</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/travel/">Travel</a><a href="/#pricing">Pricing</a>')
-  .replace('<a href="/resources/">Website guides</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/travel/">Free travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a>'));
+  .replace('<a href="/resources/">Website guides</a><a href="/travel/">Travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a>', '<a href="/resources/">Website guides</a><a href="/tools/">Free tools</a><a href="/travel/">Travel planners</a><a href="https://ai.brightfrontdesign.com/">AI After 50</a><a href="/contact/">Contact</a>'));
 
 // ---------- about / editorial policy ----------
 const aboutUrl = SITE + "/blog/about/";

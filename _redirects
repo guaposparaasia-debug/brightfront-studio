@@ -4,3 +4,10 @@
 # so send those URLs to the real blog.
 /ai https://ai.brightfrontdesign.com/ 301
 /ai/* https://ai.brightfrontdesign.com/:splat 301
+
+# Travel pricing change (2026-12-28): the Everything Bundle and the free downloads are gone;
+# each PDF is $8 on Gumroad.
+/travel/everything-bundle /travel/ 301
+/travel/everything-bundle/ /travel/ 301
+/travel/thanks /travel/ 301
+/travel/thanks/ /travel/ 301
