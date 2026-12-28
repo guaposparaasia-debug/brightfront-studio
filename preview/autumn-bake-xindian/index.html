@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>歐庭烘焙工作室 Autumn Bake｜新店可麗露與手工餅乾（範例頁面）</title>
+<meta name="description" content="新北市新店區北新路「歐庭烘焙工作室」的網站範例。可麗露、手工餅乾、客製餅乾與客製化蛋糕。">
+<style>
+:root{--bg:#faf6f0;--ink:#2f251e;--muted:#76695e;--accent:#8f4a1c;--accent2:#dcb893;--card:#ffffff;--line:#eadfd1}
+*{box-sizing:border-box}
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#33190c,#8f4a1c);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Songti TC","PMingLiU",serif;font-size:42px;margin:20px 0 6px;letter-spacing:.08em;font-weight:600}
+.hero .en{letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:#f0d5b8}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#f8ece0}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover;object-position:center 12%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Songti TC","PMingLiU",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#8f4a1c,#33190c);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#f8ece0;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.about-preview{margin:34px 0 0;background:#f6eadd;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#76695e}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Songti TC","PMingLiU",serif;font-size:19px;color:var(--ink);letter-spacing:.06em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#f6eadd;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:31px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two .card img{height:260px}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px}
+.plist th{width:auto;color:var(--ink);white-space:normal}
+.plist td{text-align:right;color:var(--accent);font-weight:700;white-space:nowrap}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;overflow-x:auto}
+.cmp th,.cmp td{width:auto}
+.cmp thead th{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-size:16px}
+.steps li b::before{content:counter(s) ". ";color:var(--accent)}
+.note{color:var(--muted);margin:14px 0 0;font-size:13px}
+@media(max-width:720px){.cards.two,.steps{grid-template-columns:1fr}.cards.two .card img{height:220px}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">🍪 新北新店・手工烘焙</span>
+  <h1>歐庭烘焙工作室</h1>
+  <div class="en">Autumn Bake, Xindian</div>
+  <p>嚴選食材，用心為您。可麗露、手工餅乾與客製餅乾，獻給身邊重要的人，也與您分享。</p>
+  <div class="chips"><span>since 2015</span><span>可麗露・手工餅乾</span><span>客製壓字餅乾</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="木盤上堆疊的可麗露，前方兩塊切開露出內餡"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>關於我們</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>歐庭烘焙工作室自 2015 年 7 月開始，每一份食材都用心挑選，用較天然、單純的原料製作，沒有看不懂的原料。</p><p>手工餅乾使用進口發酵奶油，搭配獨家低糖配方，不甜不膩。</p><p>本店製品均為蛋奶素，特定非蛋奶素商品將另外標註。</p></div><img src="photo-1.jpg" alt="烤架上剛出爐的可麗露"></div>
+  </section>
+  <section>
+    <h2>天使之鈴・可麗露</h2>
+    <p class="lead">Canelé</p>
+    <div class="cards"><article class="card"><img src="photo-2.jpg" alt="白盤上切開的原味可麗露"><div class="body"><h3>原味</h3><div class="price">65元／個</div><p>酥香外皮，內餡Q軟，焦香混著奶香。</p></div></article><article class="card"><img src="photo-3.jpg" alt="白盤上切開的巧克力可麗露"><div class="body"><h3>巧克力</h3><div class="price">65元／個</div><p>選用比利時可可粉製作。</p></div></article><article class="card"><img src="photo-4.jpg" alt="白盤上切開的抹茶可麗露"><div class="body"><h3>抹茶</h3><div class="price">65元／個</div><p>選用日本厚抹茶粉製作。</p></div></article></div><p class="note">※另有伯爵口味；綜合8入 480元／盒，口味可任選。無添加酒精。</p>
+  </section>
+  <section>
+    <h2>手工餅乾與客製餅乾</h2>
+    <p class="lead">Cookies</p>
+    <div class="cards two"><article class="card"><img src="photo-5.jpg" alt="壓有英文與日期字樣的原味、巧克力與抹茶餅乾"><div class="body"><h3>客製壓字餅乾</h3><div class="price">單片 35元起</div><p>原味、巧克力、抹茶三種口味，加上客製壓字。內容限英文、數字與部分符號，不限字數及行數。</p></div></article><article class="card"><img src="photo-6.jpg" alt="方盒裝的多種口味手工餅乾"><div class="body"><h3>綜合餅乾方盒</h3><div class="price">320元／盒</div><p>豆豆、全麥芝麻、蔓越莓、可可杏仁、黑糖燕麥等多種手工餅乾口味。</p></div></article></div><p class="note">※價格依官方網站，單位為新台幣。照片引自店家官方網站。</p>
+  </section>
+  <section>
+    <h2>訂購方式</h2>
+    <p class="lead">How to Order</p>
+    <ol class="steps"><li><b>私訊預訂</b>透過 LINE、Facebook 或 Instagram（@autumnbaketw）與店家聯絡，記下想購買的商品。</li><li><b>接近取貨日製作</b>產品皆於下訂後，接近取貨日才安排製作。節日檔期請盡早下訂。</li><li><b>客製化蛋糕</b>門市無現貨，請提前預訂。客製化與鮮奶油蛋糕限自取。</li></ol>
+  </section>
+  <section>
+    <h2>來店資訊</h2>
+    <p class="lead">Visit</p>
+    <div class="info"><div class="box"><h3>營業時間</h3><table><tr><th>週二至週五</th><td>11:30–19:00</td></tr><tr><th>週六</th><td>13:00–18:00</td></tr><tr><th>公休</th><td>每週日</td></tr><tr><th>週一</th><td>官網未標示，請先與店家確認</td></tr><tr><th>國定假日</th><td>店休另行公告</td></tr></table></div><div class="box"><h3>地點與聯絡</h3><table><tr><th>地址</th><td>231新北市新店區北新路一段37號</td></tr><tr><th>電話</th><td>0966-466823</td></tr><tr><th>電子郵件</th><td>autumnbaketw@gmail.com</td></tr><tr><th>Instagram</th><td>@autumnbaketw</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF%E4%B8%80%E6%AE%B537%E8%99%9F%20%E6%AD%90%E5%BA%AD%E7%83%98%E7%84%99%E5%B7%A5%E4%BD%9C%E5%AE%A4" rel="noopener" target="_blank">📍 在 Google 地圖查看</a></p></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>把心意，壓進一片餅乾裡</h2>
+    <p>可麗露、客製餅乾與蛋糕，歡迎與店家聯繫預訂。</p>
+    <a class="btn" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/autumn-bake-xindian/">向店家諮詢</a>
+  </div>
+  <div class="about-preview"><b>關於本頁面：</b>本頁面是由 Brightfront Studio 製作的網站範例（樣本）。內容依據店家公開資訊製作。實際訂購與洽詢，請直接與店家聯繫。<br>如果您喜歡，可以把這個設計作為店家的官方網站上線。費用為開始製作時 $250、完成並經您核准後 $250，之後每月 $49 的照護方案（含主機託管、更新與修改、每月一次的 Google 評論檢查與每月一篇公告貼文）。</div>
+</div>
+<footer><div class="fname">歐庭烘焙工作室</div><p>231新北市新店區北新路一段37號<br>Preview sample by Brightfront Studio</p></footer>
+<div class="actionbar"><a class="call" href="tel:0966466823">📞 撥打電話</a><a class="go" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/autumn-bake-xindian/">諮詢這個範例</a></div>
+</body>
+</html>
