@@ -28,7 +28,7 @@ const IMAGES = {
   "/img/store-food.webp": { w: 800, h: 533, set: "/img/store-food-480w.webp 480w, /img/store-food-800w.webp 800w", src: "/img/store-food-800w.webp" },
   "/img/08-phone.webp": { w: 752, h: 941, set: "/img/08-phone-480w.webp 480w, /img/08-phone.webp 752w", src: "/img/08-phone.webp" },
   "/img/store-beauty.webp": { w: 800, h: 533, set: "/img/store-beauty-480w.webp 480w, /img/store-beauty-800w.webp 800w", src: "/img/store-beauty-800w.webp" },
-  "/travel/img/japan-korea-combined-planner-cover.webp": { w: 827, h: 1170, set: "/travel/img/japan-korea-combined-planner-cover.webp 827w", src: "/travel/img/japan-korea-combined-planner-cover.webp" },
+  "/travel/img/japan-travel-planner-cover.webp": { w: 827, h: 1170, set: "/travel/img/japan-travel-planner-cover.webp 827w", src: "/travel/img/japan-travel-planner-cover.webp" },
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
