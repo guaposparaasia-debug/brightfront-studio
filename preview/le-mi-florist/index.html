@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>樂米花藝 Le Mi Florist｜彰化花藝設計與花藝課程（範例頁面）</title>
+<meta name="description" content="彰化市「樂米花藝 Le Mi Florist」的網站範例。花藝設計、花束、花藝證照課程與DIY材料包。">
+<style>
+:root{--bg:#faf6f4;--ink:#33282a;--muted:#7a6c6c;--accent:#8c4a55;--accent2:#dcbcbc;--card:#ffffff;--line:#ecdfdc}
+*{box-sizing:border-box}
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#3a1d24,#8c4a55);color:#fdf9f4;padding:64px 20px 0;text-align:center}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.hero h1{font-family:"Songti TC","PMingLiU",serif;font-size:42px;margin:20px 0 6px;letter-spacing:.08em;font-weight:600}
+.hero .en{letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:#f5d6d3}
+.hero p{max-width:640px;margin:18px auto 0;font-size:16px;color:#fbeeec}
+.hero .chips{margin:24px 0 34px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .chips span{background:#fdf9f4;color:var(--accent);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero-photo{max-width:920px;margin:0 auto;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -6px 40px rgba(0,0,0,.25)}
+.hero-photo img{width:100%;height:440px;object-fit:cover;object-position:center 52%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:"Songti TC","PMingLiU",serif;font-size:27px;margin:0 0 6px;letter-spacing:.05em}
+.lead{color:var(--muted);margin:0 0 22px}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.story img{border-radius:16px;height:320px;width:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .body{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .price{color:var(--accent);font-weight:800;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.info h3{margin:0 0 12px;font-size:18px;color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 4px;text-align:left;border-bottom:1px dashed var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;width:38%;white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.cta-band{margin:56px 0 0;background:linear-gradient(150deg,#8c4a55,#3a1d24);color:#fdf9f4;border-radius:20px;padding:38px 28px;text-align:center}
+.cta-band h2{color:#fdf9f4}
+.cta-band p{color:#fbeeec;max-width:560px;margin:8px auto 22px}
+.btn{display:inline-block;background:#fdf9f4;color:var(--accent);font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:16px}
+.about-preview{margin:34px 0 0;background:#f6e8e6;border:1px dashed var(--accent2);border-radius:16px;padding:22px 26px;font-size:14.5px;color:#7a6c6c}
+.about-preview b{color:var(--accent)}
+footer{padding:44px 20px 110px;text-align:center;color:var(--muted);font-size:13.5px}
+footer .fname{font-family:"Songti TC","PMingLiU",serif;font-size:19px;color:var(--ink);letter-spacing:.06em}
+.actionbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px;z-index:10}
+.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15px}
+.actionbar .call{background:#f6e8e6;color:var(--accent)}
+.actionbar .go{background:var(--accent);color:#fff}
+@media(max-width:720px){
+ .hero h1{font-size:31px}
+ .hero-photo img{height:260px}
+ .story,.cards,.info{grid-template-columns:1fr}
+ .story img{height:240px}
+}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two .card img{height:260px}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px}
+.plist th{width:auto;color:var(--ink);white-space:normal}
+.plist td{text-align:right;color:var(--accent);font-weight:700;white-space:nowrap}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;overflow-x:auto}
+.cmp th,.cmp td{width:auto}
+.cmp thead th{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-size:16px}
+.steps li b::before{content:counter(s) ". ";color:var(--accent)}
+.note{color:var(--muted);margin:14px 0 0;font-size:13px}
+@media(max-width:720px){.cards.two,.steps{grid-template-columns:1fr}.cards.two .card img{height:220px}.hero h1{font-size:30px}}
+.hero h1 small{display:block;font-size:.45em;letter-spacing:.12em;margin-top:6px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="badge">🌷 彰化・花藝設計工作室</span>
+  <h1>樂米花藝<small>Le Mi Florist</small></h1>
+  <div class="en">Floral Design Studio, Changhua</div>
+  <p>樂米唸成英文，是 LOVE ME。透過花藝，學習愛自己、與自己相處。</p>
+  <div class="chips"><span>鮮花・永生花</span><span>花藝證照課程</span><span>DIY材料包</span></div>
+  <div class="hero-photo"><img src="photo-hero.jpg" alt="白色花器中的白色永生花盆花"></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>關於樂米</h2>
+    <p class="lead">About</p>
+    <div class="story"><div><p>樂米花藝是位於彰化市的花藝工作室，提供鮮花、永生花與乾燥花，也承接客製化花禮、商業佈置與婚禮佈置。</p><p>老宅搭配歐洲古董傢俱，以工作室模式呈現，只使用高品質的鮮花與永生花。</p></div><img src="photo-1.jpg" alt="木凳上的紅玫瑰瓶花"></div>
+  </section>
+  <section>
+    <h2>花禮作品</h2>
+    <p class="lead">Flowers</p>
+    <div class="cards"><article class="card"><img src="photo-2.jpg" alt="白色桔梗韓式花束"><div class="body"><h3>清新白桔梗韓式花束</h3><div class="price">NT$2,000</div><p>鮮花花束，L 尺寸。</p></div></article><article class="card"><img src="photo-3.jpg" alt="奶茶色包裝的玫瑰永生花束"><div class="body"><h3>「我愛你」永生花花束</h3><div class="price">NT$1,580</div><p>韓式包裝，S 尺寸。</p></div></article><article class="card"><img src="photo-4.jpg" alt="奶油黃玫瑰永生花盆花"><div class="body"><h3>朝氣日和 永生花盆花</h3><div class="price">NT$4,380</div><p>奶油黃色系的永生花盆花。</p></div></article></div>
+  </section>
+  <section>
+    <h2>花藝課程</h2>
+    <p class="lead">Classes</p>
+    <div class="cards two"><article class="card"><img src="photo-5.jpg" alt="白紗包裝的紅玫瑰大花束"><div class="body"><h3>全方位商業花束包裝實務課程</h3><div class="price">NT$45,000</div><p>零基礎5天，學習韓式花束包裝、永生花嫁接與商業花束技巧。</p></div></article><article class="card"><img src="photo-6.jpg" alt="白色花瓶中的永生花作品"><div class="body"><h3>單堂體驗課程・永生花</h3><div class="price">NT$3,000</div><p>想先體驗花藝，可以從單堂課開始。</p></div></article></div><p class="note">※價格依官方網站，單位為新台幣。照片引自店家官方網站。</p>
+  </section>
+  <section>
+    <h2>工作室資訊</h2>
+    <p class="lead">Visit</p>
+    <div class="info"><div class="box"><h3>服務時間</h3><table><tr><th>客服時間</th><td>10:00–20:00</td></tr><tr><th>來訪前</th><td>採工作室模式，請先與店家聯繫</td></tr></table></div><div class="box"><h3>地點與聯絡</h3><table><tr><th>地址</th><td>彰化市永樂街44巷2號2樓</td></tr><tr><th>電話</th><td>0934-046-998</td></tr><tr><th>電子郵件</th><td>basanova23@gmail.com</td></tr><tr><th>Instagram</th><td>@lemiflorist</td></tr></table><p style="margin:12px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%B8%E6%A8%82%E8%A1%9744%E5%B7%B72%E8%99%9F%20%E6%A8%82%E7%B1%B3%E8%8A%B1%E8%97%9D" rel="noopener" target="_blank">📍 在 Google 地圖查看</a></p></div></div>
+  </section>
+  <div class="cta-band">
+    <h2>用一束花，說出心裡的話</h2>
+    <p>花禮訂製與花藝課程，歡迎來電與店家聯繫。</p>
+    <a class="btn" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/le-mi-florist/">向店家諮詢</a>
+  </div>
+  <div class="about-preview"><b>關於本頁面：</b>本頁面是由 Brightfront Studio 製作的網站範例（樣本）。內容依據店家公開資訊製作。實際訂購與洽詢，請直接與店家聯繫。<br>如果您喜歡，可以把這個設計作為店家的官方網站上線。費用為開始製作時 $250、完成並經您核准後 $250，之後每月 $49 的照護方案（含主機託管、更新與修改、每月一次的 Google 評論檢查與每月一篇公告貼文）。</div>
+</div>
+<footer><div class="fname">樂米花藝 Le Mi Florist</div><p>彰化市永樂街44巷2號2樓<br>Preview sample by Brightfront Studio</p></footer>
+<div class="actionbar"><a class="call" href="tel:0934046998">📞 撥打電話</a><a class="go" href="https://brightfrontdesign.com/zh/start/?ref=https://brightfrontdesign.com/preview/le-mi-florist/">諮詢這個範例</a></div>
+</body>
+</html>
