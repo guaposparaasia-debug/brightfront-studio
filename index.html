@@ -6,34 +6,36 @@
   <!-- Language: send ja/zh browsers to /ja/ or /zh/ unless the visitor picked a language in the switcher (localStorage "bf_lang").
        Client-side only, skipped for bots, so crawlers and hreflang are unaffected. -->
   <script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|Googlebot|bingbot/i.test(navigator.userAgent||""))return;var p=location.pathname;if(p!=="/"&&p!=="/index.html")return;var s=null;try{s=localStorage.getItem("bf_lang")}catch(x){}if(s)return;var l=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();var t=l.indexOf("ja")===0?"/ja/":l.indexOf("zh")===0?"/zh/":"";if(t)location.replace(t+location.search+location.hash)}catch(x){}})();document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("nav.lang a[hreflang]");if(!a)return;try{localStorage.setItem("bf_lang",a.getAttribute("hreflang").slice(0,2).toLowerCase())}catch(x){}});</script>
-  <title>Small Business Websites: $250 to Start, $250 Only After You Approve | Brightfront Studio</title>
-  <meta name="description" content="Affordable small business websites for cafes, salons, bakeries and food trucks: $250 to start, $250 when you approve it, then the $49/month Care Plan for hosting and updates.">
+  <!-- Older pages link to website-building sections that used to be here (/#pricing, /#contact ...): send those to the website order page. -->
+  <script>if(/^#(pricing|contact|how|whats-included|shops|timeline|examples|included|maintenance|about-service)$/.test(location.hash))location.replace("/start/");</script>
+  <title>Front Desk: Google Review Replies for Shops in Japan | Brightfront Studio</title>
+  <meta name="description" content="We reply to your Google reviews in Japanese, English, Korean and Traditional Chinese, and post to your Google Business Profile every week. ¥25,000 a month.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Brightfront Studio">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://brightfrontdesign.com/">
-  <meta property="og:title" content="Small Business Websites: $250 to Start, $250 Only After You Approve | Brightfront Studio">
-  <meta property="og:description" content="$250 to start, $250 when you approve it, then the $49/month Care Plan. We handle hosting, updates and changes.">
-  <meta property="og:image" content="https://brightfrontdesign.com/img/blog/how-to-get-your-first-customers-1200w.webp">
-  <meta property="og:image:width" content="1260">
-  <meta property="og:image:height" content="1890">
-  <meta property="og:image:alt" content="A silver-haired cafe owner preparing coffee behind her cafe counter.">
+  <meta property="og:title" content="Front Desk: Google Review Replies for Shops in Japan | Brightfront Studio">
+  <meta property="og:description" content="We reply to your Google reviews in Japanese, English, Korean and Traditional Chinese, and post to your Google Business Profile every week. ¥25,000 a month.">
+  <meta property="og:image" content="https://brightfrontdesign.com/img/ja-front-desk/shop-kyoto.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="The street front of a small traditional shop in Japan.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Small Business Websites: $250 to Start, $250 Only After You Approve | Brightfront Studio">
-  <meta name="twitter:description" content="$250 to start, $250 when you approve it, then the $49/month Care Plan. We handle hosting, updates and changes.">
-  <meta name="twitter:image" content="https://brightfrontdesign.com/img/blog/how-to-get-your-first-customers-1200w.webp">
-  <meta name="twitter:image:alt" content="A silver-haired cafe owner preparing coffee behind her cafe counter.">
+  <meta name="twitter:title" content="Front Desk: Google Review Replies for Shops in Japan | Brightfront Studio">
+  <meta name="twitter:description" content="We reply to your Google reviews in Japanese, English, Korean and Traditional Chinese, and post to your Google Business Profile every week. ¥25,000 a month.">
+  <meta name="twitter:image" content="https://brightfrontdesign.com/img/ja-front-desk/shop-kyoto.webp">
+  <meta name="twitter:image:alt" content="The street front of a small traditional shop in Japan.">
   <meta name="theme-color" content="#F6F3EC">
   <link rel="canonical" href="https://brightfrontdesign.com/">
   <link rel="alternate" hreflang="en" href="https://brightfrontdesign.com/">
   <link rel="alternate" hreflang="ja" href="https://brightfrontdesign.com/ja/">
-  <link rel="alternate" hreflang="zh-CN" href="https://brightfrontdesign.com/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://brightfrontdesign.com/zh/">
   <link rel="alternate" hreflang="x-default" href="https://brightfrontdesign.com/">
   <meta name="google-site-verification" content="Z6PUefHZO7V9Sy_QXlVkeG-LuAtX7JoYj8ZBTwhOXmY">
   <meta name="google-adsense-account" content="ca-pub-1521418120439711">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C3D34'/%3E%3Cpath fill='%23F6F3EC' d='M6 22.6V12.2L16 5.6l10 6.6v10.4H6z'/%3E%3Crect x='13.2' y='15.2' width='5.6' height='7.4' fill='%231C3D34'/%3E%3C/svg%3E">
-  <link rel="preload" as="image" href="/img/blog/how-to-get-your-first-customers-1200w.webp" imagesrcset="/img/blog/how-to-get-your-first-customers-800w.webp 800w, /img/blog/how-to-get-your-first-customers-1200w.webp 1200w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="/img/ja-front-desk/shop-kyoto.webp" imagesrcset="/img/ja-front-desk/shop-kyoto-640w.webp 640w, /img/ja-front-desk/shop-kyoto.webp 1200w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Instrument Sans / Instrument Serif, self-hosted (SIL OFL, see /assets/fonts/OFL-*.txt) instead of the render-blocking Google Fonts CSS. -->
@@ -236,15 +238,6 @@
        kept so the layout is unchanged without loading the 120 KB CDN script. Must stay after the main <style>. -->
   <style>*,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::before,::after{--tw-content:''}html,:host{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:"Instrument Sans",system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-0.25em}sup{top:-0.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type='button']),input:where([type='reset']),input:where([type='submit']){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type='search']{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button,[role="button"]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden="until-found"])){display:none}</style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Service","name":"Brightfront Studio — Website Design for Small Shops","serviceType":"Website design and maintenance","provider":{"@type":"Organization","name":"Brightfront Studio","url":"https://brightfrontdesign.com/","email":"info@brightfrontdesign.com"},"areaServed":["US","JP","CN"],
-   "offers":[
-    {"@type":"Offer","name":"Website build — upfront payment","price":"250","priceCurrency":"USD","description":"$250 upfront so we start building your website."},
-    {"@type":"Offer","name":"Website build — payment after approval","price":"250","priceCurrency":"USD","description":"$250 after the website is finished and you approve it."},
-    {"@type":"Offer","name":"Monthly Care Plan","price":"49","priceCurrency":"USD","url":"https://brightfrontdesign.com/care/","description":"$49 a month for hosting, updates and fixes, plus a monthly Google review check and one notice post per month.",
-     "priceSpecification":{"@type":"UnitPriceSpecification","price":"49","priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}}
-   ]}
-  </script>
-  <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
@@ -272,6 +265,33 @@
    }
   },
   {
+   "@type": "Service",
+   "name": "Front Desk: Google review replies and weekly posts",
+   "serviceType": "Google review replies and Google Business Profile posts",
+   "url": "https://brightfrontdesign.com/",
+   "description": "We reply to your Google reviews in Japanese, English, Korean and Traditional Chinese, and post to your Google Business Profile every week. ¥25,000 a month.",
+   "provider": {
+    "@id": "https://brightfrontdesign.com/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Japan"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "25000",
+    "priceCurrency": "JPY",
+    "url": "https://brightfrontdesign.com/ja/front-desk/",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": "25000",
+     "priceCurrency": "JPY",
+     "billingDuration": 1,
+     "unitCode": "MON"
+    }
+   }
+  },
+  {
    "@type": "FAQPage",
    "@id": "https://brightfrontdesign.com/#faq",
    "url": "https://brightfrontdesign.com/",
@@ -279,138 +299,42 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "What does it cost?",
+     "name": "How much does it cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "$250 upfront so we start building, $250 after the website is built and you approve it, then $49 a month for the Care Plan (hosting, updates and fixes, a monthly Google review check and one notice post per month). You pay the first $250 on this page after you send your request."
+      "text": "¥25,000 a month. That covers Google review replies and one Google Business Profile post a week."
      }
     },
     {
      "@type": "Question",
-     "name": "When do I pay what?",
+     "name": "Which languages do you reply in?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "First $250 on this page, right after you send your request, so we can begin. Second $250 only after you've seen the finished website and approved it. The $49/month Care Plan starts once the site is approved and live. We email the finished site from info@brightfrontdesign.com."
+      "text": "Japanese, English, Korean and Traditional Chinese."
      }
     },
     {
      "@type": "Question",
-     "name": "What does the $49/month Care Plan cover?",
+     "name": "Do you need access to our Google account?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Hosting, keeping your site secure and up to date, and changes you request, like new hours, a new menu or fresh photos, plus a monthly Google review check and one notice post per month. It's month to month with no contract, and you can cancel anytime. More detail: the Monthly Care Plan page."
+      "text": "We need manager access to your Google Business Profile, which you give through Google’s own invitation. We do not ask for your password, and we cannot start until the access is in place."
      }
     },
     {
      "@type": "Question",
-     "name": "Do I need to supply photos or text?",
+     "name": "Do you watch for reviews in real time?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Phone photos are enough to start. Tell us what you do, send what you have, and we'll shape it into clear, good-looking pages. You can send more or replace anything later. See how to get a website without doing it yourself."
+      "text": "No. We check for new reviews on a set schedule."
      }
     },
     {
      "@type": "Question",
-     "name": "Will it work on phones?",
+     "name": "Do you answer LINE messages?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Every website we build is mobile-friendly and tested on small screens first, because that's where most local customers will find you."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who is this for?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Small, independent businesses such as cafes, salons, bakeries, food trucks and local stores, and anyone who wants a simple, professional website without doing the work themselves."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How long does it take?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Once we have your photos and details, we aim to email you the first version within about 3 business days. After that it depends on how quickly you review it and send changes."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I ask for changes before I approve?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. That's the point of approval. Look at the finished site on your phone and tell us what you'd like different. You pay the second $250 only once you're happy with it."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who writes the text?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We do. Send us notes in your own words, even a few lines about what you sell, what makes you different and who you serve, and we turn them into clear, friendly text for the site."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "I don't have a logo. Is that a problem?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Not at all. Many small shops don't. We set your shop's name in clean type that matches the site, and you can send a logo later if you get one."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do I need my own domain name?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "If you already have one, tell us in your request. If you'd like a new one, ask us how to set it up. The domain's yearly registration fee is separate from our prices."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can my website take bookings or online orders?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We can link your site to the booking or ordering service you already use, so customers can tap straight through. Those services have their own fees. Taking payments directly on your website isn't part of this offer."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do I pay?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Through PayPal. Cards are accepted at PayPal checkout. The first $250 is paid on this page after you send your request; we send the request for the second $250 with your finished site."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do I ask for an update after launch?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Email info@brightfrontdesign.com with the change and any new photos or files. Changes are covered by your $49/month Care Plan. More detail: the Monthly Care Plan page."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is there a contract?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. The Care Plan is month to month, and you can cancel anytime."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Will a website get me to the top of Google?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No one can honestly promise rankings. A website with your real hours, services and location written as text gives search engines more to work with, and it pairs well with a complete Google Business Profile. We set clear titles and descriptions; we don't sell ranking guarantees."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do I still need a website if I'm on Instagram?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Instagram is great for showing new work. A website gives everyone, with or without an app, one reliable place for your hours, prices and location. We wrote more in Do I need a website if I already have Instagram?"
+      "text": "No. Front Desk covers Google reviews and Google Business Profile posts only."
      }
     }
    ]
@@ -432,6 +356,21 @@
     .foot nav a { text-decoration:none; }
     .foot nav a:hover { text-decoration:underline; }
   </style>
+  <!-- Front Desk homepage: sample reply block and FAQ spacing. -->
+  <style>
+    .sample-tag { display:inline-block; background:var(--pine); color:var(--paper); font-size:.78rem; font-weight:600; letter-spacing:.06em; padding:.25rem .6rem; }
+    .review { margin:2rem 0 0; background:#fff; border:1px solid var(--line); border-left:3px solid var(--gold); padding:1.3rem 1.4rem; max-width:46rem; }
+    .review blockquote { margin:.7rem 0 0; font-family:var(--serif); font-size:1.45rem; line-height:1.3; }
+    .review .hint { margin-top:.6rem; font-size:.95rem; }
+    .replies { display:grid; gap:1rem; margin-top:1rem; }
+    @media (min-width:800px) { .replies { grid-template-columns:1fr 1fr; } }
+    .reply { background:#fff; border:1px solid var(--line); border-top:3px solid var(--pine); padding:1.3rem 1.4rem; }
+    .reply h3 { margin:.7rem 0 .35rem; font-size:1.08rem; font-weight:600; }
+    .reply p { margin:0; }
+    .qa-list { margin-top:1.5rem; }
+    .mail-line { margin:1rem 0 0; color:var(--muted); font-size:.95rem; }
+    .hero-actions .btn,.hero-actions .btn-ghost { text-align:center; padding:.6rem 1.15rem; }
+  </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1521418120439711" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -444,353 +383,117 @@
         <span>Brightfront Studio</span>
       </a>
       <nav class="desk-nav" aria-label="Primary">
-        <a href="#shops">Who it's for</a><a href="#how">How it works</a><a href="#examples">Examples</a><a href="#whats-included">What's included</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/travel/">Travel</a><a href="/blog/">Blog</a>
+        <a href="#service">The service</a><a href="#sample">Sample reply</a><a href="#steps">How to start</a><a href="#faq">FAQ</a>
       </nav>
-      <nav class="lang" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh/" hreflang="zh-CN" lang="zh-CN">中文</a></nav>
-      <a class="btn header-cta" href="#contact">Get my website</a>
+      <nav class="lang" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">中文</a></nav>
+      <a class="btn header-cta" href="mailto:info@brightfrontdesign.com?subject=Free%20sample%20review%20reply&amp;body=Shop%20name%3A%0D%0A%0D%0AGoogle%20review%20%28paste%20it%20here%29%3A%0D%0A">Get one free sample reply</a>
     </div>
     <details class="mob-nav">
       <summary>Menu</summary>
       <nav aria-label="Mobile">
-        <a href="#shops">Who it's for</a><a href="#how">How it works</a><a href="#examples">Examples</a><a href="#whats-included">What's included</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/travel/">Travel</a><a href="/blog/">Blog</a><a href="#contact">Get my website</a>
+        <a href="#service">The service</a><a href="#sample">Sample reply</a><a href="#steps">How to start</a><a href="#faq">FAQ</a><a href="mailto:info@brightfrontdesign.com?subject=Free%20sample%20review%20reply&amp;body=Shop%20name%3A%0D%0A%0D%0AGoogle%20review%20%28paste%20it%20here%29%3A%0D%0A">Get one free sample reply</a>
       </nav>
     </details>
   </header>
 
   <main id="main">
-    <!-- 1. Hero: website building -->
+    <!-- 1. Hero: Front Desk -->
     <section class="hero-grid" id="top">
       <div class="hero-copy">
         <div class="hero-copy-inner">
-          <p class="eyebrow">Websites for small shops</p>
-          <h1>Your shop deserves a website that works as hard as you do.</h1>
-          <p class="lede">Cafes, salons, bakeries, food trucks and local stores: customers look you up on their phones before they ever walk in. We build you an affordable small business website that's modern, mobile-friendly and shows off your best work, then we host it, update it and change it whenever you ask. You run your business. We run your website.</p>
+          <p class="eyebrow">Front Desk, for shops in Japan</p>
+          <h1>Your Google reviews, answered in four languages.</h1>
+          <p class="lede">Visitors from abroad read your Google reviews before they walk in. Front Desk replies to those reviews for you in Japanese, English, Korean and Traditional Chinese, and publishes a post on your Google Business Profile every week.</p>
+          <p class="hero-note"><strong>¥25,000 a month</strong> for review replies and weekly posts.</p>
           <div class="hero-actions">
-            <a class="btn" href="#contact">Get my website</a>
-            <a class="btn-ghost" href="#pricing">See pricing</a>
+            <a class="btn" href="mailto:info@brightfrontdesign.com?subject=Free%20sample%20review%20reply&amp;body=Shop%20name%3A%0D%0A%0D%0AGoogle%20review%20%28paste%20it%20here%29%3A%0D%0A">Get one free sample reply</a>
+            <a class="btn-ghost" href="/ja/front-desk/" hreflang="ja">See details and sign up (in Japanese)</a>
           </div>
-          <p class="hero-note"><strong>$250</strong> to start, <strong>$250</strong> when you've approved the finished site, then just <strong>$49/month</strong> for the Care Plan: hosting, updates and changes. No surprises.</p>
-          <ul class="hero-points"><li>Phone photos are enough to start</li><li>You approve before the second $250</li><li>Month to month, cancel anytime</li></ul>
+          <p class="mail-line">The sample button opens an email to us. You can also write to <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a></p>
         </div>
       </div>
       <div class="hero-photo">
-        <img fetchpriority="high" decoding="async" src="/img/blog/how-to-get-your-first-customers-1200w.webp" srcset="/img/blog/how-to-get-your-first-customers-800w.webp 800w, /img/blog/how-to-get-your-first-customers-1200w.webp 1200w" sizes="(min-width: 960px) 50vw, 100vw" width="1260" height="1890" alt="A silver-haired cafe owner preparing coffee behind her cafe counter.">
+        <img fetchpriority="high" decoding="async" src="/img/ja-front-desk/shop-kyoto.webp" srcset="/img/ja-front-desk/shop-kyoto-640w.webp 640w, /img/ja-front-desk/shop-kyoto.webp 1200w" sizes="(min-width: 960px) 50vw, 100vw" width="1200" height="800" alt="The street front of a small traditional shop in Japan.">
       </div>
     </section>
 
-    <!-- 2. Who it's for -->
-    <section class="block rule" id="shops">
+    <!-- 2. The service -->
+    <section class="block rule" id="service">
       <div class="wrap">
-        <p class="eyebrow">Who it's for</p>
-        <h2>Made for the shops on your corner.</h2>
-        <p class="lede">If you serve customers in person and want to be easy to find, easy to trust and easy to visit, a clean website does the talking for you, hours, menu, location and all.</p>
-        <div class="tiles">
-          <figure class="tile"><img src="/img/resources/website-prep-checklist-1200w.webp" srcset="/img/resources/website-prep-checklist-800w.webp 800w, /img/resources/website-prep-checklist-1200w.webp 1200w" sizes="(min-width: 1160px) 362px, (min-width: 800px) calc((100vw - 75px) / 3), calc((100vw - 53px) / 2)" width="1920" height="2877" loading="lazy" decoding="async" alt="A barista in a denim apron photographing the café's pastry display case with a DSLR camera."><figcaption><a href="/for/restaurants/">Cafes</a></figcaption></figure>
-          <figure class="tile"><img src="/preview/rhodes-barber-shop-anderson/photo-hero.jpg" width="800" height="533" loading="lazy" decoding="async" alt="The interior of Rhodes Barber Shop in Anderson, South Carolina, with red barber chairs, mirrors and a waiting bench."><figcaption><a href="/for/salons/">Salons &amp; barbershops</a></figcaption></figure>
-          <figure class="tile"><img src="/preview/the-philly-truck-branson/photo-hero.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="A cheesesteak with fries and a drink from The Philly Truck food truck in Branson, served in a take-out box."><figcaption><a href="/for/food-trucks/">Food trucks</a></figcaption></figure>
-          <figure class="tile"><img src="/img/blog/google-business-profile-guide-1200w.webp" srcset="/img/blog/google-business-profile-guide-800w.webp 800w, /img/blog/google-business-profile-guide-1200w.webp 1200w" sizes="(min-width: 1160px) 362px, (min-width: 800px) calc((100vw - 75px) / 3), calc((100vw - 53px) / 2)" width="1260" height="841" loading="lazy" decoding="async" alt="A man in an apron on a business call outside his gourmet shop, checking his notes."><figcaption><a href="/for/restaurants/">Bakeries &amp; food shops</a></figcaption></figure>
-          <figure class="tile"><img src="/img/blog/how-to-get-your-first-customer-reviews-1200w.webp" srcset="/img/blog/how-to-get-your-first-customer-reviews-800w.webp 800w, /img/blog/how-to-get-your-first-customer-reviews-1200w.webp 1200w" sizes="(min-width: 1160px) 362px, (min-width: 800px) calc((100vw - 75px) / 3), calc((100vw - 53px) / 2)" width="1920" height="1280" loading="lazy" decoding="async" alt="A smiling florist in a black apron handing a bouquet of pink tulips to a customer across the counter of a flower shop, with gift boxes and ribbon spools behind them."><figcaption>Beauty &amp; wellness</figcaption></figure>
-          <figure class="tile"><img src="/img/blog/how-to-sell-at-a-local-market-for-the-first-time-1200w.webp" srcset="/img/blog/how-to-sell-at-a-local-market-for-the-first-time-800w.webp 800w, /img/blog/how-to-sell-at-a-local-market-for-the-first-time-1200w.webp 1200w" sizes="(min-width: 1160px) 362px, (min-width: 800px) calc((100vw - 75px) / 3), calc((100vw - 53px) / 2)" width="1920" height="2880" loading="lazy" decoding="async" alt="A smiling older market seller in a cap and plaid shirt, outdoors."><figcaption>Local stores &amp; makers</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. How it works -->
-    <section class="block rule" id="how">
-      <div class="wrap">
-        <p class="eyebrow">How it works</p>
-        <h2>You tell us about your shop. We do the rest.</h2>
-        <div class="steps">
-          <article class="step"><div class="step-num">01</div><h3>Tell us what you want</h3><p>Leave your email, describe the website you want, and add a few photos of your shop. We'll use that to start the build.</p></article>
-          <article class="step"><div class="step-num">02</div><h3>Pay $250 to start</h3><p>The first $250 is due up front, right after you send your request, so we can begin building your website.</p></article>
-          <article class="step"><div class="step-num">03</div><h3>We build your website</h3><p>Your photos, your hours, your menu or services, laid out cleanly and made to look great on a phone.</p></article>
-          <article class="step"><div class="step-num">04</div><h3>You approve, we launch</h3><p>We email you the finished site from info@brightfrontdesign.com. The remaining $250 is due after you approve it, then the $49/month Care Plan keeps it hosted and updated.</p></article>
-        </div>
-        <figure class="wide-photo">
-          <img src="/img/resources/one-page-vs-multi-page-1200w.webp" srcset="/img/resources/one-page-vs-multi-page-800w.webp 800w, /img/resources/one-page-vs-multi-page-1200w.webp 1200w" sizes="(min-width: 1160px) 1120px, calc(100vw - 40px)" width="1920" height="1325" loading="lazy" decoding="async" alt="A smiling woman with curly hair and glasses standing on a sunny pedestrian street holding her phone, cafés behind her.">
-          <figcaption class="caption">One site, laid out for desktop and for the phone in your customer's hand.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 3b. Timeline -->
-    <section class="block rule alt" id="timeline">
-      <div class="wrap">
-        <p class="eyebrow">Timeline</p>
-        <h2>What happens, and when.</h2>
-        <p class="lede">A realistic picture of the build, from the first message to the site going live. Most of the waiting is on gathering your photos and details, so the sooner you send them, the sooner you see your site.</p>
-        <ol class="tl">
-          <li><span class="when">Day 1</span><div><h3>You send your request and pay $250</h3><p>Tell us about the shop with the form on this page, add up to five photos, and pay the first $250. That starts the build.</p></div></li>
-          <li><span class="when">About 3 business days</span><div><h3>We email you the first version</h3><p>Once we have your photos and details, we aim to send the first version within about 3 business days, from info@brightfrontdesign.com.</p></div></li>
-          <li><span class="when">Your pace</span><div><h3>You review it and ask for changes</h3><p>Open it on your phone, show it to someone you trust, and reply with anything you'd like changed. We adjust it until it's right.</p></div></li>
-          <li><span class="when">Approval</span><div><h3>You approve and pay the remaining $250</h3><p>When you're happy with the finished site, you pay the second $250 and the website goes live.</p></div></li>
-          <li><span class="when">Every month</span><div><h3>$49 keeps it running</h3><p>The <a href="/care/">Care Plan</a>: hosting, updates and fixes, a monthly Google review check and one notice post. Email us whenever your hours, menu, prices or photos change.</p></div></li>
-        </ol>
-        <p class="callout">Missing a few photos or your menu? Send what you have. We can start with it, and the clock really starts once we have what we need.</p>
-      </div>
-    </section>
-
-    <!-- 4. Examples -->
-    <section class="block rule" id="examples">
-      <div class="wrap">
-        <p class="eyebrow">Example previews</p>
-        <h2>Sample sites for real local shops.</h2>
-        <p class="lede">We design free sample sites for local shops to show what their website could look like, built around each shop's own public photos. Click one to open the sample.</p>
-        <div class="shots">
-          <figure class="shot"><a href="https://brightfrontdesign.com/preview/luxe-paws-grooming-bristol/" target="_blank" rel="noopener nofollow"><img src="/assets/examples/real/luxe-paws-grooming-bristol.webp" srcset="/assets/examples/real/luxe-paws-grooming-bristol-480w.webp 480w, /assets/examples/real/luxe-paws-grooming-bristol-800w.webp 800w, /assets/examples/real/luxe-paws-grooming-bristol.webp 1440w" sizes="(min-width: 1160px) 363px, (min-width: 700px) calc((100vw - 72px) / 3), calc(100vw - 40px)" width="1440" height="900" loading="lazy" decoding="async" alt="Luxe Paws Grooming website preview with the salon's real photo of a groomed doodle."></a><figcaption>Pet grooming — Luxe Paws Grooming</figcaption></figure>
-          <figure class="shot"><a href="https://brightfrontdesign.com/preview/rhodes-barber-shop-anderson/" target="_blank" rel="noopener nofollow"><img src="/assets/examples/real/rhodes-barber-shop-anderson.webp" srcset="/assets/examples/real/rhodes-barber-shop-anderson-480w.webp 480w, /assets/examples/real/rhodes-barber-shop-anderson-800w.webp 800w, /assets/examples/real/rhodes-barber-shop-anderson.webp 1440w" sizes="(min-width: 1160px) 363px, (min-width: 700px) calc((100vw - 72px) / 3), calc(100vw - 40px)" width="1440" height="900" loading="lazy" decoding="async" alt="Rhodes Barber Shop website preview with a real photo of the shop interior."></a><figcaption>Barbershop — Rhodes Barber Shop</figcaption></figure>
-          <figure class="shot"><a href="https://brightfrontdesign.com/preview/bettinas-soulfood-kitchen-jackson/" target="_blank" rel="noopener nofollow"><img src="/assets/examples/real/bettinas-soulfood-kitchen-jackson.webp" srcset="/assets/examples/real/bettinas-soulfood-kitchen-jackson-480w.webp 480w, /assets/examples/real/bettinas-soulfood-kitchen-jackson-800w.webp 800w, /assets/examples/real/bettinas-soulfood-kitchen-jackson.webp 1440w" sizes="(min-width: 1160px) 363px, (min-width: 700px) calc((100vw - 72px) / 3), calc(100vw - 40px)" width="1440" height="900" loading="lazy" decoding="async" alt="Bettina's Soulfood Kitchen website preview with a real photo of the storefront."></a><figcaption>Restaurant — Bettina's Soulfood Kitchen</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. What you get -->
-    <section class="block rule" id="included">
-      <div class="wrap">
-        <div class="split">
-          <div>
-            <p class="eyebrow">What you get</p>
-            <h2>A small team behind your website.</h2>
-            <ul class="checks">
-              <li><strong>Mobile-friendly design</strong><span>Most of your visitors are on a phone. Your site is built for that first.</span></li>
-              <li><strong>Hosting handled</strong><span>Secure, fast and always on. No servers, no logins to remember.</span></li>
-              <li><strong>Updates and changes</strong><span>New hours, a seasonal menu, a new photo? Email us and we make the change.</span></li>
-              <li><strong>A real person to talk to</strong><span>Write to info@brightfrontdesign.com and someone from our team answers.</span></li>
-            </ul>
-          </div>
-          <div class="split-photo">
-            <img src="/img/resources/how-to-get-a-website-without-diy-1200w.webp" srcset="/img/resources/how-to-get-a-website-without-diy-800w.webp 800w, /img/resources/how-to-get-a-website-without-diy-1200w.webp 1200w" sizes="(min-width: 1160px) 520px, (min-width: 900px) 46vw, calc(100vw - 40px)" width="1920" height="2880" loading="lazy" decoding="async" alt="A white-bearded older man in a bandana smiling while looking at the smartphone in his hand, a coffee mug on the table.">
-          </div>
-        </div>
-        <figure class="wide-photo">
-          <img src="/img/blog/ai-tools-before-first-hire-1200w.webp" srcset="/img/blog/ai-tools-before-first-hire-800w.webp 800w, /img/blog/ai-tools-before-first-hire-1200w.webp 1200w" sizes="(min-width: 1160px) 1120px, calc(100vw - 40px)" width="1920" height="1280" loading="lazy" decoding="async" alt="A smiling middle-aged woman with short, gray-streaked dark hair and a rust-brown top holds a white coffee cup in both hands as she sits at a desk. A silver laptop is in front of her, and behind her is a white brick wall.">
-          <figcaption class="caption">Small studio, personal service. We build it, we host it, we look after it.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 5b. Exactly what's included -->
-    <section class="block rule alt" id="whats-included">
-      <div class="wrap">
-        <p class="eyebrow">What's included</p>
-        <h2>Exactly what you get, and what you don't.</h2>
-        <p class="lede">No fine print. Here is what the $250 + $250 build covers, what you receive, and the things that are separate so nothing surprises you later.</p>
+        <p class="eyebrow">The service</p>
+        <h2>Two jobs, done for you.</h2>
+        <p class="lede">Front Desk covers the part of your Google listing that is hard to keep up with while you run the shop.</p>
         <div class="incl">
-          <div class="incl-col yes"><h3>Included in the build</h3><ul><li>A website designed around your shop: your photos, hours, menu or services, location and contact details</li><li>A layout made for phones first, and checked on small screens before you see it</li><li>Writing: you send notes, we turn them into clear, friendly text</li><li>Your photos cropped and sized so the page loads quickly</li><li>Tap-to-call, a directions link, and links to your Instagram, booking or ordering pages</li><li>Changes before approval: tell us what isn't right and we fix it before you pay the second $250</li></ul></div>
-          <div class="incl-col doc"><h3>What you receive</h3><ul><li>A link to review the finished site, emailed from info@brightfrontdesign.com</li><li>The live website, hosted by us and served over HTTPS</li><li>Basic search set-up: a clear page title and description and real, readable text</li><li>One email address for every later change: info@brightfrontdesign.com</li></ul></div>
-          <div class="incl-col no"><h3>Not included in the price</h3><ul><li>Your domain name's yearly registration fee, if you want a new domain</li><li>Fees for third-party services you choose, such as booking apps, online ordering or delivery platforms (we link to them)</li><li>An online shop or taking payments on your website</li><li>Professional photo shoots or logo design</li><li>Paid advertising or running your social media accounts</li></ul></div>
+          <div class="incl-col yes"><h3>What we do</h3><ul><li>Reply to your Google reviews in Japanese, English, Korean and Traditional Chinese</li><li>Publish one post a week on your Google Business Profile</li></ul></div>
+          <div class="incl-col doc"><h3>What we need from you</h3><ul><li>Manager access to your Google Business Profile. We cannot start without it.</li><li>One photo and a short note each week for the post</li></ul></div>
+          <div class="incl-col no"><h3>What is not included</h3><ul><li>Answering LINE messages</li><li>Real-time monitoring. We check for new reviews on a set schedule.</li></ul></div>
         </div>
-        <p class="callout">Need one of the things in the last column? Ask before you start, and we'll tell you honestly what's possible.</p>
+        <figure class="wide-photo">
+          <img loading="lazy" decoding="async" src="/img/ja-front-desk/phone-map.webp" srcset="/img/ja-front-desk/phone-map-640w.webp 640w, /img/ja-front-desk/phone-map.webp 1200w" sizes="(min-width: 1160px) 1120px, calc(100vw - 40px)" width="1200" height="800" alt="A hand holding a phone with a map app open.">
+          <figcaption class="caption">Many visitors choose a shop from the map on their phone.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- 5c. Maintenance in detail -->
-    <section class="block rule" id="maintenance">
+    <!-- 3. Sample reply: written by us, labelled as a sample, not a client -->
+    <section class="block rule alt" id="sample">
       <div class="wrap">
-        <p class="eyebrow">Monthly Care Plan</p>
-        <h2>What the $49/month Care Plan covers, in detail.</h2>
-        <p class="lede">The Care Plan starts once your site is approved and live. It keeps the website online, secure and accurate, covers the changes you ask for, and adds a monthly Google review check and one notice post per month, month to month, with no contract. <a href="/care/">See the full Care Plan</a>.</p>
-        <div class="mgrid">
-          <article class="mcard"><h3>Hosting and HTTPS</h3><p>Your site stays online and is served over HTTPS, the padlock in the browser. No hosting account, server or password for you to manage.</p></article>
-          <article class="mcard"><h3>Kept secure and up to date</h3><p>We keep the site working and current, so it keeps loading quickly and looking right on new phones and browsers.</p></article>
-          <article class="mcard"><h3>Updates to your information</h3><p>New hours, holiday closures, a seasonal menu, price changes, staff changes, fresh photos or new text.</p></article>
-          <article class="mcard"><h3>Changes on request</h3><p>Want a new section, a different photo up top or a link to your new booking app? Email us what you'd like and we make the change.</p></article>
-          <article class="mcard"><h3>Monthly Google review check</h3><p>Once a month we check your new Google reviews and report them to you by email, and can help draft a reply.</p></article>
-          <article class="mcard"><h3>One notice post per month</h3><p>A seasonal notice or event post on your site each month. You send the photos and key points; we prepare the text.</p></article>
-          <article class="mcard"><h3>A real person</h3><p>Every request goes to info@brightfrontdesign.com and a person from our team reads it and replies.</p></article>
-          <article class="mcard"><h3>Cancel anytime</h3><p>Month to month, no contract. If your plans change, you can cancel.</p></article>
+        <p class="eyebrow">Sample reply</p>
+        <h2>One review, answered in four languages.</h2>
+        <p class="lede">This is a sample we wrote to show the style. It is not a real review, and the shop is not a client.</p>
+        <div class="review">
+          <span class="sample-tag">Sample review</span>
+          <blockquote lang="en">The curry was delicious and the staff were so kind. We did wait about 30 minutes for a table, though.</blockquote>
         </div>
-        <div class="howto">
-          <div><h3>How to ask for a change</h3><ol><li>Email info@brightfrontdesign.com with what you'd like changed. Attach new photos or your new menu if you have them.</li><li>We make the change and check it on a phone.</li><li>We reply to let you know it's live. That's it.</li></ol></div>
-          <p class="callout">Planning something much bigger than an update, like a complete redesign? Email us first and we'll tell you up front what's involved.</p>
+        <div class="replies">
+          <article class="reply"><span class="sample-tag">Sample reply</span><h3 lang="ja">日本語</h3><p lang="ja">ご来店と口コミをありがとうございます。カレーを楽しんでいただけて、とてもうれしいです。お席までお待たせしてしまい、申し訳ございませんでした。またのお越しをお待ちしております。</p></article>
+          <article class="reply"><span class="sample-tag">Sample reply</span><h3 lang="en">English</h3><p lang="en">Thank you for visiting and for your kind words about the curry and our staff. We are sorry you had to wait for a table. We hope to welcome you back.</p></article>
+          <article class="reply"><span class="sample-tag">Sample reply</span><h3 lang="ko">한국어</h3><p lang="ko">방문해 주시고 후기까지 남겨 주셔서 감사합니다. 카레를 맛있게 드셨다니 정말 기쁩니다. 자리가 날 때까지 오래 기다리시게 해 죄송합니다. 다시 뵙기를 기다리겠습니다.</p></article>
+          <article class="reply"><span class="sample-tag">Sample reply</span><h3 lang="zh-Hant">繁體中文</h3><p lang="zh-Hant">感謝您的光臨與評論。很高興您喜歡我們的咖哩，也謝謝您稱讚我們的店員。讓您久候入座，真的很抱歉。期待再次為您服務。</p></article>
         </div>
       </div>
     </section>
 
-    <!-- 6. Pricing -->
-    <section class="block rule" id="pricing">
+    <!-- 4. How to start -->
+    <section class="block rule" id="steps">
       <div class="wrap">
-        <p class="eyebrow">Pricing</p>
-        <h2>Two build payments, then $49 a month.</h2>
-        <p class="lede">Total to get your website built is $500, paid in two halves, then $49 a month for the Care Plan to keep it hosted, updated and changed whenever you need. Start by telling us what you want and paying the first $250.</p>
-        <ol class="price-steps">
-          <li><b>Step 1</b><span class="amt">$250</span><p>Pay $250 upfront so we start building your website.</p></li>
-          <li><b>Step 2</b><span class="amt">$250</span><p>Pay the remaining $250 after the website is built and you approve it.</p></li>
-          <li><b>Step 3</b><span class="amt">$49 <small>/ month</small></span><p>Then the $49/month <a href="/care/">Care Plan</a>: hosting, updates and fixes, a monthly Google review check and one notice post per month.</p></li>
-        </ol>
-        <div class="pay-note">
-          <strong>How you'll pay.</strong> After you send your request below, pay the first $250 so we can start building. When the website is ready, we email it to you from <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a> with the request for the remaining $250. After you approve it, the $49/month Care Plan covers hosting, updates and changes.
-        </div>
-
-        <div class="plan">
-          <div>
-            <h3>Start your website</h3>
-            <p style="margin:0 0 1rem;color:var(--muted)">Leave your email, describe the website you want, and add a few photos. Then pay the first $250 so we can start building.</p>
-            <form class="lead-form stack" data-source="pricing" novalidate>
-              <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="pricing-hp">Company</label><input id="pricing-hp" class="lead-hp" name="hp" tabindex="-1" autocomplete="off"></div>
-              <div><label class="lbl" for="pricing-email">Your email</label><input class="field lead-email" id="pricing-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@yourshop.com"></div>
-              <div><label class="lbl" for="pricing-message">Describe the website you want</label><textarea class="field lead-message" id="pricing-message" name="message" required maxlength="2000" placeholder="What do you sell or offer? Where are you? What should the website include?"></textarea></div>
-              <div>
-                <label class="lbl file-field" for="pricing-photos">Photos of your shop <span style="color:var(--muted)">(optional, up to 5)</span>
-                  <input class="lead-photos sr-file" id="pricing-photos" name="photos" type="file" accept="image/*" multiple><span class="file-btn" aria-hidden="true">Choose photos</span><span class="file-status" aria-live="polite">No photos selected</span>
-                </label>
-                <p class="hint">Phone photos are fine. We'll resize them before sending.</p>
-                <div class="photo-row lead-thumbs" hidden></div>
-              </div>
-              <p class="error lead-error" role="alert" aria-live="polite"></p>
-              <button class="btn lead-submit" type="submit">Send my request</button>
-            </form>
-            <div class="pay-step lead-pay" hidden>
-              <h3>Pay the first $250 to start your website</h3>
-              <p>After your $250 payment we build your website and email it to you from <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>. The remaining $250 is due after you approve it, then the $49/month Care Plan.</p>
-              <form class="pp-first" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-                <input type="hidden" name="cmd" value="_xclick">
-                <input type="hidden" name="business" value="chedamso@naver.com">
-                <input type="hidden" name="item_name" value="Brightfront website — first payment (start build)">
-                <input type="hidden" name="amount" value="250.00">
-                <input type="hidden" name="currency_code" value="USD">
-                <input type="hidden" name="custom" class="pp-first-custom" value="">
-                <input type="hidden" name="no_shipping" value="1">
-                <input type="hidden" name="no_note" value="1">
-                <input type="hidden" name="charset" value="UTF-8">
-                <input type="hidden" name="notify_url" value="https://brightfrontdesign.com/api/paypal-ipn">
-                <input type="hidden" name="return" value="https://brightfrontdesign.com/thanks/">
-                <input type="hidden" name="cancel_return" value="https://brightfrontdesign.com/">
-                <button type="submit" class="btn">Pay $250 to start my website</button>
-              </form>
-              <p class="pp-note">You'll pay through PayPal. Cards are accepted at PayPal checkout.</p>
-              <p class="pp-note pp-merchant" lang="en">On the PayPal checkout screen you'll see our operating company name, 체드랍 (CHEDLAB). That's Brightfront Studio's operator — you're in the right place.</p>
-            </div>
-            <noscript><p class="fine">This form needs JavaScript. Please email us at <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>.</p></noscript>
-          </div>
-          <div>
-            <h3>Care Plan: $49/month</h3>
-            <p style="margin:0 0 1rem;color:var(--muted)">Hosting, updates and fixes for your website, plus a monthly Google review check and one notice post per month, billed monthly after your site is live. Cancel anytime. <a href="/care/">See the Care Plan</a>.</p>
-            <ul class="plan-list">
-            <li><strong>Hosting and SSL</strong><span>Your website is hosted and served over HTTPS. We keep it current.</span></li>
-            <li><strong>Updates</strong><span>Hours, menus, prices, photos and text, kept up to date for you.</span></li>
-            <li><strong>Changes on request</strong><span>Email us what you'd like different and we make the change.</span></li>
-            <li><strong>Monthly Google review check</strong><span>We check your new Google reviews each month and email you a short report.</span></li>
-            <li><strong>One notice post per month</strong><span>A seasonal notice or event post, written from your photos and key points.</span></li>
-            <li><strong>Mobile-friendly</strong><span>Looks right on phones, tablets and desktops.</span></li>
-            <li><strong>Support from a person</strong><span>Email info@brightfrontdesign.com and a person answers.</span></li>
-            <li><strong>Cancel anytime</strong><span>Month to month, no contract.</span></li>
-          </ul>
-          </div>
-        </div>
-
-        <details class="maint-later">
-          <summary>Care Plan (after your site is live) — $49/month</summary>
-            <p class="hint" style="margin:0 0 1rem">Start this once your website is approved and live. Hosting, updates and changes, billed monthly. Cancel anytime.</p>
-            <form class="pp-sub" id="pp-sub" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-              <label class="pp-biz-label">Business name <input class="ls-input" id="pp-biz" type="text" required maxlength="64" autocomplete="organization"></label>
-              <input type="hidden" name="custom" id="pp-custom">
-              <input type="hidden" name="on0" value="Business">
-              <input type="hidden" name="os0" id="pp-os0">
-              <input type="hidden" name="cmd" value="_xclick-subscriptions">
-              <input type="hidden" name="business" value="chedamso@naver.com">
-              <input type="hidden" name="item_name" value="Brightfront Studio Care Plan - $49/month">
-              <input type="hidden" name="currency_code" value="USD">
-              <input type="hidden" name="a3" value="49">
-              <input type="hidden" name="p3" value="1">
-              <input type="hidden" name="t3" value="M">
-              <input type="hidden" name="src" value="1">
-              <input type="hidden" name="no_shipping" value="1">
-              <input type="hidden" name="no_note" value="1">
-              <input type="hidden" name="charset" value="UTF-8">
-              <input type="hidden" name="notify_url" value="https://brightfrontdesign.com/api/paypal-ipn">
-              <input type="hidden" name="return" value="https://brightfrontdesign.com/thanks/">
-              <input type="hidden" name="cancel_return" value="https://brightfrontdesign.com/">
-              <button type="submit" class="btn btn-primary" id="pp-submit">Care Plan — $49/month with PayPal</button>
-              <p class="pp-note">Cards accepted via PayPal checkout. Cancel anytime in your PayPal account, no contract.</p>
-            </form>
-<script>
-(function(){var f=document.getElementById('pp-sub');if(!f)return;var bi=document.getElementById('pp-biz');
-bi.addEventListener('input',function(){bi.setCustomValidity('');});
-f.addEventListener('submit',function(e){var b=bi.value.trim();
-if(!b){e.preventDefault();bi.setCustomValidity('Please enter your business name.');bi.reportValidity();return;}
-var ref=new URLSearchParams(location.search).get('ref')||((document.getElementById('ls-ref')||{}).value)||'';
-document.getElementById('pp-os0').value=b.slice(0,64);
-document.getElementById('pp-custom').value=(b+(ref?' | '+ref:'')).slice(0,255);});})();
-</script>
-        </details>
-      </div>
-    </section>
-
-    <!-- 7. Contact -->
-    <section class="block rule" id="contact">
-      <div class="wrap contact">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let's build your website.</h2>
-          <p class="lede">Leave your email, describe the website you want, and add a few photos. Then pay the first $250 so we can start building.</p>
-          <p class="lede" style="margin-top:.8rem">After your payment, we build your website and email it to you from <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>. The remaining $250 is due after you approve it, then the $49/month Care Plan. You can also write to us there anytime.</p>
-        </div>
-        <div class="panel">
-            <form class="lead-form stack" data-source="contact" novalidate>
-              <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="contact-hp">Company</label><input id="contact-hp" class="lead-hp" name="hp" tabindex="-1" autocomplete="off"></div>
-              <div><label class="lbl" for="contact-email">Your email</label><input class="field lead-email" id="contact-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@yourshop.com"></div>
-              <div><label class="lbl" for="contact-message">Describe the website you want</label><textarea class="field lead-message" id="contact-message" name="message" required maxlength="2000" placeholder="What do you sell or offer? Where are you? What should the website include?"></textarea></div>
-              <div>
-                <label class="lbl file-field" for="contact-photos">Photos of your shop <span style="color:var(--muted)">(optional, up to 5)</span>
-                  <input class="lead-photos sr-file" id="contact-photos" name="photos" type="file" accept="image/*" multiple><span class="file-btn" aria-hidden="true">Choose photos</span><span class="file-status" aria-live="polite">No photos selected</span>
-                </label>
-                <p class="hint">Phone photos are fine. We'll resize them before sending.</p>
-                <div class="photo-row lead-thumbs" hidden></div>
-              </div>
-              <p class="error lead-error" role="alert" aria-live="polite"></p>
-              <button class="btn lead-submit" type="submit">Send my request</button>
-            </form>
-            <div class="pay-step lead-pay" hidden>
-              <h3>Pay the first $250 to start your website</h3>
-              <p>After your $250 payment we build your website and email it to you from <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>. The remaining $250 is due after you approve it, then the $49/month Care Plan.</p>
-              <form class="pp-first" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-                <input type="hidden" name="cmd" value="_xclick">
-                <input type="hidden" name="business" value="chedamso@naver.com">
-                <input type="hidden" name="item_name" value="Brightfront website — first payment (start build)">
-                <input type="hidden" name="amount" value="250.00">
-                <input type="hidden" name="currency_code" value="USD">
-                <input type="hidden" name="custom" class="pp-first-custom" value="">
-                <input type="hidden" name="no_shipping" value="1">
-                <input type="hidden" name="no_note" value="1">
-                <input type="hidden" name="charset" value="UTF-8">
-                <input type="hidden" name="notify_url" value="https://brightfrontdesign.com/api/paypal-ipn">
-                <input type="hidden" name="return" value="https://brightfrontdesign.com/thanks/">
-                <input type="hidden" name="cancel_return" value="https://brightfrontdesign.com/">
-                <button type="submit" class="btn">Pay $250 to start my website</button>
-              </form>
-              <p class="pp-note">You'll pay through PayPal. Cards are accepted at PayPal checkout.</p>
-              <p class="pp-note pp-merchant" lang="en">On the PayPal checkout screen you'll see our operating company name, 체드랍 (CHEDLAB). That's Brightfront Studio's operator — you're in the right place.</p>
-            </div>
-            <noscript><p class="fine">This form needs JavaScript. Please email us at <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>.</p></noscript>
+        <p class="eyebrow">How to start</p>
+        <h2>From a free sample to your first reply.</h2>
+        <div class="steps">
+          <article class="step"><div class="step-num">01</div><h3>Ask for a free sample</h3><p>Email us one review from your Google listing. We write one sample reply for it, free.</p></article>
+          <article class="step"><div class="step-num">02</div><h3>Read the details and sign up</h3><p>The Front Desk page explains the service and takes the monthly payment through PayPal. The page is in Japanese.</p></article>
+          <article class="step"><div class="step-num">03</div><h3>Add us as a manager</h3><p>You invite us as a manager of your Google Business Profile. You do not share your password.</p></article>
+          <article class="step"><div class="step-num">04</div><h3>We start</h3><p>Once we have manager access, we begin replying to reviews and publishing your weekly post.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- 8. FAQ -->
+    <!-- 5. FAQ -->
     <section class="block rule alt" id="faq">
       <div class="wrap">
         <p class="eyebrow">FAQ</p>
-        <h2>Questions, answered plainly.</h2>
-        <div style="margin-top:1.5rem">
-          <details class="qa"><summary>What does it cost? <i aria-hidden="true">+</i></summary><p>$250 upfront so we start building, $250 after the website is built and you approve it, then $49 a month for the Care Plan (hosting, updates and fixes, a monthly Google review check and one notice post per month). You pay the first $250 on this page after you send your request.</p></details>
-          <details class="qa"><summary>When do I pay what? <i aria-hidden="true">+</i></summary><p>First $250 on this page, right after you send your request, so we can begin. Second $250 only after you've seen the finished website and approved it. The $49/month Care Plan starts once the site is approved and live. We email the finished site from info@brightfrontdesign.com.</p></details>
-          <details class="qa"><summary>What does the $49/month Care Plan cover? <i aria-hidden="true">+</i></summary><p>Hosting, keeping your site secure and up to date, and changes you request, like new hours, a new menu or fresh photos, plus a monthly Google review check and one notice post per month. It's month to month with no contract, and you can cancel anytime. More detail: <a href="/care/">the Monthly Care Plan</a>.</p></details>
-          <details class="qa"><summary>Do I need to supply photos or text? <i aria-hidden="true">+</i></summary><p>Phone photos are enough to start. Tell us what you do, send what you have, and we'll shape it into clear, good-looking pages. You can send more or replace anything later. See <a href="/resources/how-to-get-a-website-without-diy/">how to get a website without doing it yourself</a>.</p></details>
-          <details class="qa"><summary>Will it work on phones? <i aria-hidden="true">+</i></summary><p>Yes. Every website we build is mobile-friendly and tested on small screens first, because that's where most local customers will find you.</p></details>
-          <details class="qa"><summary>Who is this for? <i aria-hidden="true">+</i></summary><p>Small, independent businesses such as cafes, salons, bakeries, food trucks and local stores, and anyone who wants a simple, professional website without doing the work themselves.</p></details>
-          <details class="qa"><summary>How long does it take? <i aria-hidden="true">+</i></summary><p>Once we have your photos and details, we aim to email you the first version within about 3 business days. After that it depends on how quickly you review it and send changes.</p></details>
-          <details class="qa"><summary>Can I ask for changes before I approve? <i aria-hidden="true">+</i></summary><p>Yes. That's the point of approval. Look at the finished site on your phone and tell us what you'd like different. You pay the second $250 only once you're happy with it.</p></details>
-          <details class="qa"><summary>Who writes the text? <i aria-hidden="true">+</i></summary><p>We do. Send us notes in your own words, even a few lines about what you sell, what makes you different and who you serve, and we turn them into clear, friendly text for the site.</p></details>
-          <details class="qa"><summary>I don't have a logo. Is that a problem? <i aria-hidden="true">+</i></summary><p>Not at all. Many small shops don't. We set your shop's name in clean type that matches the site, and you can send a logo later if you get one.</p></details>
-          <details class="qa"><summary>Do I need my own domain name? <i aria-hidden="true">+</i></summary><p>If you already have one, tell us in your request. If you'd like a new one, ask us how to set it up. The domain's yearly registration fee is separate from our prices.</p></details>
-          <details class="qa"><summary>Can my website take bookings or online orders? <i aria-hidden="true">+</i></summary><p>We can link your site to the booking or ordering service you already use, so customers can tap straight through. Those services have their own fees. Taking payments directly on your website isn't part of this offer.</p></details>
-          <details class="qa"><summary>How do I pay? <i aria-hidden="true">+</i></summary><p>Through PayPal. Cards are accepted at PayPal checkout. The first $250 is paid on this page after you send your request; we send the request for the second $250 with your finished site.</p></details>
-          <details class="qa"><summary>How do I ask for an update after launch? <i aria-hidden="true">+</i></summary><p>Email info@brightfrontdesign.com with the change and any new photos or files. Changes are covered by your $49/month Care Plan. More detail: <a href="/care/">the Monthly Care Plan</a>.</p></details>
-          <details class="qa"><summary>Is there a contract? <i aria-hidden="true">+</i></summary><p>No. The Care Plan is month to month, and you can cancel anytime.</p></details>
-          <details class="qa"><summary>Will a website get me to the top of Google? <i aria-hidden="true">+</i></summary><p>No one can honestly promise rankings. A website with your real hours, services and location written as text gives search engines more to work with, and it pairs well with a complete Google Business Profile. We set clear titles and descriptions; we don't sell ranking guarantees.</p></details>
-          <details class="qa"><summary>Do I still need a website if I'm on Instagram? <i aria-hidden="true">+</i></summary><p>Instagram is great for showing new work. A website gives everyone, with or without an app, one reliable place for your hours, prices and location. We wrote more in <a href="/resources/instagram-or-website/">Do I need a website if I already have Instagram?</a></p></details>
+        <h2>Before you ask us.</h2>
+        <div class="qa-list">
+          <details class="qa"><summary>How much does it cost? <i aria-hidden="true">+</i></summary><p>¥25,000 a month. That covers Google review replies and one Google Business Profile post a week.</p></details>
+          <details class="qa"><summary>Which languages do you reply in? <i aria-hidden="true">+</i></summary><p>Japanese, English, Korean and Traditional Chinese.</p></details>
+          <details class="qa"><summary>Do you need access to our Google account? <i aria-hidden="true">+</i></summary><p>We need manager access to your Google Business Profile, which you give through Google’s own invitation. We do not ask for your password, and we cannot start until the access is in place.</p></details>
+          <details class="qa"><summary>Do you watch for reviews in real time? <i aria-hidden="true">+</i></summary><p>No. We check for new reviews on a set schedule.</p></details>
+          <details class="qa"><summary>Do you answer LINE messages? <i aria-hidden="true">+</i></summary><p>No. Front Desk covers Google reviews and Google Business Profile posts only.</p></details>
         </div>
+      </div>
+    </section>
+
+    <!-- 6. Start -->
+    <section class="block rule" id="start">
+      <div class="wrap">
+        <p class="eyebrow">Start here</p>
+        <h2>Send us one review. See how we would answer it.</h2>
+        <p class="lede">Paste one Google review into an email, with the name of your shop. We write one sample reply, free.</p>
+          <div class="hero-actions">
+            <a class="btn" href="mailto:info@brightfrontdesign.com?subject=Free%20sample%20review%20reply&amp;body=Shop%20name%3A%0D%0A%0D%0AGoogle%20review%20%28paste%20it%20here%29%3A%0D%0A">Get one free sample reply</a>
+            <a class="btn-ghost" href="/ja/front-desk/" hreflang="ja">See details and sign up (in Japanese)</a>
+          </div>
+          <p class="mail-line">The sample button opens an email to us. You can also write to <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a></p>
       </div>
     </section>
   </main>
@@ -800,220 +503,20 @@ document.getElementById('pp-custom').value=(b+(ref?' | '+ref:'')).slice(0,255);}
       <div>
         <strong>Brightfront Studio</strong>
         <p class="fine"><a href="https://brightfrontdesign.com">brightfrontdesign.com</a></p>
-        <p class="fine">Modern websites for small shops.</p>
-        <nav aria-label="Footer">
-          <a href="/">Home</a><a href="/#pricing">Pricing</a><a href="/start/">Get my website</a><a href="/tools/">Free tools</a><a href="/travel/">Travel planners</a><a href="/resources/">Guides</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/privacy/">Privacy</a>
-        </nav>
+        <p class="fine">Google review replies and weekly posts for shops in Japan.</p>
       </div>
       <div>
         <p class="eyebrow">Email</p>
         <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>
-        <p class="fine" style="margin-top:.75rem"><a href="/care/">Monthly Care Plan</a> · <a href="/resources/">Resources</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a></p>
-        <p class="fine photo-credit">Photos: <a href="https://www.pexels.com/" rel="nofollow noopener">Pexels</a>. Real photographs used under the free Pexels licence; the people shown are not Brightfront staff or clients.</p>
+        <p class="fine" style="margin-top:.75rem"><a href="/travel/">Travel</a> · <a href="/blog/">Blog</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
+        <p class="fine photo-credit">Photos: <a href="https://www.pexels.com/" rel="nofollow noopener">Pexels</a>. Real photographs used under the free Pexels licence; the shop and people shown are not Brightfront clients or staff.</p>
       </div>
     </div>
   </footer>
-
   <script>
-    (function () {
-      var MAX_PHOTOS = 5;
-      var MAX_DIM = 1600;
-      var MAX_TOTAL = 8 * 1024 * 1024;
-      var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-      function blobToBase64(blob) {
-        return new Promise(function (resolve, reject) {
-          var reader = new FileReader();
-          reader.onload = function () {
-            var dataUrl = String(reader.result || "");
-            var comma = dataUrl.indexOf(",");
-            resolve({ dataUrl: dataUrl, b64: comma >= 0 ? dataUrl.slice(comma + 1) : "" });
-          };
-          reader.onerror = function () { reject(new Error("Could not read that photo.")); };
-          reader.readAsDataURL(blob);
-        });
-      }
-
-      function canvasToBlob(canvas, quality) {
-        return new Promise(function (resolve) {
-          canvas.toBlob(function (blob) { resolve(blob || null); }, "image/jpeg", quality);
-        });
-      }
-
-      function resizeImage(file) {
-        return new Promise(function (resolve, reject) {
-          if (!file) { reject(new Error("Please choose an image file.")); return; }
-          if (file.type && file.type.indexOf("image/") !== 0) {
-            reject(new Error("Please choose image files only."));
-            return;
-          }
-          var url = URL.createObjectURL(file);
-          var img = new Image();
-          img.onload = function () {
-            var w = img.naturalWidth || img.width;
-            var h = img.naturalHeight || img.height;
-            var scale = Math.min(1, MAX_DIM / Math.max(w || 1, h || 1));
-            var cw = Math.max(1, Math.round(w * scale));
-            var ch = Math.max(1, Math.round(h * scale));
-            var canvas = document.createElement("canvas");
-            canvas.width = cw;
-            canvas.height = ch;
-            var ctx = canvas.getContext("2d");
-            ctx.drawImage(img, 0, 0, cw, ch);
-            URL.revokeObjectURL(url);
-            (async function () {
-              var quality = 0.8;
-              var blob = await canvasToBlob(canvas, quality);
-              if (blob && blob.size > 1.2 * 1024 * 1024) {
-                quality = 0.6;
-                blob = await canvasToBlob(canvas, quality);
-              }
-              if (!blob) { reject(new Error("Could not process that photo.")); return; }
-              var encoded = await blobToBase64(blob);
-              var base = String(file.name || "photo").replace(/\.[^.]+$/, "").replace(/[^A-Za-z0-9._-]+/g, "-") || "photo";
-              resolve({
-                filename: base.slice(0, 60) + ".jpg",
-                type: "image/jpeg",
-                content: encoded.b64,
-                preview: encoded.dataUrl,
-                size: blob.size
-              });
-            })().catch(function (e) { reject(e); });
-          };
-          img.onerror = function () {
-            URL.revokeObjectURL(url);
-            reject(new Error("Could not open that photo. Please try a JPG, PNG, or similar image."));
-          };
-          img.src = url;
-        });
-      }
-
-      function totalBytes(photos) {
-        var n = 0;
-        for (var i = 0; i < photos.length; i++) n += photos[i].size || 0;
-        return n;
-      }
-
-      function bindLeadForm(form) {
-        var root = form.parentNode;
-        var err = form.querySelector(".lead-error");
-        var btn = form.querySelector(".lead-submit");
-        var fileInput = form.querySelector(".lead-photos");
-        var thumbs = form.querySelector(".lead-thumbs");
-        var pay = root.querySelector(".lead-pay");
-        var photos = [];
-
-        function renderThumbs() {
-          thumbs.innerHTML = "";
-          var st = form.querySelector(".file-status");
-          if (st) st.textContent = photos.length ? (photos.length + (photos.length === 1 ? " photo" : " photos") + " selected") : "No photos selected";
-          if (!photos.length) { thumbs.hidden = true; return; }
-          thumbs.hidden = false;
-          photos.forEach(function (p, i) {
-            var fig = document.createElement("figure");
-            fig.className = "photo-thumb";
-            var img = document.createElement("img");
-            img.src = p.preview;
-            img.alt = p.filename || ("Photo " + (i + 1));
-            var rm = document.createElement("button");
-            rm.type = "button";
-            rm.setAttribute("aria-label", "Remove " + (p.filename || "photo"));
-            rm.textContent = "×";
-            rm.addEventListener("click", function () {
-              photos.splice(i, 1);
-              renderThumbs();
-            });
-            fig.appendChild(img);
-            fig.appendChild(rm);
-            thumbs.appendChild(fig);
-          });
-        }
-
-        fileInput.addEventListener("change", function () {
-          var files = Array.prototype.slice.call(fileInput.files || []);
-          fileInput.value = "";
-          err.textContent = "";
-          if (!files.length) return;
-          var room = MAX_PHOTOS - photos.length;
-          if (room <= 0) { err.textContent = "You can add up to 5 photos."; return; }
-          if (files.length > room) {
-            files = files.slice(0, room);
-            err.textContent = "Only the first " + room + " photo(s) were added (maximum 5).";
-          }
-          btn.disabled = true;
-          var tasks = files.map(function (f) { return resizeImage(f); });
-          Promise.all(tasks).then(function (added) {
-            var next = photos.concat(added);
-            if (totalBytes(next) > MAX_TOTAL) {
-              err.textContent = "Those photos are too large together. Please choose fewer or smaller images.";
-            } else {
-              photos = next;
-              renderThumbs();
-            }
-          }).catch(function (e) {
-            err.textContent = (e && e.message) || "Could not add those photos.";
-          }).then(function () { btn.disabled = false; });
-        });
-
-        form.addEventListener("submit", function (e) {
-          e.preventDefault();
-          var email = form.querySelector(".lead-email").value.trim();
-          var message = form.querySelector(".lead-message").value.trim().slice(0, 2000);
-          if (!EMAIL_RE.test(email)) { err.textContent = "Please enter a valid email address."; return; }
-          if (!message) { err.textContent = "Please describe the website you want."; form.querySelector(".lead-message").focus(); return; }
-          if (totalBytes(photos) > MAX_TOTAL) { err.textContent = "Those photos are too large together. Please remove one and try again."; return; }
-          err.textContent = "";
-          btn.disabled = true;
-          var body = {
-            event: "submit",
-            email: email,
-            message: message,
-            page: location.pathname,
-            source: form.getAttribute("data-source") || "website",
-            hp: (form.querySelector(".lead-hp") || {}).value || "",
-            photos: photos.map(function (p) { return { filename: p.filename, type: p.type, content: p.content }; })
-          };
-          fetch("/api/builder-lead", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(body)
-          }).then(function (r) {
-            if (!r.ok) {
-              return r.json().then(function (j) {
-                var code = j && j.error;
-                var msg = "Sorry, that did not go through. Please try again or email info@brightfrontdesign.com.";
-                if (r.status === 429) msg = "Please wait a bit and try again. Too many requests came from this connection.";
-                else if (code === "too large" || code === "photos too large" || code === "photo too large") msg = "Those photos are too large. Please remove one and try again.";
-                else if (code === "photo type") msg = "Please upload regular photos (JPG, PNG, WEBP or GIF).";
-                else if (code === "email") msg = "Please enter a valid email address.";
-                else if (code === "message") msg = "Please describe the website you want.";
-                throw new Error(msg);
-              }, function () { throw new Error("Sorry, that did not go through. Please try again or email info@brightfrontdesign.com."); });
-            }
-            form.hidden = true;
-            if (pay) {
-              var custom = pay.querySelector(".pp-first-custom");
-              if (custom) custom.value = email.slice(0, 255);
-              pay.hidden = false;
-              pay.scrollIntoView({ behavior: "smooth", block: "nearest" });
-            }
-          }).catch(function (e) {
-            btn.disabled = false;
-            var fallback = 'Sorry, that did not go through. Please try again or email <a href="mailto:info@brightfrontdesign.com">info@brightfrontdesign.com</a>.';
-            if (e && e.message && e.message.indexOf("info@brightfrontdesign.com") === -1) {
-              err.textContent = e.message;
-            } else {
-              err.innerHTML = fallback;
-            }
-          });
-        });
-      }
-
-      document.querySelectorAll("form.lead-form").forEach(bindLeadForm);
-      document.querySelectorAll(".mob-nav a").forEach(function (a) {
-        a.addEventListener("click", function () { document.querySelector(".mob-nav").open = false; });
-      });
-    })();
+    document.querySelectorAll(".mob-nav a").forEach(function (a) {
+      a.addEventListener("click", function () { document.querySelector(".mob-nav").open = false; });
+    });
   </script>
 
 </body>
