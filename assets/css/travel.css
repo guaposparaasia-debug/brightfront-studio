@@ -91,3 +91,6 @@
 .get-row input[type="email"]:focus{outline:2px solid var(--pine);outline-offset:1px;border-color:var(--pine)}
 .get-status.ok{color:var(--ok)}
 @media (prefers-reduced-motion:reduce){.product-grid li,.country-grid li{transition:none}}
+
+/* Long values in the details table wrap on phones instead of pushing the page wide. */
+@media (max-width:640px){.price-list b{white-space:normal;text-align:right}}
