@@ -28,3 +28,4 @@ AI After 50 posts do not record IDs) before choosing new photos.
 | 2026-12-27 | professional-organizer-business-after-50 | 6660254, 35745271, 3791159, 7219911, 9064736 |
 | 2026-12-28 | dentist-says-need-crown-ai-checks-before-you-say-yes (AI After 50) | 5622001, 5355730, 6502340, 5915305, 4269204 |
 | 2026-12-30 | travel/brazil-travel-planner and travel/brazilian-travel-phrases pages | 351283, 6439504, 20792616 |
+| 2027-01-01 | furnace-repair-quote-ai-checks-before-you-say-yes (AI After 50) | 7859953, 27638181, 7477723, 34938442, 6633326 |
