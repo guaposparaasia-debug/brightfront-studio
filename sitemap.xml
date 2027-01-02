@@ -607,7 +607,7 @@
   </url>
   <url>
     <loc>https://brightfrontdesign.com/travel/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -878,6 +878,12 @@
   <url>
     <loc>https://brightfrontdesign.com/travel/brazilian-travel-phrases/</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightfrontdesign.com/travel/canada-travel-planner/</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
